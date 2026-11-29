@@ -1,81 +1,5 @@
 [
   {
-    "film_id": "14064",
-    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14064&cityId=1",
-    "title": "Originaltitel: Drama paa Slottet",
-    "director": "",
-    "showtimes": [
-      {
-        "datetime": "",
-        "display_text": "lör 28/11 kl. 16:00",
-        "normalized_datetime": "2026-11-28T16:00:00",
-        "normalized_date": "28.11",
-        "normalized_time": "16:00"
-      }
-    ],
-    "cinemas": [
-      "Filmhuset - Bio Victor"
-    ],
-    "scraped_at": "2026-11-28T14:54:24.825974",
-    "tmdb": {
-      "id": 379340,
-      "title": "Drama på slottet",
-      "overview": "At the old Copenhagen Castle, a strange drama is played out in the year 1699 - the last year of King Christian V's life. One winter day, the young Junker Friedrich von Kötschau comes from Hesse to Christian V's court. The old gloomy castle is filled with sadness, where the king's increasing weakness puts a damper on all the joy of life. Friedrich von Kötschau is a handsome young nobleman, and even His Majesty is delighted with his many cheerful inventions. In addition, he has a prescription for gold, and the king gives him permission to experiment in the castle cellar with the old palace pharmacist Paulus.",
-      "release_date": "1943-12-16",
-      "rating": 7.3,
-      "vote_count": 3,
-      "genres": [
-        "Comedy"
-      ],
-      "poster_path": "/cFSRrgcfGOm5x4eAcWTv8BfJJ9H.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/cFSRrgcfGOm5x4eAcWTv8BfJJ9H.jpg",
-      "backdrop_path": "/u7iTdMU8ts2J15VSaHOwDoTYBMK.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/u7iTdMU8ts2J15VSaHOwDoTYBMK.jpg",
-      "imdb_id": "tt0122464",
-      "runtime": 0,
-      "budget": 0,
-      "revenue": 0
-    }
-  },
-  {
-    "film_id": "10257",
-    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=10257&cityId=1",
-    "title": "Originaltitel: Shijie",
-    "director": "",
-    "showtimes": [
-      {
-        "datetime": "",
-        "display_text": "lör 28/11 kl. 18:00",
-        "normalized_datetime": "2026-11-28T18:00:00",
-        "normalized_date": "28.11",
-        "normalized_time": "18:00"
-      }
-    ],
-    "cinemas": [
-      "Filmhuset - Bio Victor"
-    ],
-    "scraped_at": "2026-11-28T14:54:28.996046",
-    "tmdb": {
-      "id": 939949,
-      "title": "Huahua's Dazzling World and its Myriad Temptations",
-      "overview": "Huahua, an eccentric and exuberant woman from Xiongan New Area, livestreams herself dancing, singing, and chatting with fans for a living. Cell phone screens, beauty filters, and digital soundscapes reveal a world that Huahua creates with her own image.",
-      "release_date": "2022-03-11",
-      "rating": 0.0,
-      "vote_count": 0,
-      "genres": [
-        "Documentary"
-      ],
-      "poster_path": "/dujpUwT3JtxPdFPUkIjDAJFYswD.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/dujpUwT3JtxPdFPUkIjDAJFYswD.jpg",
-      "backdrop_path": "/vOeZ4faHoVnSF9TBwKi0GSlzdVN.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/vOeZ4faHoVnSF9TBwKi0GSlzdVN.jpg",
-      "imdb_id": "tt21225396",
-      "runtime": 82,
-      "budget": 0,
-      "revenue": 0
-    }
-  },
-  {
     "film_id": "14098",
     "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14098&cityId=1",
     "title": "Originaltitel: Histoire(s) du cinéma 4a & Fel man",
@@ -92,7 +16,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-11-28T14:54:46.172145"
+    "scraped_at": "2026-11-29T14:53:37.184644"
   },
   {
     "film_id": "10040",
@@ -111,7 +35,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-11-28T14:54:54.333141",
+    "scraped_at": "2026-11-29T14:53:44.757580",
     "tmdb": {
       "id": 19,
       "title": "Metropolis",
@@ -150,7 +74,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-11-28T14:55:04.580407"
+    "scraped_at": "2026-11-29T14:53:54.493416"
   },
   {
     "film_id": "14116",
@@ -169,7 +93,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-11-28T14:55:10.615420",
+    "scraped_at": "2026-11-29T14:54:00.311282",
     "tmdb": {
       "id": 1136837,
       "title": "Caught by the Tides",
@@ -207,7 +131,7 @@
     "cinemas": [
       "Bio Skandia"
     ],
-    "scraped_at": "2026-11-28T14:55:14.205354",
+    "scraped_at": "2026-11-29T14:54:03.437914",
     "tmdb": {
       "id": 68004,
       "title": "Center Stage",
@@ -247,7 +171,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-11-28T14:55:20.252508",
+    "scraped_at": "2026-11-29T14:54:08.785783",
     "tmdb": {
       "id": 47612,
       "title": "Au Bonheur des Dames",
@@ -286,7 +210,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-11-28T14:55:26.059569",
+    "scraped_at": "2026-11-29T14:54:14.154166",
     "tmdb": {
       "id": 59484,
       "title": "Le Pont du Nord",
@@ -326,7 +250,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-11-28T14:55:29.646660",
+    "scraped_at": "2026-11-29T14:54:17.775173",
     "tmdb": {
       "id": 221723,
       "title": "Derailed",
@@ -366,7 +290,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-11-28T14:55:33.224506",
+    "scraped_at": "2026-11-29T14:54:20.941014",
     "tmdb": {
       "id": 181735,
       "title": "A Fishy Story",

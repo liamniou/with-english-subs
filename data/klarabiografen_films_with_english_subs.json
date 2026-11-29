@@ -26,7 +26,7 @@
     "cinemas": [
       "Klarabiografen"
     ],
-    "scraped_at": "2026-11-28T14:55:41.807528+00:00",
+    "scraped_at": "2026-11-29T14:54:28.672629+00:00",
     "source": "klarabiografen",
     "tmdb": {
       "id": 769643,
@@ -75,7 +75,7 @@
     "cinemas": [
       "Klarabiografen"
     ],
-    "scraped_at": "2026-11-28T14:55:41.807895+00:00",
+    "scraped_at": "2026-11-29T14:54:28.673040+00:00",
     "source": "klarabiografen",
     "tmdb": {
       "id": 526031,
@@ -124,7 +124,7 @@
     "cinemas": [
       "Klarabiografen"
     ],
-    "scraped_at": "2026-11-28T14:55:41.807964+00:00",
+    "scraped_at": "2026-11-29T14:54:28.673120+00:00",
     "source": "klarabiografen",
     "tmdb": {
       "id": 449377,
@@ -171,7 +171,7 @@
     "cinemas": [
       "Klarabiografen"
     ],
-    "scraped_at": "2026-11-28T14:55:41.808111+00:00",
+    "scraped_at": "2026-11-29T14:54:28.673273+00:00",
     "source": "klarabiografen",
     "tmdb": {
       "id": 719803,
@@ -221,15 +221,15 @@
     "cinemas": [
       "Klarabiografen"
     ],
-    "scraped_at": "2026-11-28T14:55:41.808164+00:00",
+    "scraped_at": "2026-11-29T14:54:28.673384+00:00",
     "source": "klarabiografen",
     "tmdb": {
       "id": 3062,
       "title": "42nd Street",
       "overview": "Broadway director Julian Marsh needs just one more hit show so he can retire and recover his health. It looks like he just may pull it off until temperamental star Dorthy Brock breaks her ankle on the eve of the show's premiere and has to be replaced by her understudy Peggy.",
       "release_date": "1933-03-11",
-      "rating": 6.981,
-      "vote_count": 236,
+      "rating": 6.968,
+      "vote_count": 237,
       "genres": [
         "Comedy",
         "Drama",
