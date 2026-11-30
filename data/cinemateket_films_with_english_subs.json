@@ -16,7 +16,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-11-29T14:53:37.184644"
+    "scraped_at": "2026-11-30T18:01:14.010697"
   },
   {
     "film_id": "10040",
@@ -35,14 +35,14 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-11-29T14:53:44.757580",
+    "scraped_at": "2026-11-30T18:01:25.545849",
     "tmdb": {
       "id": 19,
       "title": "Metropolis",
       "overview": "In a futuristic city sharply divided between the rich and the poor, the son of the city's mastermind meets a prophet who predicts the coming of a savior to mediate their differences.",
       "release_date": "1927-01-10",
       "rating": 8.085,
-      "vote_count": 3279,
+      "vote_count": 3281,
       "genres": [
         "Drama",
         "Science Fiction"
@@ -74,7 +74,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-11-29T14:53:54.493416"
+    "scraped_at": "2026-11-30T18:01:39.897238"
   },
   {
     "film_id": "14116",
@@ -93,7 +93,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-11-29T14:54:00.311282",
+    "scraped_at": "2026-11-30T18:01:46.819120",
     "tmdb": {
       "id": 1136837,
       "title": "Caught by the Tides",
@@ -131,7 +131,7 @@
     "cinemas": [
       "Bio Skandia"
     ],
-    "scraped_at": "2026-11-29T14:54:03.437914",
+    "scraped_at": "2026-11-30T18:01:51.147910",
     "tmdb": {
       "id": 68004,
       "title": "Center Stage",
@@ -171,7 +171,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-11-29T14:54:08.785783",
+    "scraped_at": "2026-11-30T18:01:59.583089",
     "tmdb": {
       "id": 47612,
       "title": "Au Bonheur des Dames",
@@ -210,7 +210,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-11-29T14:54:14.154166",
+    "scraped_at": "2026-11-30T18:02:06.321843",
     "tmdb": {
       "id": 59484,
       "title": "Le Pont du Nord",
@@ -250,7 +250,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-11-29T14:54:17.775173",
+    "scraped_at": "2026-11-30T18:02:10.534468",
     "tmdb": {
       "id": 221723,
       "title": "Derailed",
@@ -290,7 +290,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-11-29T14:54:20.941014",
+    "scraped_at": "2026-11-30T18:02:14.791157",
     "tmdb": {
       "id": 181735,
       "title": "A Fishy Story",
