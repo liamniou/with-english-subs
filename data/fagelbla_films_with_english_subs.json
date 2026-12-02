@@ -1,50 +1,5 @@
 [
   {
-    "film_id": "höstsonaten",
-    "url": "https://biofagelbla.se/program/",
-    "title": "Höstsonaten",
-    "director": "Ingmar Bergman",
-    "duration": "1h 39 mins",
-    "language": "Svensk",
-    "showtimes": [
-      {
-        "datetime": "2026-11-30T17:30:00+01:00",
-        "display_text": "Måndag, 30th November 17:30",
-        "time": "17:30",
-        "date_section": "Måndag, 30th November",
-        "ticket_url": "https://biofagelbla.se/movie/hostsonaten/?showtime=61022",
-        "showtime_id": "61022",
-        "normalized_datetime": "2026-11-30T17:30:00",
-        "normalized_date": "30.11",
-        "normalized_time": "17:30"
-      }
-    ],
-    "cinemas": [
-      "Bio Fågel Blå Stockholm"
-    ],
-    "scraped_at": "2026-11-30T18:02:23.250421+00:00",
-    "source": "fagelbla",
-    "tmdb": {
-      "id": 12761,
-      "title": "Autumn Sonata",
-      "overview": "After a seven-year absence, Charlotte Andergast travels to Sweden to reunite with her daughter Eva. The pair have a troubled relationship: Charlotte sacrificed the responsibilities of motherhood for a career as a classical pianist. Over an emotional night, the pair reopen the wounds of the past. Charlotte gets another shock when she finds out that her mentally impaired daughter, Helena, is out of the asylum and living with Eva.",
-      "release_date": "1978-10-08",
-      "rating": 8.0,
-      "vote_count": 751,
-      "genres": [
-        "Drama"
-      ],
-      "poster_path": "/6beNbtCXv3GkzHkxkGYf38ib7v8.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/6beNbtCXv3GkzHkxkGYf38ib7v8.jpg",
-      "backdrop_path": "/ozNapY9iczRr6FYKRbLLM00szCW.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/ozNapY9iczRr6FYKRbLLM00szCW.jpg",
-      "imdb_id": "tt0077711",
-      "runtime": 93,
-      "budget": 0,
-      "revenue": 0
-    }
-  },
-  {
     "film_id": "fanny-och-alexander--complete-version",
     "url": "https://biofagelbla.se/program/",
     "title": "Fanny och Alexander – Complete version",
@@ -67,7 +22,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-11-30T18:02:23.250709+00:00",
+    "scraped_at": "2026-12-02T00:55:02.943675+00:00",
     "source": "fagelbla"
   },
   {
@@ -93,15 +48,15 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-11-30T18:02:23.250963+00:00",
+    "scraped_at": "2026-12-02T00:55:02.944080+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1621,
       "title": "Trading Places",
       "overview": "A snobbish investor and a wily street con-artist find their positions reversed as part of a bet by two callous millionaires.",
       "release_date": "1983-06-07",
-      "rating": 7.2,
-      "vote_count": 3868,
+      "rating": 7.236,
+      "vote_count": 3870,
       "genres": [
         "Comedy"
       ],
@@ -138,7 +93,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-11-30T18:02:23.251049+00:00",
+    "scraped_at": "2026-12-02T00:55:02.944199+00:00",
     "source": "fagelbla"
   },
   {
@@ -164,7 +119,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-11-30T18:02:23.251177+00:00",
+    "scraped_at": "2026-12-02T00:55:02.944357+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
@@ -210,7 +165,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-11-30T18:02:23.251311+00:00",
+    "scraped_at": "2026-12-02T00:55:02.944458+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
@@ -256,7 +211,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-11-30T18:02:23.251432+00:00",
+    "scraped_at": "2026-12-02T00:55:02.944620+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
@@ -302,7 +257,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-11-30T18:02:23.251529+00:00",
+    "scraped_at": "2026-12-02T00:55:02.944753+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
@@ -348,7 +303,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-11-30T18:02:23.251661+00:00",
+    "scraped_at": "2026-12-02T00:55:02.944905+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 20334,
@@ -356,7 +311,7 @@
       "overview": "Two employees at a gift shop can barely stand one another, without realising that they are falling in love through the post as each other's anonymous pen pal.",
       "release_date": "1940-01-12",
       "rating": 8.041,
-      "vote_count": 898,
+      "vote_count": 899,
       "genres": [
         "Comedy",
         "Drama",
@@ -395,15 +350,15 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-11-30T18:02:23.251759+00:00",
+    "scraped_at": "2026-12-02T00:55:02.945877+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 562,
       "title": "Die Hard",
       "overview": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has manages to escape... An off-duty cop hiding somewhere inside. He's alone, tired... and the only chance anyone has got.",
       "release_date": "1988-07-15",
-      "rating": 7.818,
-      "vote_count": 12925,
+      "rating": 7.819,
+      "vote_count": 12931,
       "genres": [
         "Action",
         "Thriller"
@@ -441,7 +396,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-11-30T18:02:23.251884+00:00",
+    "scraped_at": "2026-12-02T00:55:02.946051+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
@@ -487,15 +442,15 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-11-30T18:02:23.252008+00:00",
+    "scraped_at": "2026-12-02T00:55:02.946160+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1585,
       "title": "It's a Wonderful Life",
       "overview": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin.",
       "release_date": "1946-12-20",
-      "rating": 8.279,
-      "vote_count": 5196,
+      "rating": 8.28,
+      "vote_count": 5201,
       "genres": [
         "Drama",
         "Family",
@@ -534,7 +489,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-11-30T18:02:23.252115+00:00",
+    "scraped_at": "2026-12-02T00:55:02.946251+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 164,
@@ -542,7 +497,7 @@
       "overview": "Holly Golightly is an eccentric New York City playgirl determined to marry a Brazilian millionaire. But when young writer Paul Varjak moves into her apartment building, her past threatens to get in their way.",
       "release_date": "1961-10-06",
       "rating": 7.607,
-      "vote_count": 4651,
+      "vote_count": 4652,
       "genres": [
         "Comedy",
         "Romance",

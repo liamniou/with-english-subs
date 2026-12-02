@@ -26,7 +26,7 @@
     "cinemas": [
       "Bio Aspen"
     ],
-    "scraped_at": "2026-11-30T17:59:55.183118+00:00",
+    "scraped_at": "2026-12-02T00:51:56.685473+00:00",
     "source": "bioaspen"
   },
   {
@@ -56,7 +56,7 @@
     "cinemas": [
       "Bio Aspen"
     ],
-    "scraped_at": "2026-11-30T17:59:55.183147+00:00",
+    "scraped_at": "2026-12-02T00:51:56.685511+00:00",
     "source": "bioaspen"
   },
   {
@@ -86,7 +86,97 @@
     "cinemas": [
       "Bio Aspen"
     ],
-    "scraped_at": "2026-11-30T17:59:55.183160+00:00",
+    "scraped_at": "2026-12-02T00:51:56.685525+00:00",
+    "source": "bioaspen"
+  },
+  {
+    "film_id": "tyska-tisdagar-luisa",
+    "url": "https://www.bioaspen.se/movies/tyska-tisdagar-luisa/",
+    "title": "Tyska tisdagar: Luisa",
+    "director": "Julia Roesler",
+    "duration": "1 tim 34 min",
+    "language": "DE",
+    "description": "I en liten tysk stad bor Luisa på ett gruppboende för personer med funktionsnedsättningar. När hon oväntat visar sig vara gravid väcks misstankar om sexuella övergrepp – hennes pojkvän Anton kan nämligen inte få barn. Luisa beslutar sig för att avbryta graviditeten och en polisutredning inleds. Snart sätts såväl hennes relation till Anton som förtroendet mellan de boende och personalen på prov.",
+    "poster_url": "https://biljetter.bioaspen.se/media/posters/7477/1080/6127afb8-ad15-481f-99ed-692cec90d46d.jpg",
+    "showtimes": [
+      {
+        "datetime": "2027-02-16T18:00:00",
+        "display_text": "Tuesday 16 February 2027 at 18:00",
+        "time": "18:00",
+        "date_section": "16.02",
+        "ticket_url": "https://www.bioaspen.se/movies/tyska-tisdagar-luisa/",
+        "hall": "Salong 1",
+        "audio_language": "DE",
+        "subtitle_language": "EN",
+        "normalized_datetime": "2027-02-16T18:00:00",
+        "normalized_date": "16.02.2027",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Bio Aspen"
+    ],
+    "scraped_at": "2026-12-02T00:51:56.685537+00:00",
+    "source": "bioaspen"
+  },
+  {
+    "film_id": "tyska-tisdagar-cirkuspojken-zirkuskind",
+    "url": "https://www.bioaspen.se/movies/tyska-tisdagar-cirkuspojken-zirkuskind/",
+    "title": "Tyska tisdagar: Cirkuspojken (Zirkuskind)",
+    "director": "Julia Lemke, Anna Koch",
+    "duration": "1 tim 26 min",
+    "language": "DE",
+    "description": "För elvaårige Santino är hemma inte en plats utan människorna och djuren som omger honom. Han växer upp i en cirkusfamilj som färdas genom Tyskland med sina husvagnar. Bland föräldrar, syskon, kusiner och djur intar gammelfarfar Ehe, en av Tysklands sista stora cirkusdirektörer, en alldeles särskild plats. Han berättar för Santino om sitt äventyrliga liv, om sina första framträdanden som clown och om den frihet som gör det kringflackande livets alla vedermödor värda besväret. Men när Santino fyller elva år ställs han inför en viktig fråga: vad vill han själv göra i manegen?",
+    "poster_url": "https://biljetter.bioaspen.se/media/posters/7478/1080/e7f5a0df-c229-40b8-bb80-c33436a4fc8b.jpg",
+    "showtimes": [
+      {
+        "datetime": "2027-03-23T18:00:00",
+        "display_text": "Tuesday 23 March 2027 at 18:00",
+        "time": "18:00",
+        "date_section": "23.03",
+        "ticket_url": "https://www.bioaspen.se/movies/tyska-tisdagar-cirkuspojken-zirkuskind/",
+        "hall": "Salong 1",
+        "audio_language": "DE",
+        "subtitle_language": "EN",
+        "normalized_datetime": "2027-03-23T18:00:00",
+        "normalized_date": "23.03.2027",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Bio Aspen"
+    ],
+    "scraped_at": "2026-12-02T00:51:56.685552+00:00",
+    "source": "bioaspen"
+  },
+  {
+    "film_id": "tyska-tisdagar-22-lengths-22-bahnen",
+    "url": "https://www.bioaspen.se/movies/tyska-tisdagar-22-lengths-22-bahnen/",
+    "title": "Tyska tisdagar: 22 Lengths (22 Bahnen)",
+    "director": "Mia Maariel Meyer",
+    "duration": "1 tim 42 min",
+    "language": "DE",
+    "description": "Tildas tillvaro kretsar kring matematikstudierna, extrajobbet i snabbköpet och omsorgen om lillasystern Ida och deras alkoholiserade mamma. Simbassängen är den enda plats där hon för en stund kan lägga allt ansvar åt sidan – varje gång simmar hon exakt 22 längder. Medan vännerna sedan länge har lämnat småstaden bakom sig tycks Tildas eget liv stå stilla. Men så öppnar sig möjligheten till en doktorandtjänst i Berlin, samtidigt som Viktor, en ung man med ett smärtsamt förflutet, dyker upp i hennes liv. Just när Tilda börjar våga föreställa sig en annan framtid blir situationen hemma alltmer ohållbar.",
+    "poster_url": "https://biljetter.bioaspen.se/media/posters/7479/1080/1b96d4bb-0d22-447b-aae9-5e4a80b13c33.jpg",
+    "showtimes": [
+      {
+        "datetime": "2027-04-20T18:00:00",
+        "display_text": "Tuesday 20 April 2027 at 18:00",
+        "time": "18:00",
+        "date_section": "20.04",
+        "ticket_url": "https://www.bioaspen.se/movies/tyska-tisdagar-22-lengths-22-bahnen/",
+        "hall": "Salong 1",
+        "audio_language": "DE",
+        "subtitle_language": "EN",
+        "normalized_datetime": "2027-04-20T18:00:00",
+        "normalized_date": "20.04.2027",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Bio Aspen"
+    ],
+    "scraped_at": "2026-12-02T00:51:56.685563+00:00",
     "source": "bioaspen"
   },
   {
@@ -116,7 +206,7 @@
     "cinemas": [
       "Bio Aspen"
     ],
-    "scraped_at": "2026-11-30T17:59:55.183170+00:00",
+    "scraped_at": "2026-12-02T00:51:56.685575+00:00",
     "source": "bioaspen"
   }
 ]
