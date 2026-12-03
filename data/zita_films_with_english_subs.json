@@ -1,5 +1,50 @@
 [
   {
+    "film_id": "our-erika",
+    "url": "https://zita.se/our-erika",
+    "title": "Our Erika",
+    "director": "",
+    "genre": "Estland20261 jan 2026125 minDrama, biografiFrån 15 årFolkets Bio StockholmEstniskaEngelska",
+    "duration": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "18:30",
+        "time": "18:30",
+        "date": "",
+        "cinema": "(Zita 2)",
+        "source_url": "https://zita.se/pages/ajax-screenings.php?id=6086",
+        "normalized_datetime": "2026-12-03T18:30:00",
+        "normalized_date": "03.12",
+        "normalized_time": "18:30"
+      }
+    ],
+    "cinemas": [
+      "Zita Folkets Bio Stockholm"
+    ],
+    "scraped_at": "2026-12-03T06:04:14.381032+00:00",
+    "source": "zita",
+    "tmdb": {
+      "id": 1316398,
+      "title": "Our Erika",
+      "overview": "The inspiring journey of Estonian track bicycle racer Erika Salumäe, as she navigates the pressures of fame, personal sacrifice, and national pride, redefining resilience in the pursuit of her Olympic dreams.",
+      "release_date": "2026-02-13",
+      "rating": 5.0,
+      "vote_count": 2,
+      "genres": [
+        "Drama"
+      ],
+      "poster_path": "/9mavby8G7L6HW81JZ9hVwcDNmC2.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/9mavby8G7L6HW81JZ9hVwcDNmC2.jpg",
+      "backdrop_path": "/ax43LaqoYDbtupKxlyI9FOGrVoQ.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/ax43LaqoYDbtupKxlyI9FOGrVoQ.jpg",
+      "imdb_id": "tt33256507",
+      "runtime": 125,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
     "film_id": "the-bog",
     "url": "https://zita.se/the-bog",
     "title": "The Bog",
@@ -22,7 +67,7 @@
     "cinemas": [
       "Zita Folkets Bio Stockholm"
     ],
-    "scraped_at": "2026-12-02T00:56:08.396227+00:00",
+    "scraped_at": "2026-12-03T06:04:18.242362+00:00",
     "source": "zita",
     "tmdb": {
       "id": 941406,

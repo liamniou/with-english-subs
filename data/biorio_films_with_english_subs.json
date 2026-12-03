@@ -25,7 +25,7 @@
           "date": "2026-12-10",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 67,
+          "ticketsSold": 76,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -63,7 +63,7 @@
           "date": "2026-12-17",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 59,
+          "ticketsSold": 63,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -86,7 +86,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-02T00:53:15.857176",
+    "scraped_at": "2026-12-03T06:00:45.963257",
     "source": "biorio"
   },
   {
@@ -115,7 +115,7 @@
           "date": "2026-12-12",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 30,
+          "ticketsSold": 32,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -139,7 +139,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-02T00:53:24.953159",
+    "scraped_at": "2026-12-03T06:00:48.901645",
     "source": "biorio",
     "tmdb": {
       "id": 5961,
@@ -208,7 +208,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-02T00:53:47.347155",
+    "scraped_at": "2026-12-03T06:01:03.494649",
     "source": "biorio",
     "tmdb": {
       "id": 34070,
@@ -230,5 +230,311 @@
       "budget": 0,
       "revenue": 80334
     }
+  },
+  {
+    "film_id": "dune-part-three",
+    "url": "https://www.biorio.se/sv/filmer/dune-part-three",
+    "title": "Dune: Part ThreeDune: Part Three (Wb/Legendary) · Denis Villeneuve, 2026",
+    "director": "Denis Villeneuve",
+    "showtimes": [
+      {
+        "datetime": "2026-12-15T19:40:00.000Z",
+        "display_text": "Tuesday December 15, 2026 at 19:40",
+        "movie_id": "5847",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/2729",
+        "api_data": {
+          "id": 2729,
+          "movieId": 5847,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2026-12-15T19:40:00.000Z",
+          "endTime": "2026-12-15T22:05:00.000Z",
+          "date": "2026-12-15",
+          "time": "20:40",
+          "capacity": 180,
+          "ticketsSold": 145,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "category": "Förhandsvisning",
+          "tags": [
+            "Förhandsvisning"
+          ],
+          "subtitles": "Svenska",
+          "basePrice": 150,
+          "onlineAvailableFrom": "2026-09-08T22:00:00.000Z",
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2026-12-15T19:40:00",
+        "normalized_date": "15.12",
+        "normalized_time": "19:40"
+      },
+      {
+        "datetime": "2026-12-16T09:00:00.000Z",
+        "display_text": "Wednesday December 16, 2026 at 09:00",
+        "movie_id": "5847",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/3166",
+        "api_data": {
+          "id": 3166,
+          "movieId": 5847,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2026-12-16T09:00:00.000Z",
+          "endTime": "2026-12-16T11:25:00.000Z",
+          "date": "2026-12-16",
+          "time": "10:00",
+          "capacity": 180,
+          "ticketsSold": 2,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "category": "Barnvagnsbio",
+          "tags": [
+            "Barnvagnsbio"
+          ],
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2026-12-16T09:00:00",
+        "normalized_date": "16.12",
+        "normalized_time": "09:00"
+      },
+      {
+        "datetime": "2026-12-16T17:00:00.000Z",
+        "display_text": "Wednesday December 16, 2026 at 17:00",
+        "movie_id": "5847",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/2946",
+        "api_data": {
+          "id": 2946,
+          "movieId": 5847,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2026-12-16T17:00:00.000Z",
+          "endTime": "2026-12-16T19:25:00.000Z",
+          "date": "2026-12-16",
+          "time": "18:00",
+          "capacity": 180,
+          "ticketsSold": 72,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "tags": [],
+          "basePrice": 150,
+          "onlineAvailableFrom": "2026-10-20T07:00:00.000Z",
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2026-12-16T17:00:00",
+        "normalized_date": "16.12",
+        "normalized_time": "17:00"
+      },
+      {
+        "datetime": "2026-12-18T19:30:00.000Z",
+        "display_text": "Friday December 18, 2026 at 19:30",
+        "movie_id": "5847",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/2948",
+        "api_data": {
+          "id": 2948,
+          "movieId": 5847,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2026-12-18T19:30:00.000Z",
+          "endTime": "2026-12-18T21:55:00.000Z",
+          "date": "2026-12-18",
+          "time": "20:30",
+          "capacity": 180,
+          "ticketsSold": 28,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "tags": [],
+          "basePrice": 150,
+          "onlineAvailableFrom": "2026-10-20T07:00:00.000Z",
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2026-12-18T19:30:00",
+        "normalized_date": "18.12",
+        "normalized_time": "19:30"
+      },
+      {
+        "datetime": "2026-12-19T09:30:00.000Z",
+        "display_text": "Saturday December 19, 2026 at 09:30",
+        "movie_id": "5847",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/2947",
+        "api_data": {
+          "id": 2947,
+          "movieId": 5847,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2026-12-19T09:30:00.000Z",
+          "endTime": "2026-12-19T11:55:00.000Z",
+          "date": "2026-12-19",
+          "time": "10:30",
+          "capacity": 180,
+          "ticketsSold": 37,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "category": "Frukostbio",
+          "tags": [
+            "Frukostbio"
+          ],
+          "basePrice": 150,
+          "onlineAvailableFrom": "2026-10-20T07:00:00.000Z",
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2026-12-19T09:30:00",
+        "normalized_date": "19.12",
+        "normalized_time": "09:30"
+      },
+      {
+        "datetime": "2026-12-19T17:00:00.000Z",
+        "display_text": "Saturday December 19, 2026 at 17:00",
+        "movie_id": "5847",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/2994",
+        "api_data": {
+          "id": 2994,
+          "movieId": 5847,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2026-12-19T17:00:00.000Z",
+          "endTime": "2026-12-19T19:25:00.000Z",
+          "date": "2026-12-19",
+          "time": "18:00",
+          "capacity": 180,
+          "ticketsSold": 37,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "tags": [],
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2026-12-19T17:00:00",
+        "normalized_date": "19.12",
+        "normalized_time": "17:00"
+      },
+      {
+        "datetime": "2026-12-23T17:00:00.000Z",
+        "display_text": "Wednesday December 23, 2026 at 17:00",
+        "movie_id": "5847",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/3060",
+        "api_data": {
+          "id": 3060,
+          "movieId": 5847,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2026-12-23T17:00:00.000Z",
+          "endTime": "2026-12-23T19:25:00.000Z",
+          "date": "2026-12-23",
+          "time": "18:00",
+          "capacity": 180,
+          "ticketsSold": 2,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "tags": [],
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2026-12-23T17:00:00",
+        "normalized_date": "23.12",
+        "normalized_time": "17:00"
+      },
+      {
+        "datetime": "2026-12-29T18:50:00.000Z",
+        "display_text": "Tuesday December 29, 2026 at 18:50",
+        "movie_id": "5847",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/3161",
+        "api_data": {
+          "id": 3161,
+          "movieId": 5847,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2026-12-29T18:50:00.000Z",
+          "endTime": "2026-12-29T21:15:00.000Z",
+          "date": "2026-12-29",
+          "time": "19:50",
+          "capacity": 180,
+          "ticketsSold": 0,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "category": "English subtitles",
+          "tags": [
+            "English subtitles"
+          ],
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2026-12-29T18:50:00",
+        "normalized_date": "29.12",
+        "normalized_time": "18:50"
+      }
+    ],
+    "cinemas": [
+      "Bio Rio Stockholm"
+    ],
+    "scraped_at": "2026-12-03T06:01:09.052369",
+    "source": "biorio"
   }
 ]

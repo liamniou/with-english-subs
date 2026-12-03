@@ -22,7 +22,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-02T00:55:02.943675+00:00",
+    "scraped_at": "2026-12-03T06:02:23.776377+00:00",
     "source": "fagelbla"
   },
   {
@@ -48,7 +48,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-02T00:55:02.944080+00:00",
+    "scraped_at": "2026-12-03T06:02:23.776658+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1621,
@@ -93,7 +93,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-02T00:55:02.944199+00:00",
+    "scraped_at": "2026-12-03T06:02:23.776762+00:00",
     "source": "fagelbla"
   },
   {
@@ -119,7 +119,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-02T00:55:02.944357+00:00",
+    "scraped_at": "2026-12-03T06:02:23.776904+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
@@ -165,7 +165,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-02T00:55:02.944458+00:00",
+    "scraped_at": "2026-12-03T06:02:23.776989+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
@@ -211,7 +211,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-02T00:55:02.944620+00:00",
+    "scraped_at": "2026-12-03T06:02:23.777128+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
@@ -257,7 +257,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-02T00:55:02.944753+00:00",
+    "scraped_at": "2026-12-03T06:02:23.777251+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
@@ -303,7 +303,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-02T00:55:02.944905+00:00",
+    "scraped_at": "2026-12-03T06:02:23.777387+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 20334,
@@ -311,7 +311,7 @@
       "overview": "Two employees at a gift shop can barely stand one another, without realising that they are falling in love through the post as each other's anonymous pen pal.",
       "release_date": "1940-01-12",
       "rating": 8.041,
-      "vote_count": 899,
+      "vote_count": 900,
       "genres": [
         "Comedy",
         "Drama",
@@ -328,11 +328,11 @@
     }
   },
   {
-    "film_id": "die-hard",
+    "film_id": "dune-part-three",
     "url": "https://biofagelbla.se/program/",
-    "title": "Die Hard",
-    "director": "John McTiernan, Marion Tumen",
-    "duration": "2h 12 mins",
+    "title": "Dune: Part Three",
+    "director": "Denis Villeneuve",
+    "duration": "2h 25 mins",
     "language": "Engelska",
     "showtimes": [
       {
@@ -340,8 +340,8 @@
         "display_text": "Lördag, 19th December 20:00",
         "time": "20:00",
         "date_section": "Lördag, 19th December",
-        "ticket_url": "https://biofagelbla.se/movie/die-hard/?showtime=60562",
-        "showtime_id": "60562",
+        "ticket_url": "https://biofagelbla.se/movie/dune-part-three/?showtime=61568",
+        "showtime_id": "61568",
         "normalized_datetime": "2026-12-19T20:00:00",
         "normalized_date": "19.12",
         "normalized_time": "20:00"
@@ -350,27 +350,27 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-02T00:55:02.945877+00:00",
+    "scraped_at": "2026-12-03T06:02:23.777496+00:00",
     "source": "fagelbla",
     "tmdb": {
-      "id": 562,
-      "title": "Die Hard",
-      "overview": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has manages to escape... An off-duty cop hiding somewhere inside. He's alone, tired... and the only chance anyone has got.",
-      "release_date": "1988-07-15",
-      "rating": 7.819,
-      "vote_count": 12931,
+      "id": 1170608,
+      "title": "Dune: Part Three",
+      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "release_date": "2026-12-15",
+      "rating": 0.0,
+      "vote_count": 0,
       "genres": [
-        "Action",
-        "Thriller"
+        "Science Fiction",
+        "Adventure"
       ],
-      "poster_path": "/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
-      "backdrop_path": "/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
-      "imdb_id": "tt0095016",
-      "runtime": 132,
-      "budget": 28000000,
-      "revenue": 140767956
+      "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "backdrop_path": "/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "imdb_id": "tt31378509",
+      "runtime": 150,
+      "budget": 200000000,
+      "revenue": 0
     }
   },
   {
@@ -396,7 +396,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-02T00:55:02.946051+00:00",
+    "scraped_at": "2026-12-03T06:02:23.777611+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
@@ -417,6 +417,98 @@
       "runtime": 150,
       "budget": 200000000,
       "revenue": 0
+    }
+  },
+  {
+    "film_id": "dune-part-three",
+    "url": "https://biofagelbla.se/program/",
+    "title": "Dune: Part Three",
+    "director": "Denis Villeneuve",
+    "duration": "2h 25 mins",
+    "language": "Engelska",
+    "showtimes": [
+      {
+        "datetime": "2026-12-21T17:30:00+01:00",
+        "display_text": "Måndag, 21st December 17:30",
+        "time": "17:30",
+        "date_section": "Måndag, 21st December",
+        "ticket_url": "https://biofagelbla.se/movie/dune-part-three/?showtime=61569",
+        "showtime_id": "61569",
+        "normalized_datetime": "2026-12-21T17:30:00",
+        "normalized_date": "21.12",
+        "normalized_time": "17:30"
+      }
+    ],
+    "cinemas": [
+      "Bio Fågel Blå Stockholm"
+    ],
+    "scraped_at": "2026-12-03T06:02:23.777741+00:00",
+    "source": "fagelbla",
+    "tmdb": {
+      "id": 1170608,
+      "title": "Dune: Part Three",
+      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "release_date": "2026-12-15",
+      "rating": 0.0,
+      "vote_count": 0,
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "backdrop_path": "/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "imdb_id": "tt31378509",
+      "runtime": 150,
+      "budget": 200000000,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "die-hard",
+    "url": "https://biofagelbla.se/program/",
+    "title": "Die Hard",
+    "director": "John McTiernan, Marion Tumen",
+    "duration": "2h 12 mins",
+    "language": "Engelska",
+    "showtimes": [
+      {
+        "datetime": "2026-12-21T20:30:00+01:00",
+        "display_text": "Måndag, 21st December 20:30",
+        "time": "20:30",
+        "date_section": "Måndag, 21st December",
+        "ticket_url": "https://biofagelbla.se/movie/die-hard/?showtime=60562",
+        "showtime_id": "60562",
+        "normalized_datetime": "2026-12-21T20:30:00",
+        "normalized_date": "21.12",
+        "normalized_time": "20:30"
+      }
+    ],
+    "cinemas": [
+      "Bio Fågel Blå Stockholm"
+    ],
+    "scraped_at": "2026-12-03T06:02:23.777822+00:00",
+    "source": "fagelbla",
+    "tmdb": {
+      "id": 562,
+      "title": "Die Hard",
+      "overview": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has manages to escape... An off-duty cop hiding somewhere inside. He's alone, tired... and the only chance anyone has got.",
+      "release_date": "1988-07-15",
+      "rating": 7.819,
+      "vote_count": 12934,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "poster_path": "/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
+      "backdrop_path": "/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
+      "imdb_id": "tt0095016",
+      "runtime": 132,
+      "budget": 28000000,
+      "revenue": 140767956
     }
   },
   {
@@ -442,7 +534,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-02T00:55:02.946160+00:00",
+    "scraped_at": "2026-12-03T06:02:23.778964+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1585,
@@ -450,7 +542,7 @@
       "overview": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin.",
       "release_date": "1946-12-20",
       "rating": 8.28,
-      "vote_count": 5201,
+      "vote_count": 5202,
       "genres": [
         "Drama",
         "Family",
@@ -464,6 +556,236 @@
       "runtime": 131,
       "budget": 3180000,
       "revenue": 9644124
+    }
+  },
+  {
+    "film_id": "dune-part-three",
+    "url": "https://biofagelbla.se/program/",
+    "title": "Dune: Part Three",
+    "director": "Denis Villeneuve",
+    "duration": "2h 25 mins",
+    "language": "Engelska",
+    "showtimes": [
+      {
+        "datetime": "2026-12-23T20:30:00+01:00",
+        "display_text": "Onsdag, 23rd December 20:30",
+        "time": "20:30",
+        "date_section": "Onsdag, 23rd December",
+        "ticket_url": "https://biofagelbla.se/movie/dune-part-three/?showtime=61570",
+        "showtime_id": "61570",
+        "normalized_datetime": "2026-12-23T20:30:00",
+        "normalized_date": "23.12",
+        "normalized_time": "20:30"
+      }
+    ],
+    "cinemas": [
+      "Bio Fågel Blå Stockholm"
+    ],
+    "scraped_at": "2026-12-03T06:02:23.779075+00:00",
+    "source": "fagelbla",
+    "tmdb": {
+      "id": 1170608,
+      "title": "Dune: Part Three",
+      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "release_date": "2026-12-15",
+      "rating": 0.0,
+      "vote_count": 0,
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "backdrop_path": "/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "imdb_id": "tt31378509",
+      "runtime": 150,
+      "budget": 200000000,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "dune-part-three",
+    "url": "https://biofagelbla.se/program/",
+    "title": "Dune: Part Three",
+    "director": "Denis Villeneuve",
+    "duration": "2h 25 mins",
+    "language": "Engelska",
+    "showtimes": [
+      {
+        "datetime": "2026-12-25T20:00:00+01:00",
+        "display_text": "Fredag, 25th December 20:00",
+        "time": "20:00",
+        "date_section": "Fredag, 25th December",
+        "ticket_url": "https://biofagelbla.se/movie/dune-part-three/?showtime=61691",
+        "showtime_id": "61691",
+        "normalized_datetime": "2026-12-25T20:00:00",
+        "normalized_date": "25.12",
+        "normalized_time": "20:00"
+      }
+    ],
+    "cinemas": [
+      "Bio Fågel Blå Stockholm"
+    ],
+    "scraped_at": "2026-12-03T06:02:23.779224+00:00",
+    "source": "fagelbla",
+    "tmdb": {
+      "id": 1170608,
+      "title": "Dune: Part Three",
+      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "release_date": "2026-12-15",
+      "rating": 0.0,
+      "vote_count": 0,
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "backdrop_path": "/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "imdb_id": "tt31378509",
+      "runtime": 150,
+      "budget": 200000000,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "dune-part-three",
+    "url": "https://biofagelbla.se/program/",
+    "title": "Dune: Part Three",
+    "director": "Denis Villeneuve",
+    "duration": "2h 25 mins",
+    "language": "Engelska",
+    "showtimes": [
+      {
+        "datetime": "2026-12-26T20:30:00+01:00",
+        "display_text": "Lördag, 26th December 20:30",
+        "time": "20:30",
+        "date_section": "Lördag, 26th December",
+        "ticket_url": "https://biofagelbla.se/movie/dune-part-three/?showtime=61712",
+        "showtime_id": "61712",
+        "normalized_datetime": "2026-12-26T20:30:00",
+        "normalized_date": "26.12",
+        "normalized_time": "20:30"
+      }
+    ],
+    "cinemas": [
+      "Bio Fågel Blå Stockholm"
+    ],
+    "scraped_at": "2026-12-03T06:02:23.779400+00:00",
+    "source": "fagelbla",
+    "tmdb": {
+      "id": 1170608,
+      "title": "Dune: Part Three",
+      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "release_date": "2026-12-15",
+      "rating": 0.0,
+      "vote_count": 0,
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "backdrop_path": "/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "imdb_id": "tt31378509",
+      "runtime": 150,
+      "budget": 200000000,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "dune-part-three",
+    "url": "https://biofagelbla.se/program/",
+    "title": "Dune: Part Three",
+    "director": "Denis Villeneuve",
+    "duration": "2h 25 mins",
+    "language": "Engelska",
+    "showtimes": [
+      {
+        "datetime": "2026-12-27T15:30:00+01:00",
+        "display_text": "Söndag, 27th December 15:30",
+        "time": "15:30",
+        "date_section": "Söndag, 27th December",
+        "ticket_url": "https://biofagelbla.se/movie/dune-part-three/?showtime=61700",
+        "showtime_id": "61700",
+        "normalized_datetime": "2026-12-27T15:30:00",
+        "normalized_date": "27.12",
+        "normalized_time": "15:30"
+      }
+    ],
+    "cinemas": [
+      "Bio Fågel Blå Stockholm"
+    ],
+    "scraped_at": "2026-12-03T06:02:23.779527+00:00",
+    "source": "fagelbla",
+    "tmdb": {
+      "id": 1170608,
+      "title": "Dune: Part Three",
+      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "release_date": "2026-12-15",
+      "rating": 0.0,
+      "vote_count": 0,
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "backdrop_path": "/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "imdb_id": "tt31378509",
+      "runtime": 150,
+      "budget": 200000000,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "dune-part-three",
+    "url": "https://biofagelbla.se/program/",
+    "title": "Dune: Part Three",
+    "director": "Denis Villeneuve",
+    "duration": "2h 25 mins",
+    "language": "Engelska",
+    "showtimes": [
+      {
+        "datetime": "2026-12-29T20:20:00+01:00",
+        "display_text": "Tisdag, 29th December 20:20",
+        "time": "20:20",
+        "date_section": "Tisdag, 29th December",
+        "ticket_url": "https://biofagelbla.se/movie/dune-part-three/?showtime=61708",
+        "showtime_id": "61708",
+        "normalized_datetime": "2026-12-29T20:20:00",
+        "normalized_date": "29.12",
+        "normalized_time": "20:20"
+      }
+    ],
+    "cinemas": [
+      "Bio Fågel Blå Stockholm"
+    ],
+    "scraped_at": "2026-12-03T06:02:23.779693+00:00",
+    "source": "fagelbla",
+    "tmdb": {
+      "id": 1170608,
+      "title": "Dune: Part Three",
+      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "release_date": "2026-12-15",
+      "rating": 0.0,
+      "vote_count": 0,
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "backdrop_path": "/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "imdb_id": "tt31378509",
+      "runtime": 150,
+      "budget": 200000000,
+      "revenue": 0
     }
   },
   {
@@ -489,7 +811,54 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-02T00:55:02.946251+00:00",
+    "scraped_at": "2026-12-03T06:02:23.779794+00:00",
+    "source": "fagelbla",
+    "tmdb": {
+      "id": 164,
+      "title": "Breakfast at Tiffany's",
+      "overview": "Holly Golightly is an eccentric New York City playgirl determined to marry a Brazilian millionaire. But when young writer Paul Varjak moves into her apartment building, her past threatens to get in their way.",
+      "release_date": "1961-10-06",
+      "rating": 7.607,
+      "vote_count": 4652,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Drama"
+      ],
+      "poster_path": "/79xm4gXw4l7A5D0XukUOJRocFYQ.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/79xm4gXw4l7A5D0XukUOJRocFYQ.jpg",
+      "backdrop_path": "/jXZ2tyJl44yKvh22I6ooQwU5rFM.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/jXZ2tyJl44yKvh22I6ooQwU5rFM.jpg",
+      "imdb_id": "tt0054698",
+      "runtime": 115,
+      "budget": 2500000,
+      "revenue": 9500000
+    }
+  },
+  {
+    "film_id": "breakfast-at-tiffanys",
+    "url": "https://biofagelbla.se/program/",
+    "title": "Breakfast at Tiffany’s",
+    "director": "Blake Edwards",
+    "duration": "1h 55 mins",
+    "language": "Engelska",
+    "showtimes": [
+      {
+        "datetime": "2027-01-30T10:30:00+01:00",
+        "display_text": "Lördag, 30th Januari 10:30",
+        "time": "10:30",
+        "date_section": "Lördag, 30th Januari",
+        "ticket_url": "https://biofagelbla.se/movie/breakfast-at-tiffanys/?showtime=61864",
+        "showtime_id": "61864",
+        "normalized_datetime": "2027-01-30T10:30:00",
+        "normalized_date": "30.01.2027",
+        "normalized_time": "10:30"
+      }
+    ],
+    "cinemas": [
+      "Bio Fågel Blå Stockholm"
+    ],
+    "scraped_at": "2026-12-03T06:02:23.779939+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 164,

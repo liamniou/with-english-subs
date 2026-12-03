@@ -16,7 +16,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-02T00:54:17.332739"
+    "scraped_at": "2026-12-03T06:01:29.869620"
   },
   {
     "film_id": "10040",
@@ -35,7 +35,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-02T00:54:24.500000",
+    "scraped_at": "2026-12-03T06:01:38.375840",
     "tmdb": {
       "id": 19,
       "title": "Metropolis",
@@ -74,7 +74,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-02T00:54:33.353019"
+    "scraped_at": "2026-12-03T06:01:48.533042"
   },
   {
     "film_id": "14116",
@@ -93,7 +93,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-02T00:54:38.273504",
+    "scraped_at": "2026-12-03T06:01:53.752626",
     "tmdb": {
       "id": 1136837,
       "title": "Caught by the Tides",
@@ -131,7 +131,7 @@
     "cinemas": [
       "Bio Skandia"
     ],
-    "scraped_at": "2026-12-02T00:54:41.550870",
+    "scraped_at": "2026-12-03T06:01:57.427578",
     "tmdb": {
       "id": 68004,
       "title": "Center Stage",
@@ -171,7 +171,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-02T00:54:46.501330",
+    "scraped_at": "2026-12-03T06:02:02.917413",
     "tmdb": {
       "id": 47612,
       "title": "Au Bonheur des Dames",
@@ -210,7 +210,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-02T00:54:51.522514",
+    "scraped_at": "2026-12-03T06:02:09.071778",
     "tmdb": {
       "id": 59484,
       "title": "Le Pont du Nord",
@@ -250,7 +250,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-02T00:54:54.642897",
+    "scraped_at": "2026-12-03T06:02:12.685032",
     "tmdb": {
       "id": 221723,
       "title": "Derailed",
@@ -290,14 +290,14 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-02T00:54:57.772441",
+    "scraped_at": "2026-12-03T06:02:16.183085",
     "tmdb": {
       "id": 181735,
       "title": "A Fishy Story",
       "overview": "An aspiring starlet arrives in the Fragrant Harbor with dreams of becoming a star, whilst striking up a friendship with a wannabe cabbie who lives in the same apartment building.",
       "release_date": "1989-07-08",
-      "rating": 6.6,
-      "vote_count": 8,
+      "rating": 6.333,
+      "vote_count": 9,
       "genres": [
         "Drama",
         "Comedy"
