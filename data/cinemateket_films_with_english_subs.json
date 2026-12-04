@@ -1,24 +1,5 @@
 [
   {
-    "film_id": "14098",
-    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14098&cityId=1",
-    "title": "Originaltitel: Histoire(s) du cinéma 4a & Fel man",
-    "director": "",
-    "showtimes": [
-      {
-        "datetime": "",
-        "display_text": "tor 3/12 kl. 18:00",
-        "normalized_datetime": "2026-12-03T18:00:00",
-        "normalized_date": "03.12",
-        "normalized_time": "18:00"
-      }
-    ],
-    "cinemas": [
-      "Filmhuset - Bio Victor"
-    ],
-    "scraped_at": "2026-12-03T06:01:29.869620"
-  },
-  {
     "film_id": "10040",
     "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=10040&cityId=1",
     "title": "Originaltitel: Metoroporisu",
@@ -35,14 +16,14 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-03T06:01:38.375840",
+    "scraped_at": "2026-12-04T06:42:20.983865",
     "tmdb": {
       "id": 19,
       "title": "Metropolis",
       "overview": "In a futuristic city sharply divided between the rich and the poor, the son of the city's mastermind meets a prophet who predicts the coming of a savior to mediate their differences.",
       "release_date": "1927-01-10",
       "rating": 8.084,
-      "vote_count": 3284,
+      "vote_count": 3285,
       "genres": [
         "Drama",
         "Science Fiction"
@@ -74,7 +55,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-03T06:01:48.533042"
+    "scraped_at": "2026-12-04T06:42:32.431502"
   },
   {
     "film_id": "14116",
@@ -93,7 +74,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-03T06:01:53.752626",
+    "scraped_at": "2026-12-04T06:42:39.159684",
     "tmdb": {
       "id": 1136837,
       "title": "Caught by the Tides",
@@ -131,14 +112,14 @@
     "cinemas": [
       "Bio Skandia"
     ],
-    "scraped_at": "2026-12-03T06:01:57.427578",
+    "scraped_at": "2026-12-04T06:42:43.349307",
     "tmdb": {
       "id": 68004,
       "title": "Center Stage",
       "overview": "Based on the tragic true story of China's first prima donna of the silver screen, Ruan Lingyu, chronicling her rise to fame as a movie actress in Shanghai during the 1930s.",
       "release_date": "1991-11-29",
-      "rating": 7.3,
-      "vote_count": 96,
+      "rating": 7.299,
+      "vote_count": 97,
       "genres": [
         "Drama",
         "Romance",
@@ -171,7 +152,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-03T06:02:02.917413",
+    "scraped_at": "2026-12-04T06:42:49.887165",
     "tmdb": {
       "id": 47612,
       "title": "Au Bonheur des Dames",
@@ -210,7 +191,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-03T06:02:09.071778",
+    "scraped_at": "2026-12-04T06:42:56.582623",
     "tmdb": {
       "id": 59484,
       "title": "Le Pont du Nord",
@@ -250,7 +231,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-03T06:02:12.685032",
+    "scraped_at": "2026-12-04T06:43:00.595446",
     "tmdb": {
       "id": 221723,
       "title": "Derailed",
@@ -290,7 +271,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-03T06:02:16.183085",
+    "scraped_at": "2026-12-04T06:43:04.694019",
     "tmdb": {
       "id": 181735,
       "title": "A Fishy Story",

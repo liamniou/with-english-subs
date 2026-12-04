@@ -25,7 +25,7 @@
           "date": "2026-12-10",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 76,
+          "ticketsSold": 85,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -63,7 +63,7 @@
           "date": "2026-12-17",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 63,
+          "ticketsSold": 65,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -86,7 +86,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-03T06:00:45.963257",
+    "scraped_at": "2026-12-04T06:41:29.538061",
     "source": "biorio"
   },
   {
@@ -115,7 +115,7 @@
           "date": "2026-12-12",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 32,
+          "ticketsSold": 34,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -139,7 +139,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-03T06:00:48.901645",
+    "scraped_at": "2026-12-04T06:41:32.303794",
     "source": "biorio",
     "tmdb": {
       "id": 5961,
@@ -208,7 +208,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-03T06:01:03.494649",
+    "scraped_at": "2026-12-04T06:41:48.593789",
     "source": "biorio",
     "tmdb": {
       "id": 34070,
@@ -257,7 +257,7 @@
           "date": "2026-12-15",
           "time": "20:40",
           "capacity": 180,
-          "ticketsSold": 145,
+          "ticketsSold": 147,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -296,7 +296,7 @@
           "date": "2026-12-16",
           "time": "10:00",
           "capacity": 180,
-          "ticketsSold": 2,
+          "ticketsSold": 8,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -334,7 +334,7 @@
           "date": "2026-12-16",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 72,
+          "ticketsSold": 74,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -369,7 +369,7 @@
           "date": "2026-12-18",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 28,
+          "ticketsSold": 30,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -477,7 +477,7 @@
           "date": "2026-12-23",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 2,
+          "ticketsSold": 4,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -512,7 +512,7 @@
           "date": "2026-12-29",
           "time": "19:50",
           "capacity": 180,
-          "ticketsSold": 0,
+          "ticketsSold": 1,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -534,7 +534,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-03T06:01:09.052369",
+    "scraped_at": "2026-12-04T06:41:54.580705",
     "source": "biorio"
   }
 ]
