@@ -25,7 +25,7 @@
           "date": "2026-12-10",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 85,
+          "ticketsSold": 95,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -63,7 +63,7 @@
           "date": "2026-12-17",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 65,
+          "ticketsSold": 76,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -86,7 +86,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-04T06:41:29.538061",
+    "scraped_at": "2026-12-05T15:00:29.527996",
     "source": "biorio"
   },
   {
@@ -115,7 +115,7 @@
           "date": "2026-12-12",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 34,
+          "ticketsSold": 38,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -139,15 +139,15 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-04T06:41:32.303794",
+    "scraped_at": "2026-12-05T15:00:32.955300",
     "source": "biorio",
     "tmdb": {
       "id": 5961,
       "title": "Fanny and Alexander",
       "overview": "As children in the loving Ekdahl family, Fanny and Alexander enjoy a happy life with their parents, who run a theater company. After their father dies unexpectedly, however, the siblings end up in a joyless home when their mother, Emilie, marries a stern bishop. The bleak situation gradually grows worse as the bishop becomes more controlling, but dedicated relatives make a valiant attempt to aid Emilie, Fanny and Alexander.",
       "release_date": "1982-12-17",
-      "rating": 7.8,
-      "vote_count": 935,
+      "rating": 7.748,
+      "vote_count": 936,
       "genres": [
         "Fantasy",
         "Drama",
@@ -161,6 +161,75 @@
       "runtime": 188,
       "budget": 6000000,
       "revenue": 6800000
+    }
+  },
+  {
+    "film_id": "dune",
+    "url": "https://www.biorio.se/sv/filmer/dune",
+    "title": "Dune",
+    "director": "David Lynch",
+    "showtimes": [
+      {
+        "datetime": "2026-12-12T19:25:00.000Z",
+        "display_text": "Saturday December 12, 2026 at 19:25",
+        "movie_id": "6083",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/3170",
+        "api_data": {
+          "id": 3170,
+          "movieId": 6083,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2026-12-12T19:25:00.000Z",
+          "endTime": "2026-12-12T21:42:00.000Z",
+          "date": "2026-12-12",
+          "time": "20:25",
+          "capacity": 180,
+          "ticketsSold": 3,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "tags": [],
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2026-12-12T19:25:00",
+        "normalized_date": "12.12",
+        "normalized_time": "19:25"
+      }
+    ],
+    "cinemas": [
+      "Bio Rio Stockholm"
+    ],
+    "scraped_at": "2026-12-05T15:00:34.423579",
+    "source": "biorio",
+    "tmdb": {
+      "id": 841,
+      "title": "Dune",
+      "overview": "In the year 10,191, the most precious substance in the universe is the spice Melange. The spice extends life. The spice expands consciousness. The spice is vital to space travel.  The spice exists on only one planet in the entire universe, the vast desert planet Arrakis, also known as Dune.  Its native inhabitants, the Fremen, have long held a prophecy that a man would come, a messiah who would lead them to true freedom.",
+      "release_date": "1984-12-14",
+      "rating": 6.198,
+      "vote_count": 3658,
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "poster_path": "/4kJmUCE7mkVJjXa7A0g2rY4IGTm.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/4kJmUCE7mkVJjXa7A0g2rY4IGTm.jpg",
+      "backdrop_path": "/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
+      "imdb_id": "tt0087182",
+      "runtime": 136,
+      "budget": 40000000,
+      "revenue": 31502434
     }
   },
   {
@@ -208,7 +277,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-04T06:41:48.593789",
+    "scraped_at": "2026-12-05T15:00:52.349184",
     "source": "biorio",
     "tmdb": {
       "id": 34070,
@@ -257,7 +326,7 @@
           "date": "2026-12-15",
           "time": "20:40",
           "capacity": 180,
-          "ticketsSold": 147,
+          "ticketsSold": 149,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -296,7 +365,7 @@
           "date": "2026-12-16",
           "time": "10:00",
           "capacity": 180,
-          "ticketsSold": 8,
+          "ticketsSold": 14,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -334,7 +403,7 @@
           "date": "2026-12-16",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 74,
+          "ticketsSold": 78,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -369,7 +438,7 @@
           "date": "2026-12-18",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 30,
+          "ticketsSold": 32,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -534,7 +603,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-04T06:41:54.580705",
+    "scraped_at": "2026-12-05T15:00:59.252029",
     "source": "biorio"
   }
 ]

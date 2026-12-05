@@ -1,51 +1,5 @@
 [
   {
-    "film_id": "sparrow",
-    "url": "https://zita.se/wrobel",
-    "title": "Sparrow",
-    "director": "",
-    "genre": "WrobelPolen20241 jan 2024106 minDramaFrån 15 årFolkets Bio StockholmPolskaEngelska",
-    "duration": "",
-    "showtimes": [
-      {
-        "datetime": "",
-        "display_text": "18:30",
-        "time": "18:30",
-        "date": "",
-        "cinema": "(Zita 2)",
-        "source_url": "https://zita.se/pages/ajax-screenings.php?id=6083",
-        "normalized_datetime": "2026-12-04T18:30:00",
-        "normalized_date": "04.12",
-        "normalized_time": "18:30"
-      }
-    ],
-    "cinemas": [
-      "Zita Folkets Bio Stockholm"
-    ],
-    "scraped_at": "2026-12-04T06:44:25.358123+00:00",
-    "source": "zita",
-    "tmdb": {
-      "id": 401981,
-      "title": "Red Sparrow",
-      "overview": "Prima ballerina Dominika Egorova faces a bleak and uncertain future after she suffers an injury that ends her career. She soon turns to Sparrow School, a secret intelligence service that trains exceptional young people to use their minds and bodies as weapons. Dominika emerges as the most dangerous Sparrow after completing the sadistic training process. As she comes to terms with her new abilities, she meets a CIA agent who tries to convince her that he is the only person she can trust.",
-      "release_date": "2018-02-28",
-      "rating": 6.532,
-      "vote_count": 6584,
-      "genres": [
-        "Thriller",
-        "Mystery"
-      ],
-      "poster_path": "/cdefNr6aS00IwVbSlxdFJnfmzKh.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/cdefNr6aS00IwVbSlxdFJnfmzKh.jpg",
-      "backdrop_path": "/sGzuQYSTwJvLBc2PnuSVLHhuFeh.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/sGzuQYSTwJvLBc2PnuSVLHhuFeh.jpg",
-      "imdb_id": "tt2873282",
-      "runtime": 140,
-      "budget": 69000000,
-      "revenue": 151572634
-    }
-  },
-  {
     "film_id": "the-bog",
     "url": "https://zita.se/the-bog",
     "title": "The Bog",
@@ -55,9 +9,9 @@
     "showtimes": [
       {
         "datetime": "",
-        "display_text": "i morgon 20:30",
+        "display_text": "20:30",
         "time": "20:30",
-        "date": "i morgon",
+        "date": "",
         "cinema": "(Zita 2)",
         "source_url": "https://zita.se/pages/ajax-screenings.php?id=6084",
         "normalized_datetime": "2026-12-05T20:30:00",
@@ -68,7 +22,7 @@
     "cinemas": [
       "Zita Folkets Bio Stockholm"
     ],
-    "scraped_at": "2026-12-04T06:44:26.663562+00:00",
+    "scraped_at": "2026-12-05T15:03:43.700219+00:00",
     "source": "zita",
     "tmdb": {
       "id": 941406,
