@@ -1,44 +1,5 @@
 [
   {
-    "film_id": "10040",
-    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=10040&cityId=1",
-    "title": "Originaltitel: Metoroporisu",
-    "director": "",
-    "showtimes": [
-      {
-        "datetime": "",
-        "display_text": "lör 5/12 kl. 17:00",
-        "normalized_datetime": "2026-12-05T17:00:00",
-        "normalized_date": "05.12",
-        "normalized_time": "17:00"
-      }
-    ],
-    "cinemas": [
-      "Filmhuset - Bio Victor"
-    ],
-    "scraped_at": "2026-12-05T15:01:20.752491",
-    "tmdb": {
-      "id": 19,
-      "title": "Metropolis",
-      "overview": "In a futuristic city sharply divided between the rich and the poor, the son of the city's mastermind meets a prophet who predicts the coming of a savior to mediate their differences.",
-      "release_date": "1927-01-10",
-      "rating": 8.084,
-      "vote_count": 3285,
-      "genres": [
-        "Drama",
-        "Science Fiction"
-      ],
-      "poster_path": "/kr9wXRN23zLuWJIelahas1mtnYj.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/kr9wXRN23zLuWJIelahas1mtnYj.jpg",
-      "backdrop_path": "/eeMoFKxjjiCi6iep2GEZtSAMYIr.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/eeMoFKxjjiCi6iep2GEZtSAMYIr.jpg",
-      "imdb_id": "tt0017136",
-      "runtime": 148,
-      "budget": 5300000,
-      "revenue": 1350322
-    }
-  },
-  {
     "film_id": "14099",
     "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14099&cityId=1",
     "title": "Originaltitel: Histoire(s) du cinéma 4b & Två filmer av Hollis Frampton",
@@ -55,7 +16,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-05T15:01:31.832655"
+    "scraped_at": "2026-12-06T15:01:41.117516"
   },
   {
     "film_id": "14116",
@@ -74,13 +35,13 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-05T15:01:37.630346",
+    "scraped_at": "2026-12-06T15:01:47.647923",
     "tmdb": {
       "id": 1136837,
       "title": "Caught by the Tides",
       "overview": "Years after her boyfriend left her for the big city and promised to bring her there after he’s settled down, a Chinese woman sets out on a journey to be reunited with him.",
       "release_date": "2024-11-22",
-      "rating": 6.7,
+      "rating": 6.731,
       "vote_count": 67,
       "genres": [
         "Drama"
@@ -112,13 +73,13 @@
     "cinemas": [
       "Bio Skandia"
     ],
-    "scraped_at": "2026-12-05T15:01:41.411958",
+    "scraped_at": "2026-12-06T15:01:51.851427",
     "tmdb": {
       "id": 68004,
       "title": "Center Stage",
       "overview": "Based on the tragic true story of China's first prima donna of the silver screen, Ruan Lingyu, chronicling her rise to fame as a movie actress in Shanghai during the 1930s.",
       "release_date": "1991-11-29",
-      "rating": 7.299,
+      "rating": 7.3,
       "vote_count": 97,
       "genres": [
         "Drama",
@@ -152,7 +113,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-05T15:01:47.339459",
+    "scraped_at": "2026-12-06T15:01:58.464326",
     "tmdb": {
       "id": 47612,
       "title": "Au Bonheur des Dames",
@@ -191,7 +152,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-05T15:01:53.055118",
+    "scraped_at": "2026-12-06T15:02:05.162949",
     "tmdb": {
       "id": 59484,
       "title": "Le Pont du Nord",
@@ -231,7 +192,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-05T15:01:56.835731",
+    "scraped_at": "2026-12-06T15:02:09.388743",
     "tmdb": {
       "id": 221723,
       "title": "Derailed",
@@ -271,7 +232,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-05T15:02:00.588300",
+    "scraped_at": "2026-12-06T15:02:13.455049",
     "tmdb": {
       "id": 181735,
       "title": "A Fishy Story",

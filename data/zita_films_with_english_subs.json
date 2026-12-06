@@ -1,46 +1,90 @@
 [
   {
-    "film_id": "the-bog",
-    "url": "https://zita.se/the-bog",
-    "title": "The Bog",
+    "film_id": "unknown-title",
+    "url": "https://zita.se/det-finns-ett-ljus-som-aldrig-slocknar",
+    "title": "Unknown Title",
     "director": "",
-    "genre": "Lettland20261 jan 2026104 minDramaFrån 15 årFolkets Bio StockholmLettiskaEngelska",
+    "genre": "Jossain on valo joka ei sammuJossain on valo...🔍Finland20251 jan 2025101 minDramaFrån 15 årFolkets Bio StockholmFinskaEngelska",
     "duration": "",
     "showtimes": [
       {
         "datetime": "",
-        "display_text": "20:30",
-        "time": "20:30",
+        "display_text": "18:00",
+        "time": "18:00",
         "date": "",
         "cinema": "(Zita 2)",
-        "source_url": "https://zita.se/pages/ajax-screenings.php?id=6084",
-        "normalized_datetime": "2026-12-05T20:30:00",
-        "normalized_date": "05.12",
-        "normalized_time": "20:30"
+        "source_url": "https://zita.se/pages/ajax-screenings.php?id=6082",
+        "normalized_datetime": "2026-12-06T18:00:00",
+        "normalized_date": "06.12",
+        "normalized_time": "18:00"
       }
     ],
     "cinemas": [
       "Zita Folkets Bio Stockholm"
     ],
-    "scraped_at": "2026-12-05T15:03:43.700219+00:00",
+    "scraped_at": "2026-12-06T15:03:27.305229+00:00",
     "source": "zita",
     "tmdb": {
-      "id": 941406,
-      "title": "The Bog",
-      "overview": "Young artist Toomas Haava returns from Paris, back to his brother's bog farm and wraps himself unintentionally in a conflict with the violent and terrifying Madjak, who is harassing a local girl, Hilda, also known as Wildcat. Enchanted by the mysterious beauty, Toomas finds himself in the middle of a fight for love.",
-      "release_date": "2022-02-18",
-      "rating": 3.3,
-      "vote_count": 3,
+      "id": 949470,
+      "title": "Unknown Title",
+      "overview": "A short film by Andrei Ventslova",
+      "release_date": "1988-04-15",
+      "rating": 0.0,
+      "vote_count": 0,
       "genres": [
-        "Thriller",
         "Drama"
       ],
-      "poster_path": "/6OEmLsZeFtWmuKbK01N1S9ELL9V.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/6OEmLsZeFtWmuKbK01N1S9ELL9V.jpg",
-      "backdrop_path": "/pSo3DwSzweXR0pshSYpZ2JQobam.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/pSo3DwSzweXR0pshSYpZ2JQobam.jpg",
-      "imdb_id": "tt13295004",
-      "runtime": 90,
+      "poster_path": "/1U2zAtbNDW8UD8iZYEZTWjCzdVE.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/1U2zAtbNDW8UD8iZYEZTWjCzdVE.jpg",
+      "backdrop_path": "/67Un7tVRNjBr2Z5TLpxSYGob9f8.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/67Un7tVRNjBr2Z5TLpxSYGob9f8.jpg",
+      "imdb_id": null,
+      "runtime": 1,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "unknown-title",
+    "url": "https://zita.se/the-scent-of-things",
+    "title": "Unknown Title",
+    "director": "",
+    "genre": "A Memória do Cheiro das CoisasA Memória do...🔍Portugal20251 jan 202596 minDramaFrån 15 årFolkets Bio StockholmPortugisiskaEngelska",
+    "duration": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "16:00",
+        "time": "16:00",
+        "date": "",
+        "cinema": "(Zita 2)",
+        "source_url": "https://zita.se/pages/ajax-screenings.php?id=6087",
+        "normalized_datetime": "2026-12-06T16:00:00",
+        "normalized_date": "06.12",
+        "normalized_time": "16:00"
+      }
+    ],
+    "cinemas": [
+      "Zita Folkets Bio Stockholm"
+    ],
+    "scraped_at": "2026-12-06T15:03:48.462993+00:00",
+    "source": "zita",
+    "tmdb": {
+      "id": 949470,
+      "title": "Unknown Title",
+      "overview": "A short film by Andrei Ventslova",
+      "release_date": "1988-04-15",
+      "rating": 0.0,
+      "vote_count": 0,
+      "genres": [
+        "Drama"
+      ],
+      "poster_path": "/1U2zAtbNDW8UD8iZYEZTWjCzdVE.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/1U2zAtbNDW8UD8iZYEZTWjCzdVE.jpg",
+      "backdrop_path": "/67Un7tVRNjBr2Z5TLpxSYGob9f8.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/67Un7tVRNjBr2Z5TLpxSYGob9f8.jpg",
+      "imdb_id": null,
+      "runtime": 1,
       "budget": 0,
       "revenue": 0
     }
