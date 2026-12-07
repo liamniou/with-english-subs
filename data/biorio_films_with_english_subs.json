@@ -25,7 +25,7 @@
           "date": "2026-12-10",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 95,
+          "ticketsSold": 106,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -63,7 +63,7 @@
           "date": "2026-12-17",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 86,
+          "ticketsSold": 101,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -81,12 +81,50 @@
         "normalized_datetime": "2026-12-17T17:00:00",
         "normalized_date": "17.12",
         "normalized_time": "17:00"
+      },
+      {
+        "datetime": "2026-12-22T17:00:00.000Z",
+        "display_text": "Tuesday December 22, 2026 at 17:00",
+        "movie_id": "5678",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/3188",
+        "api_data": {
+          "id": 3188,
+          "movieId": 5678,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2026-12-22T17:00:00.000Z",
+          "endTime": "2026-12-22T18:32:00.000Z",
+          "date": "2026-12-22",
+          "time": "18:00",
+          "capacity": 180,
+          "ticketsSold": 2,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "category": "Snowtime",
+          "tags": [
+            "Snowtime"
+          ],
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2026-12-22T17:00:00",
+        "normalized_date": "22.12",
+        "normalized_time": "17:00"
       }
     ],
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:00:40.167797",
+    "scraped_at": "2026-12-07T18:05:57.775273",
     "source": "biorio"
   },
   {
@@ -115,7 +153,7 @@
           "date": "2026-12-12",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 44,
+          "ticketsSold": 48,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -139,7 +177,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:00:43.986798",
+    "scraped_at": "2026-12-07T18:06:01.231244",
     "source": "biorio",
     "tmdb": {
       "id": 5961,
@@ -189,7 +227,7 @@
           "date": "2026-12-12",
           "time": "20:25",
           "capacity": 180,
-          "ticketsSold": 3,
+          "ticketsSold": 13,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -208,7 +246,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:00:45.112240",
+    "scraped_at": "2026-12-07T18:06:02.306559",
     "source": "biorio",
     "tmdb": {
       "id": 841,
@@ -216,7 +254,7 @@
       "overview": "In the year 10,191, the most precious substance in the universe is the spice Melange. The spice extends life. The spice expands consciousness. The spice is vital to space travel.  The spice exists on only one planet in the entire universe, the vast desert planet Arrakis, also known as Dune.  Its native inhabitants, the Fremen, have long held a prophecy that a man would come, a messiah who would lead them to true freedom.",
       "release_date": "1984-12-14",
       "rating": 6.2,
-      "vote_count": 3659,
+      "vote_count": 3663,
       "genres": [
         "Action",
         "Science Fiction",
@@ -277,7 +315,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:01:09.174117",
+    "scraped_at": "2026-12-07T18:06:21.742713",
     "source": "biorio",
     "tmdb": {
       "id": 34070,
@@ -326,7 +364,7 @@
           "date": "2026-12-15",
           "time": "20:40",
           "capacity": 180,
-          "ticketsSold": 149,
+          "ticketsSold": 150,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -365,7 +403,7 @@
           "date": "2026-12-16",
           "time": "10:00",
           "capacity": 180,
-          "ticketsSold": 14,
+          "ticketsSold": 20,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -403,7 +441,7 @@
           "date": "2026-12-16",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 81,
+          "ticketsSold": 89,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -438,7 +476,7 @@
           "date": "2026-12-18",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 32,
+          "ticketsSold": 34,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -473,7 +511,7 @@
           "date": "2026-12-19",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 39,
+          "ticketsSold": 44,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -511,7 +549,7 @@
           "date": "2026-12-19",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 37,
+          "ticketsSold": 45,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -562,6 +600,79 @@
         "normalized_time": "17:00"
       },
       {
+        "datetime": "2026-12-25T09:30:00.000Z",
+        "display_text": "Friday December 25, 2026 at 09:30",
+        "movie_id": "5847",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/3184",
+        "api_data": {
+          "id": 3184,
+          "movieId": 5847,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2026-12-25T09:30:00.000Z",
+          "endTime": "2026-12-25T11:55:00.000Z",
+          "date": "2026-12-25",
+          "time": "10:30",
+          "capacity": 180,
+          "ticketsSold": 2,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "category": "Frukostbio",
+          "tags": [
+            "Frukostbio"
+          ],
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2026-12-25T09:30:00",
+        "normalized_date": "25.12",
+        "normalized_time": "09:30"
+      },
+      {
+        "datetime": "2026-12-25T19:30:00.000Z",
+        "display_text": "Friday December 25, 2026 at 19:30",
+        "movie_id": "5847",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/3190",
+        "api_data": {
+          "id": 3190,
+          "movieId": 5847,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2026-12-25T19:30:00.000Z",
+          "endTime": "2026-12-25T21:55:00.000Z",
+          "date": "2026-12-25",
+          "time": "20:30",
+          "capacity": 180,
+          "ticketsSold": 0,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "tags": [],
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2026-12-25T19:30:00",
+        "normalized_date": "25.12",
+        "normalized_time": "19:30"
+      },
+      {
         "datetime": "2026-12-29T18:50:00.000Z",
         "display_text": "Tuesday December 29, 2026 at 18:50",
         "movie_id": "5847",
@@ -603,7 +714,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:01:17.118988",
+    "scraped_at": "2026-12-07T18:06:29.238913",
     "source": "biorio"
   }
 ]

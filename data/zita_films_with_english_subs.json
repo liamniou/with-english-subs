@@ -1,90 +1,45 @@
 [
   {
-    "film_id": "unknown-title",
-    "url": "https://zita.se/det-finns-ett-ljus-som-aldrig-slocknar",
-    "title": "Unknown Title",
+    "film_id": "cutting-through-rocks",
+    "url": "https://zita.se/cutting-through-rocks",
+    "title": "Cutting Through Rocks",
     "director": "",
-    "genre": "Jossain on valo joka ei sammuJossain on valo...🔍Finland20251 jan 2025101 minDramaFrån 15 årFolkets Bio StockholmFinskaEngelska",
+    "genre": "Iran202595 minDokumentärFrån 15 år...🔍Azeri, turkiska, farsiEngelska",
     "duration": "",
     "showtimes": [
       {
         "datetime": "",
-        "display_text": "18:00",
-        "time": "18:00",
+        "display_text": "19:00",
+        "time": "19:00",
         "date": "",
         "cinema": "(Zita 2)",
-        "source_url": "https://zita.se/pages/ajax-screenings.php?id=6082",
-        "normalized_datetime": "2026-12-06T18:00:00",
-        "normalized_date": "06.12",
-        "normalized_time": "18:00"
+        "source_url": "https://zita.se/pages/ajax-screenings.php?id=6002",
+        "normalized_datetime": "2026-12-07T19:00:00",
+        "normalized_date": "07.12",
+        "normalized_time": "19:00"
       }
     ],
     "cinemas": [
       "Zita Folkets Bio Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:03:27.305229+00:00",
+    "scraped_at": "2026-12-07T18:08:20.955717+00:00",
     "source": "zita",
     "tmdb": {
-      "id": 949470,
-      "title": "Unknown Title",
-      "overview": "A short film by Andrei Ventslova",
-      "release_date": "1988-04-15",
-      "rating": 0.0,
-      "vote_count": 0,
+      "id": 1400793,
+      "title": "Cutting Through Rocks",
+      "overview": "37-year-old Sara Shahverdi, a motorcycle riding, land owning, former midwife-turned-fierce citizen advocate and recent divorcée, just won a landslide local election in her remote Iranian village and everyone has an opinion about it.",
+      "release_date": "2025-09-27",
+      "rating": 7.5,
+      "vote_count": 19,
       "genres": [
-        "Drama"
+        "Documentary"
       ],
-      "poster_path": "/1U2zAtbNDW8UD8iZYEZTWjCzdVE.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/1U2zAtbNDW8UD8iZYEZTWjCzdVE.jpg",
-      "backdrop_path": "/67Un7tVRNjBr2Z5TLpxSYGob9f8.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/67Un7tVRNjBr2Z5TLpxSYGob9f8.jpg",
-      "imdb_id": null,
-      "runtime": 1,
-      "budget": 0,
-      "revenue": 0
-    }
-  },
-  {
-    "film_id": "unknown-title",
-    "url": "https://zita.se/the-scent-of-things",
-    "title": "Unknown Title",
-    "director": "",
-    "genre": "A Memória do Cheiro das CoisasA Memória do...🔍Portugal20251 jan 202596 minDramaFrån 15 årFolkets Bio StockholmPortugisiskaEngelska",
-    "duration": "",
-    "showtimes": [
-      {
-        "datetime": "",
-        "display_text": "16:00",
-        "time": "16:00",
-        "date": "",
-        "cinema": "(Zita 2)",
-        "source_url": "https://zita.se/pages/ajax-screenings.php?id=6087",
-        "normalized_datetime": "2026-12-06T16:00:00",
-        "normalized_date": "06.12",
-        "normalized_time": "16:00"
-      }
-    ],
-    "cinemas": [
-      "Zita Folkets Bio Stockholm"
-    ],
-    "scraped_at": "2026-12-06T15:03:48.462993+00:00",
-    "source": "zita",
-    "tmdb": {
-      "id": 949470,
-      "title": "Unknown Title",
-      "overview": "A short film by Andrei Ventslova",
-      "release_date": "1988-04-15",
-      "rating": 0.0,
-      "vote_count": 0,
-      "genres": [
-        "Drama"
-      ],
-      "poster_path": "/1U2zAtbNDW8UD8iZYEZTWjCzdVE.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/1U2zAtbNDW8UD8iZYEZTWjCzdVE.jpg",
-      "backdrop_path": "/67Un7tVRNjBr2Z5TLpxSYGob9f8.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/67Un7tVRNjBr2Z5TLpxSYGob9f8.jpg",
-      "imdb_id": null,
-      "runtime": 1,
+      "poster_path": "/qefjf5TeM0uRzrFU2c4xYt6ew9z.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/qefjf5TeM0uRzrFU2c4xYt6ew9z.jpg",
+      "backdrop_path": "/rm6GcZxiBKze5haKZDxvKg7Uifv.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/rm6GcZxiBKze5haKZDxvKg7Uifv.jpg",
+      "imdb_id": "tt10196414",
+      "runtime": 95,
       "budget": 0,
       "revenue": 0
     }

@@ -1,31 +1,5 @@
 [
   {
-    "film_id": "fanny-och-alexander--complete-version",
-    "url": "https://biofagelbla.se/program/",
-    "title": "Fanny och Alexander – Complete version",
-    "director": "Ingmar Bergman",
-    "duration": "5h 12 mins",
-    "language": "Svensk",
-    "showtimes": [
-      {
-        "datetime": "2026-12-06T10:00:00+01:00",
-        "display_text": "Söndag, 6th December 10:00",
-        "time": "10:00",
-        "date_section": "Söndag, 6th December",
-        "ticket_url": "https://biofagelbla.se/movie/fanny-och-alexander/?showtime=60389",
-        "showtime_id": "60389",
-        "normalized_datetime": "2026-12-06T10:00:00",
-        "normalized_date": "06.12",
-        "normalized_time": "10:00"
-      }
-    ],
-    "cinemas": [
-      "Bio Fågel Blå Stockholm"
-    ],
-    "scraped_at": "2026-12-06T15:02:20.579352+00:00",
-    "source": "fagelbla"
-  },
-  {
     "film_id": "trading-places",
     "url": "https://biofagelbla.se/program/",
     "title": "Trading Places",
@@ -48,15 +22,15 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:02:20.579619+00:00",
+    "scraped_at": "2026-12-07T18:07:25.298808+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1621,
       "title": "Trading Places",
       "overview": "A snobbish investor and a wily street con-artist find their positions reversed as part of a bet by two callous millionaires.",
       "release_date": "1983-06-07",
-      "rating": 7.2,
-      "vote_count": 3873,
+      "rating": 7.236,
+      "vote_count": 3874,
       "genres": [
         "Comedy"
       ],
@@ -93,7 +67,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:02:20.579745+00:00",
+    "scraped_at": "2026-12-07T18:07:25.298939+00:00",
     "source": "fagelbla"
   },
   {
@@ -119,7 +93,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:02:20.579866+00:00",
+    "scraped_at": "2026-12-07T18:07:25.299079+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
@@ -134,8 +108,8 @@
       ],
       "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop_path": "/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "imdb_id": "tt31378509",
       "runtime": 151,
       "budget": 200000000,
@@ -165,7 +139,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:02:20.579943+00:00",
+    "scraped_at": "2026-12-07T18:07:25.299168+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
@@ -180,8 +154,8 @@
       ],
       "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop_path": "/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "imdb_id": "tt31378509",
       "runtime": 151,
       "budget": 200000000,
@@ -211,7 +185,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:02:20.580047+00:00",
+    "scraped_at": "2026-12-07T18:07:25.299267+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
@@ -226,8 +200,8 @@
       ],
       "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop_path": "/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "imdb_id": "tt31378509",
       "runtime": 151,
       "budget": 200000000,
@@ -257,7 +231,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:02:20.580119+00:00",
+    "scraped_at": "2026-12-07T18:07:25.299341+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
@@ -272,8 +246,8 @@
       ],
       "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop_path": "/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "imdb_id": "tt31378509",
       "runtime": 151,
       "budget": 200000000,
@@ -303,15 +277,15 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:02:20.581111+00:00",
+    "scraped_at": "2026-12-07T18:07:25.299462+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 20334,
       "title": "The Shop Around the Corner",
       "overview": "Two employees at a gift shop can barely stand one another, without realising that they are falling in love through the post as each other's anonymous pen pal.",
       "release_date": "1940-01-12",
-      "rating": 8.042,
-      "vote_count": 901,
+      "rating": 8.038,
+      "vote_count": 902,
       "genres": [
         "Comedy",
         "Drama",
@@ -350,7 +324,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:02:20.581273+00:00",
+    "scraped_at": "2026-12-07T18:07:25.300596+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
@@ -365,8 +339,8 @@
       ],
       "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop_path": "/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "imdb_id": "tt31378509",
       "runtime": 151,
       "budget": 200000000,
@@ -396,7 +370,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:02:20.581393+00:00",
+    "scraped_at": "2026-12-07T18:07:25.300748+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
@@ -411,8 +385,8 @@
       ],
       "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop_path": "/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "imdb_id": "tt31378509",
       "runtime": 151,
       "budget": 200000000,
@@ -442,7 +416,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:02:20.581500+00:00",
+    "scraped_at": "2026-12-07T18:07:25.300885+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
@@ -457,8 +431,8 @@
       ],
       "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop_path": "/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "imdb_id": "tt31378509",
       "runtime": 151,
       "budget": 200000000,
@@ -488,7 +462,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:02:20.581572+00:00",
+    "scraped_at": "2026-12-07T18:07:25.300970+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 562,
@@ -496,7 +470,7 @@
       "overview": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has manages to escape... An off-duty cop hiding somewhere inside. He's alone, tired... and the only chance anyone has got.",
       "release_date": "1988-07-15",
       "rating": 7.818,
-      "vote_count": 12953,
+      "vote_count": 12957,
       "genres": [
         "Action",
         "Thriller"
@@ -534,15 +508,15 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:02:20.581762+00:00",
+    "scraped_at": "2026-12-07T18:07:25.301143+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1585,
       "title": "It's a Wonderful Life",
       "overview": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin.",
       "release_date": "1946-12-20",
-      "rating": 8.279,
-      "vote_count": 5212,
+      "rating": 8.3,
+      "vote_count": 5214,
       "genres": [
         "Drama",
         "Family",
@@ -581,7 +555,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:02:20.581855+00:00",
+    "scraped_at": "2026-12-07T18:07:25.301230+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
@@ -596,8 +570,8 @@
       ],
       "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop_path": "/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "imdb_id": "tt31378509",
       "runtime": 151,
       "budget": 200000000,
@@ -627,7 +601,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:02:20.581971+00:00",
+    "scraped_at": "2026-12-07T18:07:25.301404+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
@@ -642,8 +616,8 @@
       ],
       "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop_path": "/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "imdb_id": "tt31378509",
       "runtime": 151,
       "budget": 200000000,
@@ -673,7 +647,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:02:20.582076+00:00",
+    "scraped_at": "2026-12-07T18:07:25.301521+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
@@ -688,8 +662,8 @@
       ],
       "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop_path": "/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "imdb_id": "tt31378509",
       "runtime": 151,
       "budget": 200000000,
@@ -719,7 +693,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:02:20.582184+00:00",
+    "scraped_at": "2026-12-07T18:07:25.301651+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
@@ -734,8 +708,8 @@
       ],
       "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop_path": "/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "imdb_id": "tt31378509",
       "runtime": 151,
       "budget": 200000000,
@@ -765,7 +739,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:02:20.582319+00:00",
+    "scraped_at": "2026-12-07T18:07:25.301814+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
@@ -780,8 +754,8 @@
       ],
       "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop_path": "/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "imdb_id": "tt31378509",
       "runtime": 151,
       "budget": 200000000,
@@ -811,7 +785,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:02:20.582402+00:00",
+    "scraped_at": "2026-12-07T18:07:25.301908+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 164,
@@ -819,7 +793,7 @@
       "overview": "Holly Golightly is an eccentric New York City playgirl determined to marry a Brazilian millionaire. But when young writer Paul Varjak moves into her apartment building, her past threatens to get in their way.",
       "release_date": "1961-10-06",
       "rating": 7.607,
-      "vote_count": 4654,
+      "vote_count": 4657,
       "genres": [
         "Comedy",
         "Romance",
@@ -858,7 +832,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-06T15:02:20.582528+00:00",
+    "scraped_at": "2026-12-07T18:07:25.302052+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 164,
@@ -866,7 +840,7 @@
       "overview": "Holly Golightly is an eccentric New York City playgirl determined to marry a Brazilian millionaire. But when young writer Paul Varjak moves into her apartment building, her past threatens to get in their way.",
       "release_date": "1961-10-06",
       "rating": 7.607,
-      "vote_count": 4654,
+      "vote_count": 4657,
       "genres": [
         "Comedy",
         "Romance",

@@ -1,24 +1,5 @@
 [
   {
-    "film_id": "14099",
-    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14099&cityId=1",
-    "title": "Originaltitel: Histoire(s) du cinéma 4b & Två filmer av Hollis Frampton",
-    "director": "",
-    "showtimes": [
-      {
-        "datetime": "",
-        "display_text": "mån 7/12 kl. 18:00",
-        "normalized_datetime": "2026-12-07T18:00:00",
-        "normalized_date": "07.12",
-        "normalized_time": "18:00"
-      }
-    ],
-    "cinemas": [
-      "Filmhuset - Bio Mauritz"
-    ],
-    "scraped_at": "2026-12-06T15:01:41.117516"
-  },
-  {
     "film_id": "14116",
     "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14116&cityId=1",
     "title": "Originaltitel: Feng liu yi dai",
@@ -35,7 +16,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-06T15:01:47.647923",
+    "scraped_at": "2026-12-07T18:06:53.159418",
     "tmdb": {
       "id": 1136837,
       "title": "Caught by the Tides",
@@ -73,7 +54,7 @@
     "cinemas": [
       "Bio Skandia"
     ],
-    "scraped_at": "2026-12-06T15:01:51.851427",
+    "scraped_at": "2026-12-07T18:06:57.639445",
     "tmdb": {
       "id": 68004,
       "title": "Center Stage",
@@ -113,7 +94,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-06T15:01:58.464326",
+    "scraped_at": "2026-12-07T18:07:04.144922",
     "tmdb": {
       "id": 47612,
       "title": "Au Bonheur des Dames",
@@ -152,7 +133,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-06T15:02:05.162949",
+    "scraped_at": "2026-12-07T18:07:10.556657",
     "tmdb": {
       "id": 59484,
       "title": "Le Pont du Nord",
@@ -192,7 +173,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-06T15:02:09.388743",
+    "scraped_at": "2026-12-07T18:07:14.575764",
     "tmdb": {
       "id": 221723,
       "title": "Derailed",
@@ -232,7 +213,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-06T15:02:13.455049",
+    "scraped_at": "2026-12-07T18:07:18.460680",
     "tmdb": {
       "id": 181735,
       "title": "A Fishy Story",
