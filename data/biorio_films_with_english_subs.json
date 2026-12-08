@@ -25,7 +25,7 @@
           "date": "2026-12-10",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 106,
+          "ticketsSold": 114,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -63,7 +63,7 @@
           "date": "2026-12-17",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 101,
+          "ticketsSold": 110,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -102,7 +102,7 @@
           "date": "2026-12-22",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 2,
+          "ticketsSold": 4,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -124,7 +124,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-07T18:05:57.775273",
+    "scraped_at": "2026-12-08T17:31:08.520586",
     "source": "biorio"
   },
   {
@@ -153,7 +153,7 @@
           "date": "2026-12-12",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 48,
+          "ticketsSold": 53,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -177,14 +177,14 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-07T18:06:01.231244",
+    "scraped_at": "2026-12-08T17:31:11.997476",
     "source": "biorio",
     "tmdb": {
       "id": 5961,
       "title": "Fanny and Alexander",
       "overview": "As children in the loving Ekdahl family, Fanny and Alexander enjoy a happy life with their parents, who run a theater company. After their father dies unexpectedly, however, the siblings end up in a joyless home when their mother, Emilie, marries a stern bishop. The bleak situation gradually grows worse as the bishop becomes more controlling, but dedicated relatives make a valiant attempt to aid Emilie, Fanny and Alexander.",
       "release_date": "1982-12-17",
-      "rating": 7.748,
+      "rating": 7.7,
       "vote_count": 936,
       "genres": [
         "Fantasy",
@@ -227,7 +227,7 @@
           "date": "2026-12-12",
           "time": "20:25",
           "capacity": 180,
-          "ticketsSold": 13,
+          "ticketsSold": 14,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -246,7 +246,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-07T18:06:02.306559",
+    "scraped_at": "2026-12-08T17:31:13.249800",
     "source": "biorio",
     "tmdb": {
       "id": 841,
@@ -254,7 +254,7 @@
       "overview": "In the year 10,191, the most precious substance in the universe is the spice Melange. The spice extends life. The spice expands consciousness. The spice is vital to space travel.  The spice exists on only one planet in the entire universe, the vast desert planet Arrakis, also known as Dune.  Its native inhabitants, the Fremen, have long held a prophecy that a man would come, a messiah who would lead them to true freedom.",
       "release_date": "1984-12-14",
       "rating": 6.2,
-      "vote_count": 3663,
+      "vote_count": 3664,
       "genres": [
         "Action",
         "Science Fiction",
@@ -315,7 +315,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-07T18:06:21.742713",
+    "scraped_at": "2026-12-08T17:31:33.297962",
     "source": "biorio",
     "tmdb": {
       "id": 34070,
@@ -336,6 +336,77 @@
       "runtime": 99,
       "budget": 0,
       "revenue": 80334
+    }
+  },
+  {
+    "film_id": "de-alskande-pa-pont-neuf",
+    "url": "https://www.biorio.se/sv/filmer/de-alskande-pa-pont-neuf",
+    "title": "De älskande på Pont-NeufLes Amants du Pont-Neuf · Leos Carax, 1991",
+    "director": "Leos Carax",
+    "showtimes": [
+      {
+        "datetime": "2027-02-07T17:00:00.000Z",
+        "display_text": "Sunday February 07, 2027 at 17:00",
+        "movie_id": "5965",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/3198",
+        "api_data": {
+          "id": 3198,
+          "movieId": 5965,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2027-02-07T17:00:00.000Z",
+          "endTime": "2027-02-07T19:05:00.000Z",
+          "date": "2027-02-07",
+          "time": "18:00",
+          "capacity": 180,
+          "ticketsSold": 0,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "category": "English subtitles",
+          "tags": [
+            "English subtitles"
+          ],
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2027-02-07T17:00:00",
+        "normalized_date": "07.02.2027",
+        "normalized_time": "17:00"
+      }
+    ],
+    "cinemas": [
+      "Bio Rio Stockholm"
+    ],
+    "scraped_at": "2026-12-08T17:31:40.686457",
+    "source": "biorio",
+    "tmdb": {
+      "id": 2767,
+      "title": "The Lovers on the Bridge",
+      "overview": "Set against Paris' oldest bridge, the Pont Neuf, while it was closed for repairs, this film is a love story between two young vagrants: Alex, a would be circus performer addicted to alcohol and sedatives and Michele, a painter driven to a life on the streets because of a failed relationship and an affliction which is slowly turning her blind.",
+      "release_date": "1991-10-16",
+      "rating": 7.4,
+      "vote_count": 408,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "poster_path": "/un81oln6mAv66sqnkgPSpWONUqP.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/un81oln6mAv66sqnkgPSpWONUqP.jpg",
+      "backdrop_path": "/6vWdQxx4yqV5kEeAqtzBHndo3Eg.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/6vWdQxx4yqV5kEeAqtzBHndo3Eg.jpg",
+      "imdb_id": "tt0101318",
+      "runtime": 126,
+      "budget": 28000000,
+      "revenue": 0
     }
   },
   {
@@ -364,7 +435,7 @@
           "date": "2026-12-15",
           "time": "20:40",
           "capacity": 180,
-          "ticketsSold": 150,
+          "ticketsSold": 153,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -403,7 +474,7 @@
           "date": "2026-12-16",
           "time": "10:00",
           "capacity": 180,
-          "ticketsSold": 20,
+          "ticketsSold": 22,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -441,7 +512,7 @@
           "date": "2026-12-16",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 89,
+          "ticketsSold": 91,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -476,7 +547,7 @@
           "date": "2026-12-18",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 34,
+          "ticketsSold": 36,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -511,7 +582,7 @@
           "date": "2026-12-19",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 44,
+          "ticketsSold": 46,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -584,7 +655,7 @@
           "date": "2026-12-23",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 4,
+          "ticketsSold": 5,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -692,7 +763,7 @@
           "date": "2026-12-29",
           "time": "19:50",
           "capacity": 180,
-          "ticketsSold": 1,
+          "ticketsSold": 5,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -714,7 +785,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-07T18:06:29.238913",
+    "scraped_at": "2026-12-08T17:31:42.886326",
     "source": "biorio"
   }
 ]

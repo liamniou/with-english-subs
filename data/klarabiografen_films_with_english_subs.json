@@ -1,54 +1,5 @@
 [
   {
-    "film_id": "doggerland-english-subtitles",
-    "url": "https://kulturhusetstadsteatern.se/bio/doggerland-english-subtitles",
-    "title": "Doggerland (English subtitles)",
-    "director": "",
-    "duration": "1h 16min",
-    "language": "",
-    "description": "A nearly 40-year-old man still living with his mother navigates the cultural landscape of a Swedish city, drifting through conversations, encounters, and daily rituals captured in intimate black-and-white film.",
-    "poster_url": "https://kulturhusetstadsteatern.se/sites/default/files/2026-11/Doggerland.jpg",
-    "showtimes": [
-      {
-        "datetime": "2026-12-07T19:00:00+01:00",
-        "display_text": "Monday 7 December 2026 at 19:00",
-        "time": "19:00",
-        "date_section": "07.12",
-        "ticket_url": "https://tix.kulturhusetstadsteatern.se/sv/buyingflow/tickets/34360/138764/",
-        "tix_event_id": 138764,
-        "tix_event_group_id": 34360,
-        "hall": "Klarabiografen",
-        "normalized_datetime": "2026-12-07T19:00:00",
-        "normalized_date": "07.12",
-        "normalized_time": "19:00"
-      }
-    ],
-    "cinemas": [
-      "Klarabiografen"
-    ],
-    "scraped_at": "2026-12-07T18:07:27.456147+00:00",
-    "source": "klarabiografen",
-    "tmdb": {
-      "id": 769643,
-      "title": "Doggerland",
-      "overview": "An illegal immigrant takes on an underground driving job with an unknown cargo, to gain UK citizenship from his criminal employers.",
-      "release_date": "2019-11-01",
-      "rating": 0.0,
-      "vote_count": 0,
-      "genres": [
-        "Drama"
-      ],
-      "poster_path": "/nNf90VVYTRnVQAGdhWm31cMQyWe.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/nNf90VVYTRnVQAGdhWm31cMQyWe.jpg",
-      "backdrop_path": null,
-      "backdrop_url": null,
-      "imdb_id": "tt10542726",
-      "runtime": 16,
-      "budget": 0,
-      "revenue": 0
-    }
-  },
-  {
     "film_id": "golden-boy-national-theatre",
     "url": "https://kulturhusetstadsteatern.se/bio/golden-boy-national-theatre",
     "title": "Golden Boy (National Theatre)",
@@ -75,7 +26,7 @@
     "cinemas": [
       "Klarabiografen"
     ],
-    "scraped_at": "2026-12-07T18:07:27.456777+00:00",
+    "scraped_at": "2026-12-08T17:32:39.607027+00:00",
     "source": "klarabiografen",
     "tmdb": {
       "id": 526031,
@@ -124,7 +75,7 @@
     "cinemas": [
       "Klarabiografen"
     ],
-    "scraped_at": "2026-12-07T18:07:27.456873+00:00",
+    "scraped_at": "2026-12-08T17:32:39.607121+00:00",
     "source": "klarabiografen",
     "tmdb": {
       "id": 449377,
@@ -171,7 +122,7 @@
     "cinemas": [
       "Klarabiografen"
     ],
-    "scraped_at": "2026-12-07T18:07:27.457068+00:00",
+    "scraped_at": "2026-12-08T17:32:39.607327+00:00",
     "source": "klarabiografen",
     "tmdb": {
       "id": 719803,
@@ -221,7 +172,7 @@
     "cinemas": [
       "Klarabiografen"
     ],
-    "scraped_at": "2026-12-07T18:07:27.457154+00:00",
+    "scraped_at": "2026-12-08T17:32:39.607406+00:00",
     "source": "klarabiografen",
     "tmdb": {
       "id": 3062,
