@@ -1,65 +1,5 @@
 [
   {
-    "film_id": "film-jazz-fran-polen-komeda-osobisty-komeda-personligen",
-    "url": "https://www.bioaspen.se/movies/film-jazz-fran-polen-komeda-osobisty-komeda-personligen/",
-    "title": "Film & jazz från Polen: Komeda osobisty / Komeda personligen",
-    "director": "Igor Mertyn",
-    "duration": "1 tim 15 min",
-    "language": "PL",
-    "description": "”Komeda personligen” är en unik berättelse om Krzysztof Komeda, en polsk jazzikon, pianist och kompositör, vars musik har erövrat jazzälskarnas hjärtan i hela världen och öppnat dörren till Hollywood för Komeda. ”Komeda personligen” är en biografisk film men också en personlig resa bland minnen med Komedas styvson Tomek Lach som guide. Han ger sig ut på en symbolisk färd från Warszawa till Ustronie Morskie vid Östersjökusten, där Komedas musikaliska karriär tog sin början 1952.",
-    "poster_url": "https://biljetter.bioaspen.se/media/posters/7409/1080/d8f11be2-a904-477e-8888-32a4b3db100c.jpg",
-    "showtimes": [
-      {
-        "datetime": "2026-12-08T18:00:00",
-        "display_text": "Tuesday 8 December 2026 at 18:00",
-        "time": "18:00",
-        "date_section": "08.12",
-        "ticket_url": "https://www.bioaspen.se/movies/film-jazz-fran-polen-komeda-osobisty-komeda-personligen/",
-        "hall": "Salong 1",
-        "audio_language": "PL",
-        "subtitle_language": "EN",
-        "normalized_datetime": "2026-12-08T18:00:00",
-        "normalized_date": "08.12",
-        "normalized_time": "18:00"
-      }
-    ],
-    "cinemas": [
-      "Bio Aspen"
-    ],
-    "scraped_at": "2026-12-08T17:30:45.730499+00:00",
-    "source": "bioaspen"
-  },
-  {
-    "film_id": "film-jazz-fran-polen-installt-jazz-nocy-generala-jazz-i-generalens-natt",
-    "url": "https://www.bioaspen.se/movies/film-jazz-fran-polen-installt-jazz-nocy-generala-jazz-i-generalens-natt/",
-    "title": "Film & Jazz från Polen: Inställt! Jazz nocy generała / Jazz i generalens natt - + samtal",
-    "director": "",
-    "duration": "1 tim 40 min",
-    "language": "PL",
-    "description": "Dokumentärfilmen ”Jazz i generalens natt” berättar historien om 8:e Internationella jazzpianofestivalen i Kalisz, som avbröts 13 december 1981 när kommunistregimen införde krigstillstånd i hela landet för att kväsa den fria fackföreningsrörelsen Solidaritet. Festivalen var en viktig händelse på den polska jazzscenen och blev en symbol för den frihet som så plötsligt hade gått förlorad.",
-    "poster_url": "https://biljetter.bioaspen.se/media/posters/7410/1080/e055f28e-2e10-4326-a316-77d4ec7f49e6.webp",
-    "showtimes": [
-      {
-        "datetime": "2026-12-08T20:00:00",
-        "display_text": "Tuesday 8 December 2026 at 20:00",
-        "time": "20:00",
-        "date_section": "08.12",
-        "ticket_url": "https://www.bioaspen.se/movies/film-jazz-fran-polen-installt-jazz-nocy-generala-jazz-i-generalens-natt/",
-        "hall": "Salong 1",
-        "audio_language": "PL",
-        "subtitle_language": "EN",
-        "normalized_datetime": "2026-12-08T20:00:00",
-        "normalized_date": "08.12",
-        "normalized_time": "20:00"
-      }
-    ],
-    "cinemas": [
-      "Bio Aspen"
-    ],
-    "scraped_at": "2026-12-08T17:30:45.730534+00:00",
-    "source": "bioaspen"
-  },
-  {
     "film_id": "tyska-tisdagar-luisa",
     "url": "https://www.bioaspen.se/movies/tyska-tisdagar-luisa/",
     "title": "Tyska tisdagar: Luisa",
@@ -86,7 +26,7 @@
     "cinemas": [
       "Bio Aspen"
     ],
-    "scraped_at": "2026-12-08T17:30:45.730547+00:00",
+    "scraped_at": "2026-12-09T19:48:22.135889+00:00",
     "source": "bioaspen"
   },
   {
@@ -116,7 +56,7 @@
     "cinemas": [
       "Bio Aspen"
     ],
-    "scraped_at": "2026-12-08T17:30:45.730558+00:00",
+    "scraped_at": "2026-12-09T19:48:22.135919+00:00",
     "source": "bioaspen"
   },
   {
@@ -146,7 +86,7 @@
     "cinemas": [
       "Bio Aspen"
     ],
-    "scraped_at": "2026-12-08T17:30:45.730572+00:00",
+    "scraped_at": "2026-12-09T19:48:22.135932+00:00",
     "source": "bioaspen"
   },
   {
@@ -176,7 +116,7 @@
     "cinemas": [
       "Bio Aspen"
     ],
-    "scraped_at": "2026-12-08T17:30:45.730582+00:00",
+    "scraped_at": "2026-12-09T19:48:22.135942+00:00",
     "source": "bioaspen"
   }
 ]

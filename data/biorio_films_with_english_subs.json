@@ -25,7 +25,7 @@
           "date": "2026-12-10",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 114,
+          "ticketsSold": 115,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -63,7 +63,7 @@
           "date": "2026-12-17",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 110,
+          "ticketsSold": 122,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -102,7 +102,7 @@
           "date": "2026-12-22",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 4,
+          "ticketsSold": 14,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -124,7 +124,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-08T17:31:08.520586",
+    "scraped_at": "2026-12-09T19:48:43.229393",
     "source": "biorio"
   },
   {
@@ -153,7 +153,7 @@
           "date": "2026-12-12",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 53,
+          "ticketsSold": 180,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -177,7 +177,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-08T17:31:11.997476",
+    "scraped_at": "2026-12-09T19:48:46.813167",
     "source": "biorio",
     "tmdb": {
       "id": 5961,
@@ -227,7 +227,7 @@
           "date": "2026-12-12",
           "time": "20:25",
           "capacity": 180,
-          "ticketsSold": 14,
+          "ticketsSold": 17,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -246,15 +246,15 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-08T17:31:13.249800",
+    "scraped_at": "2026-12-09T19:48:48.657227",
     "source": "biorio",
     "tmdb": {
       "id": 841,
       "title": "Dune",
       "overview": "In the year 10,191, the most precious substance in the universe is the spice Melange. The spice extends life. The spice expands consciousness. The spice is vital to space travel.  The spice exists on only one planet in the entire universe, the vast desert planet Arrakis, also known as Dune.  Its native inhabitants, the Fremen, have long held a prophecy that a man would come, a messiah who would lead them to true freedom.",
       "release_date": "1984-12-14",
-      "rating": 6.2,
-      "vote_count": 3664,
+      "rating": 6.199,
+      "vote_count": 3667,
       "genres": [
         "Action",
         "Science Fiction",
@@ -315,7 +315,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-08T17:31:33.297962",
+    "scraped_at": "2026-12-09T19:49:08.554820",
     "source": "biorio",
     "tmdb": {
       "id": 34070,
@@ -386,15 +386,15 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-08T17:31:40.686457",
+    "scraped_at": "2026-12-09T19:49:15.767427",
     "source": "biorio",
     "tmdb": {
       "id": 2767,
       "title": "The Lovers on the Bridge",
       "overview": "Set against Paris' oldest bridge, the Pont Neuf, while it was closed for repairs, this film is a love story between two young vagrants: Alex, a would be circus performer addicted to alcohol and sedatives and Michele, a painter driven to a life on the streets because of a failed relationship and an affliction which is slowly turning her blind.",
       "release_date": "1991-10-16",
-      "rating": 7.4,
-      "vote_count": 408,
+      "rating": 7.422,
+      "vote_count": 409,
       "genres": [
         "Drama",
         "Romance"
@@ -435,7 +435,7 @@
           "date": "2026-12-15",
           "time": "20:40",
           "capacity": 180,
-          "ticketsSold": 153,
+          "ticketsSold": 151,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -474,7 +474,7 @@
           "date": "2026-12-16",
           "time": "10:00",
           "capacity": 180,
-          "ticketsSold": 22,
+          "ticketsSold": 25,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -512,7 +512,7 @@
           "date": "2026-12-16",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 91,
+          "ticketsSold": 94,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -547,7 +547,7 @@
           "date": "2026-12-18",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 36,
+          "ticketsSold": 41,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -582,7 +582,7 @@
           "date": "2026-12-19",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 46,
+          "ticketsSold": 48,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -620,7 +620,7 @@
           "date": "2026-12-19",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 45,
+          "ticketsSold": 47,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -785,7 +785,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-08T17:31:42.886326",
+    "scraped_at": "2026-12-09T19:49:18.131214",
     "source": "biorio"
   }
 ]
