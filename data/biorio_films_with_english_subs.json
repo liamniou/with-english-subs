@@ -1,133 +1,5 @@
 [
   {
-    "film_id": "tokyo-godfathers",
-    "url": "https://www.biorio.se/sv/filmer/tokyo-godfathers",
-    "title": "Tokyo Godfathers東京ゴッドファーザーズ · Satoshi Kon, 2003",
-    "director": "Satoshi Kon",
-    "showtimes": [
-      {
-        "datetime": "2026-12-10T17:00:00.000Z",
-        "display_text": "Thursday December 10, 2026 at 17:00",
-        "movie_id": "5678",
-        "cinema_id": "10",
-        "booking_url": "https://www.biorio.se/sv/boka/2926",
-        "api_data": {
-          "id": 2926,
-          "movieId": 5678,
-          "screenId": 1,
-          "screen": {
-            "id": 1,
-            "name": "Salong 1",
-            "capacity": 180
-          },
-          "startTime": "2026-12-10T17:00:00.000Z",
-          "endTime": "2026-12-10T18:32:00.000Z",
-          "date": "2026-12-10",
-          "time": "18:00",
-          "capacity": 180,
-          "ticketsSold": 115,
-          "status": "on_sale",
-          "is3D": false,
-          "isImax": false,
-          "membersOnly": false,
-          "excludeFromMemberBenefits": false,
-          "category": "Snowtime",
-          "tags": [
-            "Snowtime"
-          ],
-          "basePrice": 150,
-          "onlineAvailableFrom": null,
-          "campaignFreeTicket": false
-        },
-        "normalized_datetime": "2026-12-10T17:00:00",
-        "normalized_date": "10.12",
-        "normalized_time": "17:00"
-      },
-      {
-        "datetime": "2026-12-17T17:00:00.000Z",
-        "display_text": "Thursday December 17, 2026 at 17:00",
-        "movie_id": "5678",
-        "cinema_id": "10",
-        "booking_url": "https://www.biorio.se/sv/boka/2950",
-        "api_data": {
-          "id": 2950,
-          "movieId": 5678,
-          "screenId": 1,
-          "screen": {
-            "id": 1,
-            "name": "Salong 1",
-            "capacity": 180
-          },
-          "startTime": "2026-12-17T17:00:00.000Z",
-          "endTime": "2026-12-17T18:32:00.000Z",
-          "date": "2026-12-17",
-          "time": "18:00",
-          "capacity": 180,
-          "ticketsSold": 122,
-          "status": "on_sale",
-          "is3D": false,
-          "isImax": false,
-          "membersOnly": false,
-          "excludeFromMemberBenefits": false,
-          "category": "Snowtime",
-          "tags": [
-            "Snowtime"
-          ],
-          "subtitles": "Engelska",
-          "basePrice": 150,
-          "onlineAvailableFrom": null,
-          "campaignFreeTicket": false
-        },
-        "normalized_datetime": "2026-12-17T17:00:00",
-        "normalized_date": "17.12",
-        "normalized_time": "17:00"
-      },
-      {
-        "datetime": "2026-12-22T17:00:00.000Z",
-        "display_text": "Tuesday December 22, 2026 at 17:00",
-        "movie_id": "5678",
-        "cinema_id": "10",
-        "booking_url": "https://www.biorio.se/sv/boka/3188",
-        "api_data": {
-          "id": 3188,
-          "movieId": 5678,
-          "screenId": 1,
-          "screen": {
-            "id": 1,
-            "name": "Salong 1",
-            "capacity": 180
-          },
-          "startTime": "2026-12-22T17:00:00.000Z",
-          "endTime": "2026-12-22T18:32:00.000Z",
-          "date": "2026-12-22",
-          "time": "18:00",
-          "capacity": 180,
-          "ticketsSold": 14,
-          "status": "on_sale",
-          "is3D": false,
-          "isImax": false,
-          "membersOnly": false,
-          "excludeFromMemberBenefits": false,
-          "category": "Snowtime",
-          "tags": [
-            "Snowtime"
-          ],
-          "basePrice": 150,
-          "onlineAvailableFrom": null,
-          "campaignFreeTicket": false
-        },
-        "normalized_datetime": "2026-12-22T17:00:00",
-        "normalized_date": "22.12",
-        "normalized_time": "17:00"
-      }
-    ],
-    "cinemas": [
-      "Bio Rio Stockholm"
-    ],
-    "scraped_at": "2026-12-09T19:48:43.229393",
-    "source": "biorio"
-  },
-  {
     "film_id": "fanny-och-alexander",
     "url": "https://www.biorio.se/sv/filmer/fanny-och-alexander",
     "title": "Fanny och Alexander",
@@ -177,15 +49,15 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-09T19:48:46.813167",
+    "scraped_at": "2026-12-10T21:45:49.509609",
     "source": "biorio",
     "tmdb": {
       "id": 5961,
       "title": "Fanny and Alexander",
       "overview": "As children in the loving Ekdahl family, Fanny and Alexander enjoy a happy life with their parents, who run a theater company. After their father dies unexpectedly, however, the siblings end up in a joyless home when their mother, Emilie, marries a stern bishop. The bleak situation gradually grows worse as the bishop becomes more controlling, but dedicated relatives make a valiant attempt to aid Emilie, Fanny and Alexander.",
       "release_date": "1982-12-17",
-      "rating": 7.7,
-      "vote_count": 936,
+      "rating": 7.751,
+      "vote_count": 937,
       "genres": [
         "Fantasy",
         "Drama",
@@ -227,7 +99,7 @@
           "date": "2026-12-12",
           "time": "20:25",
           "capacity": 180,
-          "ticketsSold": 17,
+          "ticketsSold": 23,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -246,15 +118,15 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-09T19:48:48.657227",
+    "scraped_at": "2026-12-10T21:45:51.110737",
     "source": "biorio",
     "tmdb": {
       "id": 841,
       "title": "Dune",
       "overview": "In the year 10,191, the most precious substance in the universe is the spice Melange. The spice extends life. The spice expands consciousness. The spice is vital to space travel.  The spice exists on only one planet in the entire universe, the vast desert planet Arrakis, also known as Dune.  Its native inhabitants, the Fremen, have long held a prophecy that a man would come, a messiah who would lead them to true freedom.",
       "release_date": "1984-12-14",
-      "rating": 6.199,
-      "vote_count": 3667,
+      "rating": 6.2,
+      "vote_count": 3669,
       "genres": [
         "Action",
         "Science Fiction",
@@ -269,6 +141,96 @@
       "budget": 40000000,
       "revenue": 31502434
     }
+  },
+  {
+    "film_id": "tokyo-godfathers",
+    "url": "https://www.biorio.se/sv/filmer/tokyo-godfathers",
+    "title": "Tokyo Godfathers東京ゴッドファーザーズ · Satoshi Kon, 2003",
+    "director": "Satoshi Kon",
+    "showtimes": [
+      {
+        "datetime": "2026-12-17T17:00:00.000Z",
+        "display_text": "Thursday December 17, 2026 at 17:00",
+        "movie_id": "5678",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/2950",
+        "api_data": {
+          "id": 2950,
+          "movieId": 5678,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2026-12-17T17:00:00.000Z",
+          "endTime": "2026-12-17T18:32:00.000Z",
+          "date": "2026-12-17",
+          "time": "18:00",
+          "capacity": 180,
+          "ticketsSold": 121,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "category": "Snowtime",
+          "tags": [
+            "Snowtime"
+          ],
+          "subtitles": "Engelska",
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2026-12-17T17:00:00",
+        "normalized_date": "17.12",
+        "normalized_time": "17:00"
+      },
+      {
+        "datetime": "2026-12-22T17:00:00.000Z",
+        "display_text": "Tuesday December 22, 2026 at 17:00",
+        "movie_id": "5678",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/3188",
+        "api_data": {
+          "id": 3188,
+          "movieId": 5678,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2026-12-22T17:00:00.000Z",
+          "endTime": "2026-12-22T18:32:00.000Z",
+          "date": "2026-12-22",
+          "time": "18:00",
+          "capacity": 180,
+          "ticketsSold": 15,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "category": "Snowtime",
+          "tags": [
+            "Snowtime"
+          ],
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2026-12-22T17:00:00",
+        "normalized_date": "22.12",
+        "normalized_time": "17:00"
+      }
+    ],
+    "cinemas": [
+      "Bio Rio Stockholm"
+    ],
+    "scraped_at": "2026-12-10T21:45:55.532754",
+    "source": "biorio"
   },
   {
     "film_id": "sanger-fran-andra-vaningen",
@@ -315,7 +277,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-09T19:49:08.554820",
+    "scraped_at": "2026-12-10T21:46:09.878079",
     "source": "biorio",
     "tmdb": {
       "id": 34070,
@@ -386,7 +348,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-09T19:49:15.767427",
+    "scraped_at": "2026-12-10T21:46:16.771299",
     "source": "biorio",
     "tmdb": {
       "id": 2767,
@@ -435,7 +397,7 @@
           "date": "2026-12-15",
           "time": "20:40",
           "capacity": 180,
-          "ticketsSold": 151,
+          "ticketsSold": 153,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -474,7 +436,7 @@
           "date": "2026-12-16",
           "time": "10:00",
           "capacity": 180,
-          "ticketsSold": 25,
+          "ticketsSold": 31,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -512,7 +474,7 @@
           "date": "2026-12-16",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 94,
+          "ticketsSold": 98,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -547,7 +509,7 @@
           "date": "2026-12-18",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 41,
+          "ticketsSold": 44,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -582,7 +544,7 @@
           "date": "2026-12-19",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 48,
+          "ticketsSold": 55,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -620,7 +582,7 @@
           "date": "2026-12-19",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 47,
+          "ticketsSold": 49,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -763,7 +725,7 @@
           "date": "2026-12-29",
           "time": "19:50",
           "capacity": 180,
-          "ticketsSold": 5,
+          "ticketsSold": 7,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -785,7 +747,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-09T19:49:18.131214",
+    "scraped_at": "2026-12-10T21:46:18.934809",
     "source": "biorio"
   }
 ]

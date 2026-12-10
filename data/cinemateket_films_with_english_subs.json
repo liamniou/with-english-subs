@@ -1,45 +1,5 @@
 [
   {
-    "film_id": "14120",
-    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14120&cityId=1",
-    "title": "Originaltitel: Ruan Lingyu",
-    "director": "",
-    "showtimes": [
-      {
-        "datetime": "",
-        "display_text": "tor 10/12 kl. 18:00",
-        "normalized_datetime": "2026-12-10T18:00:00",
-        "normalized_date": "10.12",
-        "normalized_time": "18:00"
-      }
-    ],
-    "cinemas": [
-      "Bio Skandia"
-    ],
-    "scraped_at": "2026-12-09T19:49:40.391980",
-    "tmdb": {
-      "id": 68004,
-      "title": "Center Stage",
-      "overview": "Based on the tragic true story of China's first prima donna of the silver screen, Ruan Lingyu, chronicling her rise to fame as a movie actress in Shanghai during the 1930s.",
-      "release_date": "1991-11-29",
-      "rating": 7.3,
-      "vote_count": 97,
-      "genres": [
-        "Drama",
-        "Romance",
-        "History"
-      ],
-      "poster_path": "/mrRQD7dJzZ39sgwhbsFQ8kK8UjT.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/mrRQD7dJzZ39sgwhbsFQ8kK8UjT.jpg",
-      "backdrop_path": "/sZhMWwFYPpgnmhntFeg3jyL7nnR.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/sZhMWwFYPpgnmhntFeg3jyL7nnR.jpg",
-      "imdb_id": "tt0102816",
-      "runtime": 155,
-      "budget": 0,
-      "revenue": 0
-    }
-  },
-  {
     "film_id": "14123",
     "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14123&cityId=1",
     "title": "Originaltitel: Au bonheur des dames",
@@ -56,7 +16,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-09T19:49:46.964430",
+    "scraped_at": "2026-12-10T21:46:39.585807",
     "tmdb": {
       "id": 47612,
       "title": "Au Bonheur des Dames",
@@ -95,7 +55,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-09T19:49:54.370818",
+    "scraped_at": "2026-12-10T21:46:44.769112",
     "tmdb": {
       "id": 59484,
       "title": "Le Pont du Nord",
@@ -135,7 +95,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-09T19:49:58.560128",
+    "scraped_at": "2026-12-10T21:46:48.381310",
     "tmdb": {
       "id": 221723,
       "title": "Derailed",
@@ -175,7 +135,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-09T19:50:02.733634",
+    "scraped_at": "2026-12-10T21:46:51.771869",
     "tmdb": {
       "id": 181735,
       "title": "A Fishy Story",
