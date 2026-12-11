@@ -1,45 +1,101 @@
 [
   {
-    "film_id": "cutting-through-rocks",
-    "url": "https://zita.se/cutting-through-rocks",
-    "title": "Cutting Through Rocks",
+    "film_id": "my-fathers-scent",
+    "url": "https://zita.se/my-fathers-scent",
+    "title": "My Father´s Scent",
     "director": "",
-    "genre": "Iran202595 minDokumentärFrån 15 år...🔍Azeri, turkiska, farsiEngelska",
+    "genre": "Egypten2025115 minDramaFrån 15 årArabiskaEngelska",
     "duration": "",
     "showtimes": [
       {
         "datetime": "",
-        "display_text": "19:00",
-        "time": "19:00",
-        "date": "",
+        "display_text": "i morgon 16:00",
+        "time": "16:00",
+        "date": "i morgon",
         "cinema": "(Zita 2)",
-        "source_url": "https://zita.se/pages/ajax-screenings.php?id=6002",
-        "normalized_datetime": "2026-12-10T19:00:00",
-        "normalized_date": "10.12",
-        "normalized_time": "19:00"
+        "source_url": "https://zita.se/pages/ajax-screenings.php?id=6065",
+        "normalized_datetime": "2026-12-12T16:00:00",
+        "normalized_date": "12.12",
+        "normalized_time": "16:00"
+      },
+      {
+        "datetime": "",
+        "display_text": "i morgon 15:45",
+        "time": "15:45",
+        "date": "i morgon",
+        "cinema": "(Zita 3)",
+        "source_url": "https://zita.se/pages/ajax-screenings.php?id=6065",
+        "normalized_datetime": "2026-12-12T15:45:00",
+        "normalized_date": "12.12",
+        "normalized_time": "15:45"
+      },
+      {
+        "datetime": "2026-12-13T13:45:00",
+        "display_text": "sön 13 dec 13:45",
+        "time": "13:45",
+        "date": "sön 13 dec",
+        "cinema": "(Zita 3)",
+        "source_url": "https://zita.se/pages/ajax-screenings.php?id=6065",
+        "normalized_datetime": "2026-12-13T13:45:00",
+        "normalized_date": "13.12",
+        "normalized_time": "13:45"
+      },
+      {
+        "datetime": "2026-12-14T18:30:00",
+        "display_text": "mån 14 dec 18:30",
+        "time": "18:30",
+        "date": "mån 14 dec",
+        "cinema": "(Zita 3)",
+        "source_url": "https://zita.se/pages/ajax-screenings.php?id=6065",
+        "normalized_datetime": "2026-12-14T18:30:00",
+        "normalized_date": "14.12",
+        "normalized_time": "18:30"
+      },
+      {
+        "datetime": "2026-12-15T17:30:00",
+        "display_text": "tis 15 dec 17:30",
+        "time": "17:30",
+        "date": "tis 15 dec",
+        "cinema": "(Zita 3)",
+        "source_url": "https://zita.se/pages/ajax-screenings.php?id=6065",
+        "normalized_datetime": "2026-12-15T17:30:00",
+        "normalized_date": "15.12",
+        "normalized_time": "17:30"
+      },
+      {
+        "datetime": "2026-12-16T18:30:00",
+        "display_text": "ons 16 dec 18:30",
+        "time": "18:30",
+        "date": "ons 16 dec",
+        "cinema": "(Zita 3)",
+        "source_url": "https://zita.se/pages/ajax-screenings.php?id=6065",
+        "normalized_datetime": "2026-12-16T18:30:00",
+        "normalized_date": "16.12",
+        "normalized_time": "18:30"
       }
     ],
     "cinemas": [
       "Zita Folkets Bio Stockholm"
     ],
-    "scraped_at": "2026-12-07T18:08:20.955717+00:00",
+    "scraped_at": "2026-12-11T22:45:58.845922+00:00",
     "source": "zita",
     "tmdb": {
-      "id": 1400793,
-      "title": "Cutting Through Rocks",
-      "overview": "37-year-old Sara Shahverdi, a motorcycle riding, land owning, former midwife-turned-fierce citizen advocate and recent divorcée, just won a landslide local election in her remote Iranian village and everyone has an opinion about it.",
-      "release_date": "2025-09-27",
-      "rating": 7.5,
-      "vote_count": 19,
+      "id": 1369661,
+      "title": "My Father's Scent",
+      "overview": "Over the course of one long night, a father and his son each discover many secrets about the other, and together they try to overcome all the differences of the past and move forward.",
+      "release_date": "2026-01-07",
+      "rating": 5.9,
+      "vote_count": 7,
       "genres": [
-        "Documentary"
+        "Drama",
+        "Thriller"
       ],
-      "poster_path": "/qefjf5TeM0uRzrFU2c4xYt6ew9z.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/qefjf5TeM0uRzrFU2c4xYt6ew9z.jpg",
-      "backdrop_path": "/rm6GcZxiBKze5haKZDxvKg7Uifv.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/rm6GcZxiBKze5haKZDxvKg7Uifv.jpg",
-      "imdb_id": "tt10196414",
-      "runtime": 95,
+      "poster_path": "/hHBlZn0BCesJ6zN68koxOpncwnC.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/hHBlZn0BCesJ6zN68koxOpncwnC.jpg",
+      "backdrop_path": "/qpyvvF4X4HIYniXqYaWi743PCCS.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/qpyvvF4X4HIYniXqYaWi743PCCS.jpg",
+      "imdb_id": "tt38629478",
+      "runtime": 96,
       "budget": 0,
       "revenue": 0
     }
