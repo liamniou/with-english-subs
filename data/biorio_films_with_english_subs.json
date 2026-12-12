@@ -1,148 +1,5 @@
 [
   {
-    "film_id": "fanny-och-alexander",
-    "url": "https://www.biorio.se/sv/filmer/fanny-och-alexander",
-    "title": "Fanny och Alexander",
-    "director": "Ingmar Bergman",
-    "showtimes": [
-      {
-        "datetime": "2026-12-12T09:30:00.000Z",
-        "display_text": "Saturday December 12, 2026 at 09:30",
-        "movie_id": "5700",
-        "cinema_id": "10",
-        "booking_url": "https://www.biorio.se/sv/boka/2992",
-        "api_data": {
-          "id": 2992,
-          "movieId": 5700,
-          "screenId": 1,
-          "screen": {
-            "id": 1,
-            "name": "Salong 1",
-            "capacity": 180
-          },
-          "startTime": "2026-12-12T09:30:00.000Z",
-          "endTime": "2026-12-12T14:56:00.000Z",
-          "date": "2026-12-12",
-          "time": "10:30",
-          "capacity": 180,
-          "ticketsSold": 180,
-          "status": "on_sale",
-          "is3D": false,
-          "isImax": false,
-          "membersOnly": false,
-          "excludeFromMemberBenefits": true,
-          "category": "Snowtime",
-          "tags": [
-            "Snowtime",
-            "English subtitles"
-          ],
-          "subtitles": "Engelska",
-          "basePrice": 150,
-          "onlineAvailableFrom": null,
-          "campaignFreeTicket": false
-        },
-        "normalized_datetime": "2026-12-12T09:30:00",
-        "normalized_date": "12.12",
-        "normalized_time": "09:30"
-      }
-    ],
-    "cinemas": [
-      "Bio Rio Stockholm"
-    ],
-    "scraped_at": "2026-12-11T22:44:01.393646",
-    "source": "biorio",
-    "tmdb": {
-      "id": 5961,
-      "title": "Fanny and Alexander",
-      "overview": "As children in the loving Ekdahl family, Fanny and Alexander enjoy a happy life with their parents, who run a theater company. After their father dies unexpectedly, however, the siblings end up in a joyless home when their mother, Emilie, marries a stern bishop. The bleak situation gradually grows worse as the bishop becomes more controlling, but dedicated relatives make a valiant attempt to aid Emilie, Fanny and Alexander.",
-      "release_date": "1982-12-17",
-      "rating": 7.751,
-      "vote_count": 937,
-      "genres": [
-        "Fantasy",
-        "Drama",
-        "Mystery"
-      ],
-      "poster_path": "/hINIehr41DPZ4jB0aKoymGJML4.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/hINIehr41DPZ4jB0aKoymGJML4.jpg",
-      "backdrop_path": "/8reX3CMog1QHqGoym2Esvuk5MnK.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/8reX3CMog1QHqGoym2Esvuk5MnK.jpg",
-      "imdb_id": "tt0083922",
-      "runtime": 188,
-      "budget": 6000000,
-      "revenue": 6800000
-    }
-  },
-  {
-    "film_id": "dune",
-    "url": "https://www.biorio.se/sv/filmer/dune",
-    "title": "Dune",
-    "director": "David Lynch",
-    "showtimes": [
-      {
-        "datetime": "2026-12-12T19:25:00.000Z",
-        "display_text": "Saturday December 12, 2026 at 19:25",
-        "movie_id": "6083",
-        "cinema_id": "10",
-        "booking_url": "https://www.biorio.se/sv/boka/3170",
-        "api_data": {
-          "id": 3170,
-          "movieId": 6083,
-          "screenId": 1,
-          "screen": {
-            "id": 1,
-            "name": "Salong 1",
-            "capacity": 180
-          },
-          "startTime": "2026-12-12T19:25:00.000Z",
-          "endTime": "2026-12-12T21:42:00.000Z",
-          "date": "2026-12-12",
-          "time": "20:25",
-          "capacity": 180,
-          "ticketsSold": 27,
-          "status": "on_sale",
-          "is3D": false,
-          "isImax": false,
-          "membersOnly": false,
-          "excludeFromMemberBenefits": false,
-          "tags": [],
-          "basePrice": 150,
-          "onlineAvailableFrom": null,
-          "campaignFreeTicket": false
-        },
-        "normalized_datetime": "2026-12-12T19:25:00",
-        "normalized_date": "12.12",
-        "normalized_time": "19:25"
-      }
-    ],
-    "cinemas": [
-      "Bio Rio Stockholm"
-    ],
-    "scraped_at": "2026-12-11T22:44:02.986686",
-    "source": "biorio",
-    "tmdb": {
-      "id": 841,
-      "title": "Dune",
-      "overview": "In the year 10,191, the most precious substance in the universe is the spice Melange. The spice extends life. The spice expands consciousness. The spice is vital to space travel.  The spice exists on only one planet in the entire universe, the vast desert planet Arrakis, also known as Dune.  Its native inhabitants, the Fremen, have long held a prophecy that a man would come, a messiah who would lead them to true freedom.",
-      "release_date": "1984-12-14",
-      "rating": 6.2,
-      "vote_count": 3671,
-      "genres": [
-        "Action",
-        "Science Fiction",
-        "Adventure"
-      ],
-      "poster_path": "/4kJmUCE7mkVJjXa7A0g2rY4IGTm.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/4kJmUCE7mkVJjXa7A0g2rY4IGTm.jpg",
-      "backdrop_path": "/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
-      "imdb_id": "tt0087182",
-      "runtime": 136,
-      "budget": 40000000,
-      "revenue": 31502434
-    }
-  },
-  {
     "film_id": "tokyo-godfathers",
     "url": "https://www.biorio.se/sv/filmer/tokyo-godfathers",
     "title": "Tokyo Godfathers東京ゴッドファーザーズ · Satoshi Kon, 2003",
@@ -168,7 +25,7 @@
           "date": "2026-12-17",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 125,
+          "ticketsSold": 134,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -207,7 +64,7 @@
           "date": "2026-12-22",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 18,
+          "ticketsSold": 30,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -229,7 +86,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-11T22:44:07.501519",
+    "scraped_at": "2026-12-12T21:24:29.637685",
     "source": "biorio"
   },
   {
@@ -258,7 +115,7 @@
           "date": "2027-01-17",
           "time": "15:45",
           "capacity": 180,
-          "ticketsSold": 14,
+          "ticketsSold": 20,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -277,7 +134,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-11T22:44:22.796640",
+    "scraped_at": "2026-12-12T21:24:45.375133",
     "source": "biorio",
     "tmdb": {
       "id": 34070,
@@ -348,7 +205,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-11T22:44:29.107170",
+    "scraped_at": "2026-12-12T21:24:52.085799",
     "source": "biorio",
     "tmdb": {
       "id": 2767,
@@ -397,7 +254,7 @@
           "date": "2026-12-15",
           "time": "20:40",
           "capacity": 180,
-          "ticketsSold": 157,
+          "ticketsSold": 163,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -436,7 +293,7 @@
           "date": "2026-12-16",
           "time": "10:00",
           "capacity": 180,
-          "ticketsSold": 31,
+          "ticketsSold": 34,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -474,7 +331,7 @@
           "date": "2026-12-16",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 104,
+          "ticketsSold": 105,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -544,7 +401,7 @@
           "date": "2026-12-19",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 54,
+          "ticketsSold": 58,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -582,7 +439,7 @@
           "date": "2026-12-19",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 51,
+          "ticketsSold": 53,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -747,7 +604,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-11T22:44:30.720355",
+    "scraped_at": "2026-12-12T21:24:53.770834",
     "source": "biorio"
   }
 ]

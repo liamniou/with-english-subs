@@ -1,84 +1,5 @@
 [
   {
-    "film_id": "14123",
-    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14123&cityId=1",
-    "title": "Originaltitel: Au bonheur des dames",
-    "director": "",
-    "showtimes": [
-      {
-        "datetime": "",
-        "display_text": "lör 12/12 kl. 14:00",
-        "normalized_datetime": "2026-12-12T14:00:00",
-        "normalized_date": "12.12",
-        "normalized_time": "14:00"
-      }
-    ],
-    "cinemas": [
-      "Filmhuset - Bio Victor"
-    ],
-    "scraped_at": "2026-12-11T22:44:49.973327",
-    "tmdb": {
-      "id": 47612,
-      "title": "Au Bonheur des Dames",
-      "overview": "Denise, an orphaned girl, moves to Paris where she hopes to find work at her uncle's store. But the glamorous department store 'Aux Bonheur des Dames' across the street crushes all the little businesses around. She finds a position there.",
-      "release_date": "1930-07-03",
-      "rating": 6.3,
-      "vote_count": 36,
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "poster_path": "/sVFvFFEMRJ1eUzD6nbYLSqwHi0d.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/sVFvFFEMRJ1eUzD6nbYLSqwHi0d.jpg",
-      "backdrop_path": "/o5bRLCNBmWBCBluFlOLUgivdONs.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/o5bRLCNBmWBCBluFlOLUgivdONs.jpg",
-      "imdb_id": "tt0020656",
-      "runtime": 88,
-      "budget": 0,
-      "revenue": 0
-    }
-  },
-  {
-    "film_id": "14131",
-    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14131&cityId=1",
-    "title": "Originaltitel: Le Pont du Nord",
-    "director": "",
-    "showtimes": [
-      {
-        "datetime": "",
-        "display_text": "lör 12/12 kl. 18:30",
-        "normalized_datetime": "2026-12-12T18:30:00",
-        "normalized_date": "12.12",
-        "normalized_time": "18:30"
-      }
-    ],
-    "cinemas": [
-      "Filmhuset - Bio Victor"
-    ],
-    "scraped_at": "2026-12-11T22:44:55.230192",
-    "tmdb": {
-      "id": 59484,
-      "title": "Le Pont du Nord",
-      "overview": "Marie is just out from prison when she runs into Baptiste, a young paranoid needing companionship. In their pursuit of a mysterious briefcase carried by Marie's former lover, they roam the street of Paris, transformed into a giant board game, a maze spotted with mysterious traps, puzzling clues, and chance encounters. Maybe they are bricks in some sinister scheme, maybe they are playing a board game, maybe it's a fairy tale, maybe it's yet something else...",
-      "release_date": "1982-03-24",
-      "rating": 6.8,
-      "vote_count": 45,
-      "genres": [
-        "Mystery",
-        "Drama",
-        "Comedy"
-      ],
-      "poster_path": "/olNvDYC1SyZXxMaa4IayWj7Sq4K.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/olNvDYC1SyZXxMaa4IayWj7Sq4K.jpg",
-      "backdrop_path": "/eAm42QGfavLsAAW98niNlAigOl9.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/eAm42QGfavLsAAW98niNlAigOl9.jpg",
-      "imdb_id": "tt0082927",
-      "runtime": 129,
-      "budget": 0,
-      "revenue": 0
-    }
-  },
-  {
     "film_id": "13691",
     "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=13691&cityId=1",
     "title": "Originaltitel: Afsporet",
@@ -95,7 +16,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-11T22:44:58.289914",
+    "scraped_at": "2026-12-12T21:25:14.228663",
     "tmdb": {
       "id": 221723,
       "title": "Derailed",
@@ -135,7 +56,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-11T22:45:01.401555",
+    "scraped_at": "2026-12-12T21:25:17.412675",
     "tmdb": {
       "id": 181735,
       "title": "A Fishy Story",

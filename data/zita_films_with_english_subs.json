@@ -9,31 +9,20 @@
     "showtimes": [
       {
         "datetime": "",
-        "display_text": "i morgon 16:00",
-        "time": "16:00",
-        "date": "i morgon",
-        "cinema": "(Zita 2)",
-        "source_url": "https://zita.se/pages/ajax-screenings.php?id=6065",
-        "normalized_datetime": "2026-12-12T16:00:00",
-        "normalized_date": "12.12",
-        "normalized_time": "16:00"
-      },
-      {
-        "datetime": "",
         "display_text": "i morgon 15:45",
         "time": "15:45",
         "date": "i morgon",
         "cinema": "(Zita 3)",
         "source_url": "https://zita.se/pages/ajax-screenings.php?id=6065",
-        "normalized_datetime": "2026-12-12T15:45:00",
-        "normalized_date": "12.12",
+        "normalized_datetime": "2026-12-13T15:45:00",
+        "normalized_date": "13.12",
         "normalized_time": "15:45"
       },
       {
-        "datetime": "2026-12-13T13:45:00",
-        "display_text": "sön 13 dec 13:45",
+        "datetime": "",
+        "display_text": "i morgon 13:45",
         "time": "13:45",
-        "date": "sön 13 dec",
+        "date": "i morgon",
         "cinema": "(Zita 3)",
         "source_url": "https://zita.se/pages/ajax-screenings.php?id=6065",
         "normalized_datetime": "2026-12-13T13:45:00",
@@ -77,7 +66,7 @@
     "cinemas": [
       "Zita Folkets Bio Stockholm"
     ],
-    "scraped_at": "2026-12-11T22:45:58.845922+00:00",
+    "scraped_at": "2026-12-12T21:26:22.107265+00:00",
     "source": "zita",
     "tmdb": {
       "id": 1369661,
