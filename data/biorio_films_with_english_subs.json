@@ -25,7 +25,7 @@
           "date": "2026-12-17",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 134,
+          "ticketsSold": 139,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -64,7 +64,7 @@
           "date": "2026-12-22",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 30,
+          "ticketsSold": 32,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -86,7 +86,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-12T21:24:29.637685",
+    "scraped_at": "2026-12-13T20:44:04.719045",
     "source": "biorio"
   },
   {
@@ -115,7 +115,7 @@
           "date": "2027-01-17",
           "time": "15:45",
           "capacity": 180,
-          "ticketsSold": 20,
+          "ticketsSold": 22,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -134,7 +134,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-12T21:24:45.375133",
+    "scraped_at": "2026-12-13T20:44:20.492038",
     "source": "biorio",
     "tmdb": {
       "id": 34070,
@@ -183,7 +183,7 @@
           "date": "2027-02-07",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 0,
+          "ticketsSold": 1,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -205,14 +205,14 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-12T21:24:52.085799",
+    "scraped_at": "2026-12-13T20:44:26.885578",
     "source": "biorio",
     "tmdb": {
       "id": 2767,
       "title": "The Lovers on the Bridge",
       "overview": "Set against Paris' oldest bridge, the Pont Neuf, while it was closed for repairs, this film is a love story between two young vagrants: Alex, a would be circus performer addicted to alcohol and sedatives and Michele, a painter driven to a life on the streets because of a failed relationship and an affliction which is slowly turning her blind.",
       "release_date": "1991-10-16",
-      "rating": 7.422,
+      "rating": 7.4,
       "vote_count": 409,
       "genres": [
         "Drama",
@@ -254,7 +254,7 @@
           "date": "2026-12-15",
           "time": "20:40",
           "capacity": 180,
-          "ticketsSold": 163,
+          "ticketsSold": 160,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -293,7 +293,7 @@
           "date": "2026-12-16",
           "time": "10:00",
           "capacity": 180,
-          "ticketsSold": 34,
+          "ticketsSold": 37,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -331,7 +331,7 @@
           "date": "2026-12-16",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 105,
+          "ticketsSold": 117,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -366,7 +366,7 @@
           "date": "2026-12-18",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 44,
+          "ticketsSold": 48,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -401,7 +401,7 @@
           "date": "2026-12-19",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 58,
+          "ticketsSold": 63,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -509,7 +509,7 @@
           "date": "2026-12-25",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 2,
+          "ticketsSold": 4,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -547,7 +547,7 @@
           "date": "2026-12-25",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 0,
+          "ticketsSold": 2,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -582,7 +582,7 @@
           "date": "2026-12-29",
           "time": "19:50",
           "capacity": 180,
-          "ticketsSold": 9,
+          "ticketsSold": 11,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -604,7 +604,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-12T21:24:53.770834",
+    "scraped_at": "2026-12-13T20:44:28.300336",
     "source": "biorio"
   }
 ]

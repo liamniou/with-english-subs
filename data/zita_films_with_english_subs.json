@@ -9,31 +9,20 @@
     "showtimes": [
       {
         "datetime": "",
-        "display_text": "i morgon 15:45",
-        "time": "15:45",
-        "date": "i morgon",
-        "cinema": "(Zita 3)",
-        "source_url": "https://zita.se/pages/ajax-screenings.php?id=6065",
-        "normalized_datetime": "2026-12-13T15:45:00",
-        "normalized_date": "13.12",
-        "normalized_time": "15:45"
-      },
-      {
-        "datetime": "",
         "display_text": "i morgon 13:45",
         "time": "13:45",
         "date": "i morgon",
         "cinema": "(Zita 3)",
         "source_url": "https://zita.se/pages/ajax-screenings.php?id=6065",
-        "normalized_datetime": "2026-12-13T13:45:00",
-        "normalized_date": "13.12",
+        "normalized_datetime": "2026-12-14T13:45:00",
+        "normalized_date": "14.12",
         "normalized_time": "13:45"
       },
       {
-        "datetime": "2026-12-14T18:30:00",
-        "display_text": "mån 14 dec 18:30",
+        "datetime": "",
+        "display_text": "i morgon 18:30",
         "time": "18:30",
-        "date": "mån 14 dec",
+        "date": "i morgon",
         "cinema": "(Zita 3)",
         "source_url": "https://zita.se/pages/ajax-screenings.php?id=6065",
         "normalized_datetime": "2026-12-14T18:30:00",
@@ -66,7 +55,7 @@
     "cinemas": [
       "Zita Folkets Bio Stockholm"
     ],
-    "scraped_at": "2026-12-12T21:26:22.107265+00:00",
+    "scraped_at": "2026-12-13T20:45:39.073559+00:00",
     "source": "zita",
     "tmdb": {
       "id": 1369661,
@@ -85,6 +74,51 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w1280/qpyvvF4X4HIYniXqYaWi743PCCS.jpg",
       "imdb_id": "tt38629478",
       "runtime": 96,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "unknown-title",
+    "url": "https://zita.se/s-nicholas-and-the-lost-letter",
+    "title": "Unknown Title",
+    "director": "",
+    "genre": "",
+    "duration": "Ukraina20261 jan 202691 minFamiljefilmBarntillåtenFolkets Bio StockholmUkrainskaEngelska",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "12:30",
+        "time": "12:30",
+        "date": "",
+        "cinema": "(Zita 1)",
+        "source_url": "https://zita.se/pages/ajax-screenings.php?id=6131",
+        "normalized_datetime": "2026-12-13T12:30:00",
+        "normalized_date": "13.12",
+        "normalized_time": "12:30"
+      }
+    ],
+    "cinemas": [
+      "Zita Folkets Bio Stockholm"
+    ],
+    "scraped_at": "2026-12-13T20:45:41.351596+00:00",
+    "source": "zita",
+    "tmdb": {
+      "id": 949470,
+      "title": "Unknown Title",
+      "overview": "A short film by Andrei Ventslova",
+      "release_date": "1988-04-15",
+      "rating": 0.0,
+      "vote_count": 0,
+      "genres": [
+        "Drama"
+      ],
+      "poster_path": "/1U2zAtbNDW8UD8iZYEZTWjCzdVE.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/1U2zAtbNDW8UD8iZYEZTWjCzdVE.jpg",
+      "backdrop_path": "/67Un7tVRNjBr2Z5TLpxSYGob9f8.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/67Un7tVRNjBr2Z5TLpxSYGob9f8.jpg",
+      "imdb_id": null,
+      "runtime": 1,
       "budget": 0,
       "revenue": 0
     }
