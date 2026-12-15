@@ -28,28 +28,26 @@
       "Årsta Folkets Hus"
     ],
     "data_source": "Årsta Folkets Hus",
-    "scraped_at": "2026-12-13T20:44:41.184012+00:00",
+    "scraped_at": "2026-12-15T00:09:00.645583+00:00",
     "source": "biose",
     "tmdb": {
-      "id": 249799,
-      "title": "Parnell",
-      "overview": "Irish politician Charles Stewart Parnell struggles to free his country from English rule, but his relationship with married Katie O'Shea threatens to ruin all his dreams of freedom.",
-      "release_date": "1937-06-04",
-      "rating": 4.6,
-      "vote_count": 9,
+      "id": 1074074,
+      "title": "The Beloved",
+      "overview": "Acclaimed film director Esteban Martínez is a legend both for his films and for his past marked by violence and excess. For his latest project, he offers his daughter Emilia a role under the pretext of helping her with her stalled acting career. Living together on set will foster a closeness they haven’t shared for years, but it will also reopen old wounds that never healed.",
+      "release_date": "2026-05-16",
+      "rating": 7.057,
+      "vote_count": 149,
       "genres": [
-        "Drama",
-        "History",
-        "Romance"
+        "Drama"
       ],
-      "poster_path": "/MbIhb6dGNkGnXQGo7bgpdFgjLI.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/MbIhb6dGNkGnXQGo7bgpdFgjLI.jpg",
-      "backdrop_path": "/hqJDUypgh2CdpoaENIfhuEFhj5T.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/hqJDUypgh2CdpoaENIfhuEFhj5T.jpg",
-      "imdb_id": "tt0029377",
-      "runtime": 118,
-      "budget": 1547000,
-      "revenue": 1576000
+      "poster_path": "/whk02IOeEHz8KCYZGm3fF92zg0v.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/whk02IOeEHz8KCYZGm3fF92zg0v.jpg",
+      "backdrop_path": "/cOVksdufHNF6OHuH7D3yBSxSBbL.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/cOVksdufHNF6OHuH7D3yBSxSBbL.jpg",
+      "imdb_id": "tt33451014",
+      "runtime": 136,
+      "budget": 0,
+      "revenue": 0
     }
   }
 ]

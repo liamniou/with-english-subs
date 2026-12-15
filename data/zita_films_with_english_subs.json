@@ -1,5 +1,50 @@
 [
   {
+    "film_id": "en-juldröm",
+    "url": "https://zita.se/en-juldrom",
+    "title": "En Juldröm",
+    "director": "",
+    "genre": "Sverige202421 dec 202515 minDrama, Familjefilm, KortfilmBarntillåtenFolkets BioLinus Andersson...🔍SvenskaEngelska",
+    "duration": "",
+    "showtimes": [
+      {
+        "datetime": "2026-12-24T12:30:00",
+        "display_text": "i 24 december 12:30",
+        "time": "12:30",
+        "date": "i 24 december",
+        "cinema": "(Zita 3)",
+        "source_url": "https://zita.se/pages/ajax-screenings.php?id=5712",
+        "normalized_datetime": "2026-12-24T12:30:00",
+        "normalized_date": "24.12",
+        "normalized_time": "12:30"
+      }
+    ],
+    "cinemas": [
+      "Zita Folkets Bio Stockholm"
+    ],
+    "scraped_at": "2026-12-15T00:10:03.445430+00:00",
+    "source": "zita",
+    "tmdb": {
+      "id": 1576197,
+      "title": "En juldröm",
+      "overview": "Zhala wishes for a real Swedish Christmas, complete with a visit from Santa Claus. But as a newly arrived refugee, it is difficult for her single father, Ahmed, to make his daughter's Christmas dream come true.",
+      "release_date": "2025-11-27",
+      "rating": 0.0,
+      "vote_count": 0,
+      "genres": [
+        "Drama"
+      ],
+      "poster_path": "/wTYwWp4btmrrlmcU0K0H7ZDtk7I.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/wTYwWp4btmrrlmcU0K0H7ZDtk7I.jpg",
+      "backdrop_path": "/vy0us82wd3KdZ7RebJpHYaQnmuv.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/vy0us82wd3KdZ7RebJpHYaQnmuv.jpg",
+      "imdb_id": "tt38881612",
+      "runtime": 15,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
     "film_id": "my-fathers-scent",
     "url": "https://zita.se/my-fathers-scent",
     "title": "My Father´s Scent",
@@ -9,42 +54,20 @@
     "showtimes": [
       {
         "datetime": "",
-        "display_text": "i morgon 13:45",
-        "time": "13:45",
+        "display_text": "i morgon 17:30",
+        "time": "17:30",
         "date": "i morgon",
         "cinema": "(Zita 3)",
         "source_url": "https://zita.se/pages/ajax-screenings.php?id=6065",
-        "normalized_datetime": "2026-12-14T13:45:00",
-        "normalized_date": "14.12",
-        "normalized_time": "13:45"
+        "normalized_datetime": "2026-12-16T17:30:00",
+        "normalized_date": "16.12",
+        "normalized_time": "17:30"
       },
       {
         "datetime": "",
         "display_text": "i morgon 18:30",
         "time": "18:30",
         "date": "i morgon",
-        "cinema": "(Zita 3)",
-        "source_url": "https://zita.se/pages/ajax-screenings.php?id=6065",
-        "normalized_datetime": "2026-12-14T18:30:00",
-        "normalized_date": "14.12",
-        "normalized_time": "18:30"
-      },
-      {
-        "datetime": "2026-12-15T17:30:00",
-        "display_text": "tis 15 dec 17:30",
-        "time": "17:30",
-        "date": "tis 15 dec",
-        "cinema": "(Zita 3)",
-        "source_url": "https://zita.se/pages/ajax-screenings.php?id=6065",
-        "normalized_datetime": "2026-12-15T17:30:00",
-        "normalized_date": "15.12",
-        "normalized_time": "17:30"
-      },
-      {
-        "datetime": "2026-12-16T18:30:00",
-        "display_text": "ons 16 dec 18:30",
-        "time": "18:30",
-        "date": "ons 16 dec",
         "cinema": "(Zita 3)",
         "source_url": "https://zita.se/pages/ajax-screenings.php?id=6065",
         "normalized_datetime": "2026-12-16T18:30:00",
@@ -55,7 +78,7 @@
     "cinemas": [
       "Zita Folkets Bio Stockholm"
     ],
-    "scraped_at": "2026-12-13T20:45:39.073559+00:00",
+    "scraped_at": "2026-12-15T00:10:09.644249+00:00",
     "source": "zita",
     "tmdb": {
       "id": 1369661,
@@ -74,51 +97,6 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w1280/qpyvvF4X4HIYniXqYaWi743PCCS.jpg",
       "imdb_id": "tt38629478",
       "runtime": 96,
-      "budget": 0,
-      "revenue": 0
-    }
-  },
-  {
-    "film_id": "unknown-title",
-    "url": "https://zita.se/s-nicholas-and-the-lost-letter",
-    "title": "Unknown Title",
-    "director": "",
-    "genre": "",
-    "duration": "Ukraina20261 jan 202691 minFamiljefilmBarntillåtenFolkets Bio StockholmUkrainskaEngelska",
-    "showtimes": [
-      {
-        "datetime": "",
-        "display_text": "12:30",
-        "time": "12:30",
-        "date": "",
-        "cinema": "(Zita 1)",
-        "source_url": "https://zita.se/pages/ajax-screenings.php?id=6131",
-        "normalized_datetime": "2026-12-13T12:30:00",
-        "normalized_date": "13.12",
-        "normalized_time": "12:30"
-      }
-    ],
-    "cinemas": [
-      "Zita Folkets Bio Stockholm"
-    ],
-    "scraped_at": "2026-12-13T20:45:41.351596+00:00",
-    "source": "zita",
-    "tmdb": {
-      "id": 949470,
-      "title": "Unknown Title",
-      "overview": "A short film by Andrei Ventslova",
-      "release_date": "1988-04-15",
-      "rating": 0.0,
-      "vote_count": 0,
-      "genres": [
-        "Drama"
-      ],
-      "poster_path": "/1U2zAtbNDW8UD8iZYEZTWjCzdVE.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/1U2zAtbNDW8UD8iZYEZTWjCzdVE.jpg",
-      "backdrop_path": "/67Un7tVRNjBr2Z5TLpxSYGob9f8.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/67Un7tVRNjBr2Z5TLpxSYGob9f8.jpg",
-      "imdb_id": null,
-      "runtime": 1,
       "budget": 0,
       "revenue": 0
     }

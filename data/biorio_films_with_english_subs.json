@@ -1,234 +1,5 @@
 [
   {
-    "film_id": "tokyo-godfathers",
-    "url": "https://www.biorio.se/sv/filmer/tokyo-godfathers",
-    "title": "Tokyo Godfathers東京ゴッドファーザーズ · Satoshi Kon, 2003",
-    "director": "Satoshi Kon",
-    "showtimes": [
-      {
-        "datetime": "2026-12-17T17:00:00.000Z",
-        "display_text": "Thursday December 17, 2026 at 17:00",
-        "movie_id": "5678",
-        "cinema_id": "10",
-        "booking_url": "https://www.biorio.se/sv/boka/2950",
-        "api_data": {
-          "id": 2950,
-          "movieId": 5678,
-          "screenId": 1,
-          "screen": {
-            "id": 1,
-            "name": "Salong 1",
-            "capacity": 180
-          },
-          "startTime": "2026-12-17T17:00:00.000Z",
-          "endTime": "2026-12-17T18:32:00.000Z",
-          "date": "2026-12-17",
-          "time": "18:00",
-          "capacity": 180,
-          "ticketsSold": 139,
-          "status": "on_sale",
-          "is3D": false,
-          "isImax": false,
-          "membersOnly": false,
-          "excludeFromMemberBenefits": false,
-          "category": "Snowtime",
-          "tags": [
-            "Snowtime"
-          ],
-          "subtitles": "Engelska",
-          "basePrice": 150,
-          "onlineAvailableFrom": null,
-          "campaignFreeTicket": false
-        },
-        "normalized_datetime": "2026-12-17T17:00:00",
-        "normalized_date": "17.12",
-        "normalized_time": "17:00"
-      },
-      {
-        "datetime": "2026-12-22T17:00:00.000Z",
-        "display_text": "Tuesday December 22, 2026 at 17:00",
-        "movie_id": "5678",
-        "cinema_id": "10",
-        "booking_url": "https://www.biorio.se/sv/boka/3188",
-        "api_data": {
-          "id": 3188,
-          "movieId": 5678,
-          "screenId": 1,
-          "screen": {
-            "id": 1,
-            "name": "Salong 1",
-            "capacity": 180
-          },
-          "startTime": "2026-12-22T17:00:00.000Z",
-          "endTime": "2026-12-22T18:32:00.000Z",
-          "date": "2026-12-22",
-          "time": "18:00",
-          "capacity": 180,
-          "ticketsSold": 32,
-          "status": "on_sale",
-          "is3D": false,
-          "isImax": false,
-          "membersOnly": false,
-          "excludeFromMemberBenefits": false,
-          "category": "Snowtime",
-          "tags": [
-            "Snowtime"
-          ],
-          "basePrice": 150,
-          "onlineAvailableFrom": null,
-          "campaignFreeTicket": false
-        },
-        "normalized_datetime": "2026-12-22T17:00:00",
-        "normalized_date": "22.12",
-        "normalized_time": "17:00"
-      }
-    ],
-    "cinemas": [
-      "Bio Rio Stockholm"
-    ],
-    "scraped_at": "2026-12-13T20:44:04.719045",
-    "source": "biorio"
-  },
-  {
-    "film_id": "sanger-fran-andra-vaningen",
-    "url": "https://www.biorio.se/sv/filmer/sanger-fran-andra-vaningen",
-    "title": "Sånger från andra våningen",
-    "director": "Roy Andersson",
-    "showtimes": [
-      {
-        "datetime": "2027-01-17T14:45:00.000Z",
-        "display_text": "Sunday January 17, 2027 at 14:45",
-        "movie_id": "5941",
-        "cinema_id": "10",
-        "booking_url": "https://www.biorio.se/sv/boka/3009",
-        "api_data": {
-          "id": 3009,
-          "movieId": 5941,
-          "screenId": 1,
-          "screen": {
-            "id": 1,
-            "name": "Salong 1",
-            "capacity": 180
-          },
-          "startTime": "2027-01-17T14:45:00.000Z",
-          "endTime": "2027-01-17T16:24:00.000Z",
-          "date": "2027-01-17",
-          "time": "15:45",
-          "capacity": 180,
-          "ticketsSold": 22,
-          "status": "on_sale",
-          "is3D": false,
-          "isImax": false,
-          "membersOnly": false,
-          "excludeFromMemberBenefits": false,
-          "tags": [],
-          "basePrice": 150,
-          "onlineAvailableFrom": null,
-          "campaignFreeTicket": false
-        },
-        "normalized_datetime": "2027-01-17T14:45:00",
-        "normalized_date": "17.01.2027",
-        "normalized_time": "14:45"
-      }
-    ],
-    "cinemas": [
-      "Bio Rio Stockholm"
-    ],
-    "scraped_at": "2026-12-13T20:44:20.492038",
-    "source": "biorio",
-    "tmdb": {
-      "id": 34070,
-      "title": "Songs from the Second Floor",
-      "overview": "A monumental traffic jam serves as the backdrop for the lives of the inhabitants of a Swedish city.",
-      "release_date": "2000-10-06",
-      "rating": 7.025,
-      "vote_count": 338,
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "poster_path": "/xMZieoxiQ1hb5zraZlhzcvU7MGN.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/xMZieoxiQ1hb5zraZlhzcvU7MGN.jpg",
-      "backdrop_path": "/tEwzaE6wMbsoTYKbA2CRjFY1HK6.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/tEwzaE6wMbsoTYKbA2CRjFY1HK6.jpg",
-      "imdb_id": "tt0120263",
-      "runtime": 99,
-      "budget": 0,
-      "revenue": 80334
-    }
-  },
-  {
-    "film_id": "de-alskande-pa-pont-neuf",
-    "url": "https://www.biorio.se/sv/filmer/de-alskande-pa-pont-neuf",
-    "title": "De älskande på Pont-NeufLes Amants du Pont-Neuf · Leos Carax, 1991",
-    "director": "Leos Carax",
-    "showtimes": [
-      {
-        "datetime": "2027-02-07T17:00:00.000Z",
-        "display_text": "Sunday February 07, 2027 at 17:00",
-        "movie_id": "5965",
-        "cinema_id": "10",
-        "booking_url": "https://www.biorio.se/sv/boka/3198",
-        "api_data": {
-          "id": 3198,
-          "movieId": 5965,
-          "screenId": 1,
-          "screen": {
-            "id": 1,
-            "name": "Salong 1",
-            "capacity": 180
-          },
-          "startTime": "2027-02-07T17:00:00.000Z",
-          "endTime": "2027-02-07T19:05:00.000Z",
-          "date": "2027-02-07",
-          "time": "18:00",
-          "capacity": 180,
-          "ticketsSold": 1,
-          "status": "on_sale",
-          "is3D": false,
-          "isImax": false,
-          "membersOnly": false,
-          "excludeFromMemberBenefits": false,
-          "category": "English subtitles",
-          "tags": [
-            "English subtitles"
-          ],
-          "basePrice": 150,
-          "onlineAvailableFrom": null,
-          "campaignFreeTicket": false
-        },
-        "normalized_datetime": "2027-02-07T17:00:00",
-        "normalized_date": "07.02.2027",
-        "normalized_time": "17:00"
-      }
-    ],
-    "cinemas": [
-      "Bio Rio Stockholm"
-    ],
-    "scraped_at": "2026-12-13T20:44:26.885578",
-    "source": "biorio",
-    "tmdb": {
-      "id": 2767,
-      "title": "The Lovers on the Bridge",
-      "overview": "Set against Paris' oldest bridge, the Pont Neuf, while it was closed for repairs, this film is a love story between two young vagrants: Alex, a would be circus performer addicted to alcohol and sedatives and Michele, a painter driven to a life on the streets because of a failed relationship and an affliction which is slowly turning her blind.",
-      "release_date": "1991-10-16",
-      "rating": 7.4,
-      "vote_count": 409,
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "poster_path": "/un81oln6mAv66sqnkgPSpWONUqP.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/un81oln6mAv66sqnkgPSpWONUqP.jpg",
-      "backdrop_path": "/6vWdQxx4yqV5kEeAqtzBHndo3Eg.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/6vWdQxx4yqV5kEeAqtzBHndo3Eg.jpg",
-      "imdb_id": "tt0101318",
-      "runtime": 126,
-      "budget": 28000000,
-      "revenue": 0
-    }
-  },
-  {
     "film_id": "dune-part-three",
     "url": "https://www.biorio.se/sv/filmer/dune-part-three",
     "title": "Dune: Part ThreeDune: Part Three (Wb/Legendary) · Denis Villeneuve, 2026",
@@ -293,7 +64,7 @@
           "date": "2026-12-16",
           "time": "10:00",
           "capacity": 180,
-          "ticketsSold": 37,
+          "ticketsSold": 33,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -331,7 +102,7 @@
           "date": "2026-12-16",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 117,
+          "ticketsSold": 124,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -366,7 +137,7 @@
           "date": "2026-12-18",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 48,
+          "ticketsSold": 61,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -401,7 +172,7 @@
           "date": "2026-12-19",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 63,
+          "ticketsSold": 74,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -439,7 +210,7 @@
           "date": "2026-12-19",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 53,
+          "ticketsSold": 59,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -582,7 +353,7 @@
           "date": "2026-12-29",
           "time": "19:50",
           "capacity": 180,
-          "ticketsSold": 11,
+          "ticketsSold": 13,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -599,12 +370,351 @@
         "normalized_datetime": "2026-12-29T18:50:00",
         "normalized_date": "29.12",
         "normalized_time": "18:50"
+      },
+      {
+        "datetime": "2026-12-30T09:30:00.000Z",
+        "display_text": "Wednesday December 30, 2026 at 09:30",
+        "movie_id": "5847",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/3210",
+        "api_data": {
+          "id": 3210,
+          "movieId": 5847,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2026-12-30T09:30:00.000Z",
+          "endTime": "2026-12-30T11:55:00.000Z",
+          "date": "2026-12-30",
+          "time": "10:30",
+          "capacity": 180,
+          "ticketsSold": 0,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "category": "Frukostbio",
+          "tags": [
+            "Frukostbio"
+          ],
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2026-12-30T09:30:00",
+        "normalized_date": "30.12",
+        "normalized_time": "09:30"
       }
     ],
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-13T20:44:28.300336",
+    "scraped_at": "2026-12-15T00:08:11.560910",
     "source": "biorio"
+  },
+  {
+    "film_id": "tokyo-godfathers",
+    "url": "https://www.biorio.se/sv/filmer/tokyo-godfathers",
+    "title": "Tokyo Godfathers東京ゴッドファーザーズ · Satoshi Kon, 2003",
+    "director": "Satoshi Kon",
+    "showtimes": [
+      {
+        "datetime": "2026-12-17T17:00:00.000Z",
+        "display_text": "Thursday December 17, 2026 at 17:00",
+        "movie_id": "5678",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/2950",
+        "api_data": {
+          "id": 2950,
+          "movieId": 5678,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2026-12-17T17:00:00.000Z",
+          "endTime": "2026-12-17T18:32:00.000Z",
+          "date": "2026-12-17",
+          "time": "18:00",
+          "capacity": 180,
+          "ticketsSold": 141,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "category": "Snowtime",
+          "tags": [
+            "Snowtime"
+          ],
+          "subtitles": "Engelska",
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2026-12-17T17:00:00",
+        "normalized_date": "17.12",
+        "normalized_time": "17:00"
+      },
+      {
+        "datetime": "2026-12-22T17:00:00.000Z",
+        "display_text": "Tuesday December 22, 2026 at 17:00",
+        "movie_id": "5678",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/3188",
+        "api_data": {
+          "id": 3188,
+          "movieId": 5678,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2026-12-22T17:00:00.000Z",
+          "endTime": "2026-12-22T18:32:00.000Z",
+          "date": "2026-12-22",
+          "time": "18:00",
+          "capacity": 180,
+          "ticketsSold": 40,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "category": "Snowtime",
+          "tags": [
+            "Snowtime"
+          ],
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2026-12-22T17:00:00",
+        "normalized_date": "22.12",
+        "normalized_time": "17:00"
+      }
+    ],
+    "cinemas": [
+      "Bio Rio Stockholm"
+    ],
+    "scraped_at": "2026-12-15T00:08:14.743147",
+    "source": "biorio"
+  },
+  {
+    "film_id": "the-shop-around-the-corner",
+    "url": "https://www.biorio.se/sv/filmer/the-shop-around-the-corner",
+    "title": "The Shop Around the Corner",
+    "director": "Ernst Lubitsch",
+    "showtimes": [
+      {
+        "datetime": "2026-12-20T12:20:00.000Z",
+        "display_text": "Sunday December 20, 2026 at 12:20",
+        "movie_id": "6064",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/3089",
+        "api_data": {
+          "id": 3089,
+          "movieId": 6064,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2026-12-20T12:20:00.000Z",
+          "endTime": "2026-12-20T13:57:00.000Z",
+          "date": "2026-12-20",
+          "time": "13:20",
+          "capacity": 180,
+          "ticketsSold": 69,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "category": "Snowtime",
+          "tags": [
+            "Snowtime"
+          ],
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2026-12-20T12:20:00",
+        "normalized_date": "20.12",
+        "normalized_time": "12:20"
+      }
+    ],
+    "cinemas": [
+      "Bio Rio Stockholm"
+    ],
+    "scraped_at": "2026-12-15T00:08:17.918827",
+    "source": "biorio",
+    "tmdb": {
+      "id": 20334,
+      "title": "The Shop Around the Corner",
+      "overview": "Two employees at a gift shop can barely stand one another, without realising that they are falling in love through the post as each other's anonymous pen pal.",
+      "release_date": "1940-01-12",
+      "rating": 8.0,
+      "vote_count": 911,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "poster_path": "/dZ1aEzGYRiqJwPfjS6VL7wUkHmF.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/dZ1aEzGYRiqJwPfjS6VL7wUkHmF.jpg",
+      "backdrop_path": "/wqgZSvgoctaadgwUdPYVsksivxn.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/wqgZSvgoctaadgwUdPYVsksivxn.jpg",
+      "imdb_id": "tt0033045",
+      "runtime": 99,
+      "budget": 500000,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "sanger-fran-andra-vaningen",
+    "url": "https://www.biorio.se/sv/filmer/sanger-fran-andra-vaningen",
+    "title": "Sånger från andra våningen",
+    "director": "Roy Andersson",
+    "showtimes": [
+      {
+        "datetime": "2027-01-17T14:45:00.000Z",
+        "display_text": "Sunday January 17, 2027 at 14:45",
+        "movie_id": "5941",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/3009",
+        "api_data": {
+          "id": 3009,
+          "movieId": 5941,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2027-01-17T14:45:00.000Z",
+          "endTime": "2027-01-17T16:24:00.000Z",
+          "date": "2027-01-17",
+          "time": "15:45",
+          "capacity": 180,
+          "ticketsSold": 22,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "tags": [],
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2027-01-17T14:45:00",
+        "normalized_date": "17.01.2027",
+        "normalized_time": "14:45"
+      }
+    ],
+    "cinemas": [
+      "Bio Rio Stockholm"
+    ],
+    "scraped_at": "2026-12-15T00:08:36.179978",
+    "source": "biorio",
+    "tmdb": {
+      "id": 34070,
+      "title": "Songs from the Second Floor",
+      "overview": "A monumental traffic jam serves as the backdrop for the lives of the inhabitants of a Swedish city.",
+      "release_date": "2000-10-06",
+      "rating": 7.025,
+      "vote_count": 339,
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "poster_path": "/xMZieoxiQ1hb5zraZlhzcvU7MGN.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/xMZieoxiQ1hb5zraZlhzcvU7MGN.jpg",
+      "backdrop_path": "/tEwzaE6wMbsoTYKbA2CRjFY1HK6.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/tEwzaE6wMbsoTYKbA2CRjFY1HK6.jpg",
+      "imdb_id": "tt0120263",
+      "runtime": 99,
+      "budget": 0,
+      "revenue": 80334
+    }
+  },
+  {
+    "film_id": "de-alskande-pa-pont-neuf",
+    "url": "https://www.biorio.se/sv/filmer/de-alskande-pa-pont-neuf",
+    "title": "De älskande på Pont-NeufLes Amants du Pont-Neuf · Leos Carax, 1991",
+    "director": "Leos Carax",
+    "showtimes": [
+      {
+        "datetime": "2027-02-07T17:00:00.000Z",
+        "display_text": "Sunday February 07, 2027 at 17:00",
+        "movie_id": "5965",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/3198",
+        "api_data": {
+          "id": 3198,
+          "movieId": 5965,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2027-02-07T17:00:00.000Z",
+          "endTime": "2027-02-07T19:05:00.000Z",
+          "date": "2027-02-07",
+          "time": "18:00",
+          "capacity": 180,
+          "ticketsSold": 1,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "category": "English subtitles",
+          "tags": [
+            "English subtitles"
+          ],
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2027-02-07T17:00:00",
+        "normalized_date": "07.02.2027",
+        "normalized_time": "17:00"
+      }
+    ],
+    "cinemas": [
+      "Bio Rio Stockholm"
+    ],
+    "scraped_at": "2026-12-15T00:08:44.210556",
+    "source": "biorio",
+    "tmdb": {
+      "id": 2767,
+      "title": "The Lovers on the Bridge",
+      "overview": "Set against Paris' oldest bridge, the Pont Neuf, while it was closed for repairs, this film is a love story between two young vagrants: Alex, a would be circus performer addicted to alcohol and sedatives and Michele, a painter driven to a life on the streets because of a failed relationship and an affliction which is slowly turning her blind.",
+      "release_date": "1991-10-16",
+      "rating": 7.4,
+      "vote_count": 409,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "poster_path": "/un81oln6mAv66sqnkgPSpWONUqP.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/un81oln6mAv66sqnkgPSpWONUqP.jpg",
+      "backdrop_path": "/6vWdQxx4yqV5kEeAqtzBHndo3Eg.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/6vWdQxx4yqV5kEeAqtzBHndo3Eg.jpg",
+      "imdb_id": "tt0101318",
+      "runtime": 126,
+      "budget": 28000000,
+      "revenue": 0
+    }
   }
 ]
