@@ -26,7 +26,7 @@
     "cinemas": [
       "Klarabiografen"
     ],
-    "scraped_at": "2026-12-16T01:49:33.513103+00:00",
+    "scraped_at": "2026-12-16T16:35:57.691415+00:00",
     "source": "klarabiografen",
     "tmdb": {
       "id": 526031,
@@ -75,7 +75,7 @@
     "cinemas": [
       "Klarabiografen"
     ],
-    "scraped_at": "2026-12-16T01:49:33.513243+00:00",
+    "scraped_at": "2026-12-16T16:35:57.691525+00:00",
     "source": "klarabiografen",
     "tmdb": {
       "id": 449377,
@@ -122,7 +122,7 @@
     "cinemas": [
       "Klarabiografen"
     ],
-    "scraped_at": "2026-12-16T01:49:33.513616+00:00",
+    "scraped_at": "2026-12-16T16:35:57.691847+00:00",
     "source": "klarabiografen",
     "tmdb": {
       "id": 719803,
@@ -172,15 +172,15 @@
     "cinemas": [
       "Klarabiografen"
     ],
-    "scraped_at": "2026-12-16T01:49:33.513735+00:00",
+    "scraped_at": "2026-12-16T16:35:57.691942+00:00",
     "source": "klarabiografen",
     "tmdb": {
       "id": 3062,
       "title": "42nd Street",
       "overview": "Broadway director Julian Marsh needs just one more hit show so he can retire and recover his health. It looks like he just may pull it off until temperamental star Dorthy Brock breaks her ankle on the eve of the show's premiere and has to be replaced by her understudy Peggy.",
       "release_date": "1933-03-11",
-      "rating": 6.968,
-      "vote_count": 238,
+      "rating": 6.956,
+      "vote_count": 239,
       "genres": [
         "Comedy",
         "Drama",

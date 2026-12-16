@@ -6,44 +6,6 @@
     "director": "Denis Villeneuve",
     "showtimes": [
       {
-        "datetime": "2026-12-16T09:00:00.000Z",
-        "display_text": "Wednesday December 16, 2026 at 09:00",
-        "movie_id": "5847",
-        "cinema_id": "10",
-        "booking_url": "https://www.biorio.se/sv/boka/3166",
-        "api_data": {
-          "id": 3166,
-          "movieId": 5847,
-          "screenId": 1,
-          "screen": {
-            "id": 1,
-            "name": "Salong 1",
-            "capacity": 180
-          },
-          "startTime": "2026-12-16T09:00:00.000Z",
-          "endTime": "2026-12-16T11:25:00.000Z",
-          "date": "2026-12-16",
-          "time": "10:00",
-          "capacity": 180,
-          "ticketsSold": 41,
-          "status": "on_sale",
-          "is3D": false,
-          "isImax": false,
-          "membersOnly": false,
-          "excludeFromMemberBenefits": false,
-          "category": "Barnvagnsbio",
-          "tags": [
-            "Barnvagnsbio"
-          ],
-          "basePrice": 150,
-          "onlineAvailableFrom": null,
-          "campaignFreeTicket": false
-        },
-        "normalized_datetime": "2026-12-16T09:00:00",
-        "normalized_date": "16.12",
-        "normalized_time": "09:00"
-      },
-      {
         "datetime": "2026-12-16T17:00:00.000Z",
         "display_text": "Wednesday December 16, 2026 at 17:00",
         "movie_id": "5847",
@@ -63,7 +25,7 @@
           "date": "2026-12-16",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 129,
+          "ticketsSold": 135,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -98,7 +60,7 @@
           "date": "2026-12-18",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 69,
+          "ticketsSold": 77,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -133,7 +95,7 @@
           "date": "2026-12-19",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 74,
+          "ticketsSold": 78,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -171,7 +133,7 @@
           "date": "2026-12-19",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 66,
+          "ticketsSold": 71,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -352,7 +314,7 @@
           "date": "2026-12-30",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 0,
+          "ticketsSold": 2,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -366,12 +328,47 @@
         "normalized_datetime": "2026-12-30T19:30:00",
         "normalized_date": "30.12",
         "normalized_time": "19:30"
+      },
+      {
+        "datetime": "2027-01-02T14:30:00.000Z",
+        "display_text": "Saturday January 02, 2027 at 14:30",
+        "movie_id": "5847",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/3227",
+        "api_data": {
+          "id": 3227,
+          "movieId": 5847,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2027-01-02T14:30:00.000Z",
+          "endTime": "2027-01-02T16:55:00.000Z",
+          "date": "2027-01-02",
+          "time": "15:30",
+          "capacity": 180,
+          "ticketsSold": 4,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "tags": [],
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2027-01-02T14:30:00",
+        "normalized_date": "02.01.2027",
+        "normalized_time": "14:30"
       }
     ],
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-16T01:48:27.511437",
+    "scraped_at": "2026-12-16T16:34:55.182919",
     "source": "biorio"
   },
   {
@@ -400,7 +397,7 @@
           "date": "2026-12-17",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 151,
+          "ticketsSold": 155,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -439,7 +436,7 @@
           "date": "2026-12-22",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 46,
+          "ticketsSold": 48,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -461,7 +458,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-16T01:48:32.605466",
+    "scraped_at": "2026-12-16T16:34:58.331200",
     "source": "biorio"
   },
   {
@@ -512,15 +509,15 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-16T01:48:36.332350",
+    "scraped_at": "2026-12-16T16:35:03.936264",
     "source": "biorio",
     "tmdb": {
       "id": 20334,
       "title": "The Shop Around the Corner",
       "overview": "Two employees at a gift shop can barely stand one another, without realising that they are falling in love through the post as each other's anonymous pen pal.",
       "release_date": "1940-01-12",
-      "rating": 8.039,
-      "vote_count": 913,
+      "rating": 8.037,
+      "vote_count": 914,
       "genres": [
         "Comedy",
         "Drama",
@@ -581,7 +578,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-16T01:48:55.209908",
+    "scraped_at": "2026-12-16T16:35:22.388528",
     "source": "biorio",
     "tmdb": {
       "id": 34070,
@@ -652,15 +649,15 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-16T01:49:03.915078",
+    "scraped_at": "2026-12-16T16:35:30.171940",
     "source": "biorio",
     "tmdb": {
       "id": 2767,
       "title": "The Lovers on the Bridge",
       "overview": "Set against Paris' oldest bridge, the Pont Neuf, while it was closed for repairs, this film is a love story between two young vagrants: Alex, a would be circus performer addicted to alcohol and sedatives and Michele, a painter driven to a life on the streets because of a failed relationship and an affliction which is slowly turning her blind.",
       "release_date": "1991-10-16",
-      "rating": 7.4,
-      "vote_count": 409,
+      "rating": 7.418,
+      "vote_count": 410,
       "genres": [
         "Drama",
         "Romance"
@@ -701,7 +698,7 @@
           "date": "2027-02-15",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 0,
+          "ticketsSold": 1,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -724,7 +721,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-16T01:49:06.676061",
+    "scraped_at": "2026-12-16T16:35:32.417354",
     "source": "biorio",
     "tmdb": {
       "id": 4977,
