@@ -22,7 +22,7 @@
     "cinemas": [
       "Zita Folkets Bio Stockholm"
     ],
-    "scraped_at": "2026-12-15T00:10:03.445430+00:00",
+    "scraped_at": "2026-12-16T01:50:29.362604+00:00",
     "source": "zita",
     "tmdb": {
       "id": 1576197,
@@ -54,20 +54,9 @@
     "showtimes": [
       {
         "datetime": "",
-        "display_text": "i morgon 17:30",
-        "time": "17:30",
-        "date": "i morgon",
-        "cinema": "(Zita 3)",
-        "source_url": "https://zita.se/pages/ajax-screenings.php?id=6065",
-        "normalized_datetime": "2026-12-16T17:30:00",
-        "normalized_date": "16.12",
-        "normalized_time": "17:30"
-      },
-      {
-        "datetime": "",
-        "display_text": "i morgon 18:30",
+        "display_text": "18:30",
         "time": "18:30",
-        "date": "i morgon",
+        "date": "",
         "cinema": "(Zita 3)",
         "source_url": "https://zita.se/pages/ajax-screenings.php?id=6065",
         "normalized_datetime": "2026-12-16T18:30:00",
@@ -78,7 +67,7 @@
     "cinemas": [
       "Zita Folkets Bio Stockholm"
     ],
-    "scraped_at": "2026-12-15T00:10:09.644249+00:00",
+    "scraped_at": "2026-12-16T01:50:35.684479+00:00",
     "source": "zita",
     "tmdb": {
       "id": 1369661,
