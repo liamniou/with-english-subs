@@ -1,5 +1,109 @@
 [
   {
+    "film_id": "reflexen-2-50748",
+    "url": "https://bio.se/biografer/reflexen-2/film/50748/ljuva-framtid",
+    "title": "Ljuva framtid",
+    "director": "",
+    "duration": "196 min",
+    "language": "Franska",
+    "genre": "Drama",
+    "description": "Ett oväntat möte. En livsomvälvande vänskap. Ett samtal som aldrig vill ta slut.\nMarie-Lou är chef för ett äldreboende i utkanten av Paris och har valt att gå sin egen väg. Trots motstånd från delar av personalen strävar hon efter att införa en ny \"vårdfilosofi\" som bygger på lyhördhet och respekt för de boendes värdighet, även om det innebär vissa risker. När hon möter Mari, en japansk teaterregissör som är allvarligt sjuk, förändras hennes liv. De två kvinnorna utvecklar en djup vänskap och förenas i sin ambition att göra det omöjliga möjligt.\nDen hyllade japanska regissören Ryûsuke Hamaguchi (Drive My Car, Ondska finns inte) är tillbaka med ett känsloladdat och livsbejakande drama om livets stora frågor. Ljuva framtid är lika omvälvande som den fina vänskapen filmen skildrar med exakt träffsäkerhet.",
+    "poster_url": "https://wp3-prod-bucket.s3.eu-central-1.amazonaws.com/app/uploads/2026/11/09130013/fkb-asset-1000029945-poster-9240496e.jpg",
+    "showtimes": [
+      {
+        "datetime": "2027-01-10T19:30:00",
+        "display_text": "Sunday 10 January 2027 at 19:30",
+        "time": "19:30",
+        "date_section": "10.01",
+        "ticket_url": "https://bio.se/bokning/cinemaId/13762/sessionId/673",
+        "hall": "Reflexen",
+        "audio_language": "Franska",
+        "subtitle_language": "EN",
+        "normalized_datetime": "2027-01-10T19:30:00",
+        "normalized_date": "10.01.2027",
+        "normalized_time": "19:30"
+      }
+    ],
+    "cinemas": [
+      "Reflexen"
+    ],
+    "data_source": "Reflexen",
+    "scraped_at": "2026-12-17T12:13:20.132089+00:00",
+    "source": "biose",
+    "tmdb": {
+      "id": 1476614,
+      "title": "All of a Sudden",
+      "overview": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
+      "release_date": "2026-06-19",
+      "rating": 7.8,
+      "vote_count": 105,
+      "genres": [
+        "Drama"
+      ],
+      "poster_path": "/7gap2MLgtb7XvfMkwlV1VHPARIs.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/7gap2MLgtb7XvfMkwlV1VHPARIs.jpg",
+      "backdrop_path": "/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
+      "imdb_id": "tt36834996",
+      "runtime": 197,
+      "budget": 0,
+      "revenue": 4065
+    }
+  },
+  {
+    "film_id": "reflexen-2-51235",
+    "url": "https://bio.se/biografer/reflexen-2/film/51235/minotaur",
+    "title": "Minotaur",
+    "director": "",
+    "duration": "135 min",
+    "language": "Ryska",
+    "genre": "Drama, Thriller, Crime",
+    "description": "Ryssland, 2022. Företagsledaren Gleb lever ett till synes välordnat liv, men fasaden börjar snabbt krackelera i takt med invasionen av Ukraina. I skuggan av kriget tvingas han anpassa sin verksamhet till en ny verklighet samtidigt som misstankarna om hustruns otrohet växer och drar honom allt djupare in i ett moraliskt förfall. Hyllade Minotaur är en mörk dramathriller som också riktar en skoningslös blick mot moderlandet från exilryssen och mästerregissören Andrej Zvjagintsev (Leviatan, Återkomsten) och vinnare av juryns Grand Prix i Cannes.",
+    "poster_url": "https://wp3-prod-bucket.s3.eu-central-1.amazonaws.com/app/uploads/2026/12/09130019/fkb-asset-1000031677-poster-16415561.jpg",
+    "showtimes": [
+      {
+        "datetime": "2027-01-19T19:30:00",
+        "display_text": "Tuesday 19 January 2027 at 19:30",
+        "time": "19:30",
+        "date_section": "19.01",
+        "ticket_url": "https://bio.se/bokning/cinemaId/13762/sessionId/677",
+        "hall": "Reflexen",
+        "audio_language": "Ryska",
+        "subtitle_language": "EN",
+        "normalized_datetime": "2027-01-19T19:30:00",
+        "normalized_date": "19.01.2027",
+        "normalized_time": "19:30"
+      }
+    ],
+    "cinemas": [
+      "Reflexen"
+    ],
+    "data_source": "Reflexen",
+    "scraped_at": "2026-12-17T12:13:20.132159+00:00",
+    "source": "biose",
+    "tmdb": {
+      "id": 848700,
+      "title": "Minotaur",
+      "overview": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
+      "release_date": "2026-10-14",
+      "rating": 7.335,
+      "vote_count": 79,
+      "genres": [
+        "Drama",
+        "Crime",
+        "Thriller"
+      ],
+      "poster_path": "/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg",
+      "backdrop_path": "/m992n3hkPkncKK2n2UDi5FJabRv.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/m992n3hkPkncKK2n2UDi5FJabRv.jpg",
+      "imdb_id": "tt37118301",
+      "runtime": 142,
+      "budget": 7500000,
+      "revenue": 386999
+    }
+  },
+  {
     "film_id": "arsta-folkets-hus-50726",
     "url": "https://bio.se/biografer/arsta-folkets-hus/film/50726/den-alskade",
     "title": "Den älskade",
@@ -28,7 +132,7 @@
       "Årsta Folkets Hus"
     ],
     "data_source": "Årsta Folkets Hus",
-    "scraped_at": "2026-12-16T16:35:46.780489+00:00",
+    "scraped_at": "2026-12-17T12:13:21.964483+00:00",
     "source": "biose",
     "tmdb": {
       "id": 1074074,
@@ -36,7 +140,7 @@
       "overview": "Acclaimed film director Esteban Martínez is a legend both for his films and for his past marked by violence and excess. For his latest project, he offers his daughter Emilia a role under the pretext of helping her with her stalled acting career. Living together on set will foster a closeness they haven’t shared for years, but it will also reopen old wounds that never healed.",
       "release_date": "2026-05-16",
       "rating": 7.057,
-      "vote_count": 149,
+      "vote_count": 150,
       "genres": [
         "Drama"
       ],

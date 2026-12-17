@@ -1,45 +1,100 @@
 [
   {
-    "film_id": "dune-part-three",
-    "url": "https://www.biorio.se/sv/filmer/dune-part-three",
-    "title": "Dune: Part ThreeDune: Part Three (Wb/Legendary) · Denis Villeneuve, 2026",
-    "director": "Denis Villeneuve",
+    "film_id": "tokyo-godfathers",
+    "url": "https://www.biorio.se/sv/filmer/tokyo-godfathers",
+    "title": "Tokyo Godfathers東京ゴッドファーザーズ · Satoshi Kon, 2003",
+    "director": "Satoshi Kon",
     "showtimes": [
       {
-        "datetime": "2026-12-16T17:00:00.000Z",
-        "display_text": "Wednesday December 16, 2026 at 17:00",
-        "movie_id": "5847",
+        "datetime": "2026-12-17T17:00:00.000Z",
+        "display_text": "Thursday December 17, 2026 at 17:00",
+        "movie_id": "5678",
         "cinema_id": "10",
-        "booking_url": "https://www.biorio.se/sv/boka/2946",
+        "booking_url": "https://www.biorio.se/sv/boka/2950",
         "api_data": {
-          "id": 2946,
-          "movieId": 5847,
+          "id": 2950,
+          "movieId": 5678,
           "screenId": 1,
           "screen": {
             "id": 1,
             "name": "Salong 1",
             "capacity": 180
           },
-          "startTime": "2026-12-16T17:00:00.000Z",
-          "endTime": "2026-12-16T19:25:00.000Z",
-          "date": "2026-12-16",
+          "startTime": "2026-12-17T17:00:00.000Z",
+          "endTime": "2026-12-17T18:32:00.000Z",
+          "date": "2026-12-17",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 135,
+          "ticketsSold": 154,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
           "membersOnly": false,
           "excludeFromMemberBenefits": false,
-          "tags": [],
+          "category": "Snowtime",
+          "tags": [
+            "Snowtime"
+          ],
+          "subtitles": "Engelska",
           "basePrice": 150,
-          "onlineAvailableFrom": "2026-10-20T07:00:00.000Z",
+          "onlineAvailableFrom": null,
           "campaignFreeTicket": false
         },
-        "normalized_datetime": "2026-12-16T17:00:00",
-        "normalized_date": "16.12",
+        "normalized_datetime": "2026-12-17T17:00:00",
+        "normalized_date": "17.12",
         "normalized_time": "17:00"
       },
+      {
+        "datetime": "2026-12-22T17:00:00.000Z",
+        "display_text": "Tuesday December 22, 2026 at 17:00",
+        "movie_id": "5678",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/3188",
+        "api_data": {
+          "id": 3188,
+          "movieId": 5678,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2026-12-22T17:00:00.000Z",
+          "endTime": "2026-12-22T18:32:00.000Z",
+          "date": "2026-12-22",
+          "time": "18:00",
+          "capacity": 180,
+          "ticketsSold": 57,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "category": "Snowtime",
+          "tags": [
+            "Snowtime"
+          ],
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2026-12-22T17:00:00",
+        "normalized_date": "22.12",
+        "normalized_time": "17:00"
+      }
+    ],
+    "cinemas": [
+      "Bio Rio Stockholm"
+    ],
+    "scraped_at": "2026-12-17T12:12:34.961144",
+    "source": "biorio"
+  },
+  {
+    "film_id": "dune-part-three",
+    "url": "https://www.biorio.se/sv/filmer/dune-part-three",
+    "title": "Dune: Part ThreeDune: Part Three (Wb/Legendary) · Denis Villeneuve, 2026",
+    "director": "Denis Villeneuve",
+    "showtimes": [
       {
         "datetime": "2026-12-18T19:30:00.000Z",
         "display_text": "Friday December 18, 2026 at 19:30",
@@ -60,7 +115,7 @@
           "date": "2026-12-18",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 77,
+          "ticketsSold": 83,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -95,7 +150,7 @@
           "date": "2026-12-19",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 78,
+          "ticketsSold": 84,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -133,7 +188,7 @@
           "date": "2026-12-19",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 71,
+          "ticketsSold": 83,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -168,7 +223,7 @@
           "date": "2026-12-23",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 5,
+          "ticketsSold": 9,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -203,7 +258,7 @@
           "date": "2026-12-25",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 4,
+          "ticketsSold": 6,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -276,7 +331,7 @@
           "date": "2026-12-29",
           "time": "19:50",
           "capacity": 180,
-          "ticketsSold": 14,
+          "ticketsSold": 17,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -314,7 +369,7 @@
           "date": "2026-12-30",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 2,
+          "ticketsSold": 4,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -368,97 +423,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-16T16:34:55.182919",
-    "source": "biorio"
-  },
-  {
-    "film_id": "tokyo-godfathers",
-    "url": "https://www.biorio.se/sv/filmer/tokyo-godfathers",
-    "title": "Tokyo Godfathers東京ゴッドファーザーズ · Satoshi Kon, 2003",
-    "director": "Satoshi Kon",
-    "showtimes": [
-      {
-        "datetime": "2026-12-17T17:00:00.000Z",
-        "display_text": "Thursday December 17, 2026 at 17:00",
-        "movie_id": "5678",
-        "cinema_id": "10",
-        "booking_url": "https://www.biorio.se/sv/boka/2950",
-        "api_data": {
-          "id": 2950,
-          "movieId": 5678,
-          "screenId": 1,
-          "screen": {
-            "id": 1,
-            "name": "Salong 1",
-            "capacity": 180
-          },
-          "startTime": "2026-12-17T17:00:00.000Z",
-          "endTime": "2026-12-17T18:32:00.000Z",
-          "date": "2026-12-17",
-          "time": "18:00",
-          "capacity": 180,
-          "ticketsSold": 155,
-          "status": "on_sale",
-          "is3D": false,
-          "isImax": false,
-          "membersOnly": false,
-          "excludeFromMemberBenefits": false,
-          "category": "Snowtime",
-          "tags": [
-            "Snowtime"
-          ],
-          "subtitles": "Engelska",
-          "basePrice": 150,
-          "onlineAvailableFrom": null,
-          "campaignFreeTicket": false
-        },
-        "normalized_datetime": "2026-12-17T17:00:00",
-        "normalized_date": "17.12",
-        "normalized_time": "17:00"
-      },
-      {
-        "datetime": "2026-12-22T17:00:00.000Z",
-        "display_text": "Tuesday December 22, 2026 at 17:00",
-        "movie_id": "5678",
-        "cinema_id": "10",
-        "booking_url": "https://www.biorio.se/sv/boka/3188",
-        "api_data": {
-          "id": 3188,
-          "movieId": 5678,
-          "screenId": 1,
-          "screen": {
-            "id": 1,
-            "name": "Salong 1",
-            "capacity": 180
-          },
-          "startTime": "2026-12-22T17:00:00.000Z",
-          "endTime": "2026-12-22T18:32:00.000Z",
-          "date": "2026-12-22",
-          "time": "18:00",
-          "capacity": 180,
-          "ticketsSold": 48,
-          "status": "on_sale",
-          "is3D": false,
-          "isImax": false,
-          "membersOnly": false,
-          "excludeFromMemberBenefits": false,
-          "category": "Snowtime",
-          "tags": [
-            "Snowtime"
-          ],
-          "basePrice": 150,
-          "onlineAvailableFrom": null,
-          "campaignFreeTicket": false
-        },
-        "normalized_datetime": "2026-12-22T17:00:00",
-        "normalized_date": "22.12",
-        "normalized_time": "17:00"
-      }
-    ],
-    "cinemas": [
-      "Bio Rio Stockholm"
-    ],
-    "scraped_at": "2026-12-16T16:34:58.331200",
+    "scraped_at": "2026-12-17T12:12:37.827348",
     "source": "biorio"
   },
   {
@@ -509,7 +474,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-16T16:35:03.936264",
+    "scraped_at": "2026-12-17T12:12:41.166627",
     "source": "biorio",
     "tmdb": {
       "id": 20334,
@@ -578,7 +543,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-16T16:35:22.388528",
+    "scraped_at": "2026-12-17T12:12:57.810806",
     "source": "biorio",
     "tmdb": {
       "id": 34070,
@@ -649,7 +614,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-16T16:35:30.171940",
+    "scraped_at": "2026-12-17T12:13:05.023381",
     "source": "biorio",
     "tmdb": {
       "id": 2767,
@@ -698,7 +663,7 @@
           "date": "2027-02-15",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 1,
+          "ticketsSold": 6,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -721,15 +686,15 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-16T16:35:32.417354",
+    "scraped_at": "2026-12-17T12:13:07.157297",
     "source": "biorio",
     "tmdb": {
       "id": 4977,
       "title": "Paprika",
       "overview": "Dr. Atsuko Chiba is a research psychologist who uses a device called the DC Mini to enter her patients' dreams, wherein she adopts the alter-ego \"Paprika\". When the device is stolen, she must stop rogue elements from merging the dream and waking worlds.",
       "release_date": "2006-10-01",
-      "rating": 7.81,
-      "vote_count": 3125,
+      "rating": 7.811,
+      "vote_count": 3126,
       "genres": [
         "Animation",
         "Science Fiction",

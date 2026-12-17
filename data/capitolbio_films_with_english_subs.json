@@ -1,1 +1,321 @@
-[]
+[
+  {
+    "film_id": "afternoon-tea-the-princess-diaries",
+    "url": "https://www.capitolbio.se/filmer/afternoon-tea-the-princess-diaries/4699",
+    "title": "Afternoon Tea: The Princess Diaries",
+    "director": "",
+    "duration": "12 min",
+    "language": "",
+    "description": "Välkommen på Afternoon Tea med The Princess Diaries!\n\nBlyga tonåringen Mia Thermopolis (Anne Hathaway) saknar det mesta. Självförtroende, utstrålning, pojkvän - allt lyser med sin frånvaro. Ända till den dag då hennes okända farmor, Clarisse Renaldi (Julie Andrews) dyker upp med en chockerande nyhet. Clarisse är drottning - och Mia är en tvättäkta prinsessa, och kan ärva tronen till det stenrika furstendömet Genovia!\n\nCapitols Afternoon Tea-meny:\nScones\nMed vispad grädde & sylt\n\nCucumber sandwich\nBrittisk toast med gurka och färskost\n\nChickpea sandwich \nKikärtsröra med paprika- & citronmajonnäs och groddar på vitt bröd\n\nBlue Cheese on ryebread\nÄdelostkräm med plommonmarmelad på rågbröd\n\nScottish shortbread\nFrasig småkaka med kokos och citron\n\nVictoria cake\nSockerkaka med smörcrème och jordgubbsylt\n\nMini Bakewell tart\nMinipaj med körsbär och choklad\n\nTill detta serveras nybryggt te, ett grönt och ett svart.\n\nVill ni lyxa till det lite extra? Toppa eftermiddagen med en flaska champagne – den ultimata drycken till en stämningsfull film.\n\nVi serverar de förköpta menyerna vid era platser i salongen.\nVänligen observera att innehållet i menyn inte kan ändras efter individuella önskemål. Innehållet kan inte heller ändras till gluten- och/eller laktosfria alternativ.\n\nVÄLKOMNA!\n\n\nOBS! Senast kl. 21.00 på tisdagen i samma vecka som biovisningen måste din beställning av Afternoon tea-paket vara registrerad.\n\nEtt fåtal Afternoon tea-paket finns att köpa på plats hos oss, kom gärna i god tid då först till kvarn gäller. I foajébaren kan du beställa dryck och snacks innan, under och efter visningen. \n\nFler Afternoon Teas att boka hittar du här",
+    "poster_url": "https://capitol.mycloudcinema.com/media/stills/4699/1920/cb190d81-6b5d-43ce-96c3-fb72b0e23af0.jpg",
+    "showtimes": [
+      {
+        "datetime": "2027-01-03T14:00:00",
+        "display_text": "Sunday 3 January 2027 at 14:00",
+        "time": "14:00",
+        "date_section": "03.01",
+        "ticket_url": "https://www.capitolbio.se/boka/53808",
+        "booking_id": "53808",
+        "hall": "Salong 2",
+        "audio_language": "EN",
+        "subtitle_language": "EN",
+        "normalized_datetime": "2027-01-03T14:00:00",
+        "normalized_date": "03.01.2027",
+        "normalized_time": "14:00"
+      }
+    ],
+    "cinemas": [
+      "Capitol"
+    ],
+    "scraped_at": "2026-12-17T12:13:30.924602+00:00",
+    "source": "capitolbio"
+  },
+  {
+    "film_id": "afternoon-tea-gosford-park",
+    "url": "https://www.capitolbio.se/filmer/afternoon-tea-gosford-park/4329",
+    "title": "Afternoon Tea: Gosford Park",
+    "director": "",
+    "duration": "12 min",
+    "language": "",
+    "description": "En grupp aristokrater samlas på godset Gosford Park för en jakthelg. Snart inträffar ett mord som får den polerade fasaden att spricka  och både gäster och personal blir misstänkta i mordgåtan som avslöjar klasskonflikter och maktspel. \n\nEn briljant ensemble skriven av skaparen till Downton Abbey Julian Fellowes.\n\nCapitols Afternoon Tea-meny:\nScones\nMed vispad grädde & sylt\n\nCucumber sandwich\nBrittisk toast med gurka och färskost\n\nChickpea sandwich \nKikärtsröra med paprika- & citronmajonnäs och groddar på vitt bröd\n\nBlue Cheese on ryebread\nÄdelostkräm med plommonmarmelad på rågbröd\n\nScottish shortbread\nFrasig småkaka med kokos och citron\n\nVictoria cake\nSockerkaka med smörcrème och jordgubbsylt\n\nMini Bakewell tart\nMinipaj med körsbär och choklad\n\nTill detta serveras nybryggt te, ett grönt och ett svart.\n\nVill ni lyxa till det lite extra? Toppa eftermiddagen med en flaska champagne – den ultimata drycken till en stämningsfull film.\n\nVi serverar de förköpta menyerna vid era platser i salongen.\nVänligen observera att innehållet i menyn inte kan ändras efter individuella önskemål. Innehållet kan inte heller ändras till gluten- och/eller laktosfria alternativ.\n\nVÄLKOMNA!\n\n\nOBS! Senast kl. 21.00 på tisdagen i samma vecka som biovisningen måste din beställning av Afternoon tea-paket vara registrerad.\n\nEtt fåtal Afternoon tea-paket finns att köpa på plats hos oss, kom gärna i god tid då först till kvarn gäller. I foajébaren kan du beställa dryck och snacks innan, under och efter visningen.\n\nFler Afternoon Teas att boka hittar du här",
+    "poster_url": "https://capitol.mycloudcinema.com/media/stills/4329/1920/12d136ef-859d-4e5b-8274-48ec4ac67804.jpg",
+    "showtimes": [
+      {
+        "datetime": "2027-01-04T14:00:00",
+        "display_text": "Monday 4 January 2027 at 14:00",
+        "time": "14:00",
+        "date_section": "04.01",
+        "ticket_url": "https://www.capitolbio.se/boka/53819",
+        "booking_id": "53819",
+        "hall": "Salong 2",
+        "audio_language": "EN",
+        "subtitle_language": "EN",
+        "normalized_datetime": "2027-01-04T14:00:00",
+        "normalized_date": "04.01.2027",
+        "normalized_time": "14:00"
+      }
+    ],
+    "cinemas": [
+      "Capitol"
+    ],
+    "scraped_at": "2026-12-17T12:13:30.924647+00:00",
+    "source": "capitolbio"
+  },
+  {
+    "film_id": "singalong-the-greatest-showman",
+    "url": "https://www.capitolbio.se/filmer/singalong-the-greatest-showman/2120",
+    "title": "Singalong: The Greatest Showman",
+    "director": "",
+    "duration": "12 min",
+    "language": "",
+    "description": "Älskade singalongfavoriten Greatest Showman är tillbaka på Capitol!\n\nAllsångsledare för kvällen är Martina Huzell.\n\nKom gärna i god tid och ladda upp i foajébaren! Partyt fortsätter sedan i salongen.\n\nFölj med på en färgrik, musikalisk resa till cirkusens begynnelse! Hugh Jackman spelar huvudrollen som P.T Barnum, en amerikansk visionär som från ingenstans lyckades skapa en spektakulär show som fängslade människor runt om i hela världen.\n\nI rollerna ser vi Michelle Williams, Rebecca Ferguson, Zendaya och Zac Efron.\n\nOBS, inga återköp gäller på singalonger.",
+    "poster_url": "https://capitol.mycloudcinema.com/media/stills/2120/1920/aeadd061-1179-46fc-bf45-fb0f44acd71e.jpg",
+    "showtimes": [
+      {
+        "datetime": "2027-01-11T18:10:00",
+        "display_text": "Monday 11 January 2027 at 18:10",
+        "time": "18:10",
+        "date_section": "11.01",
+        "ticket_url": "https://www.capitolbio.se/boka/53805",
+        "booking_id": "53805",
+        "hall": "Salong 2",
+        "audio_language": "EN",
+        "subtitle_language": "EN",
+        "normalized_datetime": "2027-01-11T18:10:00",
+        "normalized_date": "11.01.2027",
+        "normalized_time": "18:10"
+      }
+    ],
+    "cinemas": [
+      "Capitol"
+    ],
+    "scraped_at": "2026-12-17T12:13:30.924660+00:00",
+    "source": "capitolbio",
+    "tmdb": {
+      "id": 316029,
+      "title": "The Greatest Showman",
+      "overview": "The story of American showman P.T. Barnum, founder of the circus that became the famous traveling Ringling Bros. and Barnum & Bailey Circus.",
+      "release_date": "2017-12-20",
+      "rating": 7.845,
+      "vote_count": 10404,
+      "genres": [
+        "Drama"
+      ],
+      "poster_path": "/b9CeobiihCx1uG1tpw8hXmpi7nm.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/b9CeobiihCx1uG1tpw8hXmpi7nm.jpg",
+      "backdrop_path": "/lrNKm3HNvGdZoAfiBKu7b04FLHN.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/lrNKm3HNvGdZoAfiBKu7b04FLHN.jpg",
+      "imdb_id": "tt1485796",
+      "runtime": 105,
+      "budget": 84000000,
+      "revenue": 459066134
+    }
+  },
+  {
+    "film_id": "hannah-och-hennes-systrar",
+    "url": "https://www.capitolbio.se/filmer/hannah-och-hennes-systrar/4740",
+    "title": "Hannah och hennes systrar",
+    "director": "",
+    "duration": "12 min",
+    "language": "",
+    "description": "Romantisk komedi där vi får följa Hannah och hennes systrar under ett par år i deras kärleksbekymmer - Hannahs man blir kär i hennes syster Lee. Medan hennes hypokondriske ex-man tar upp sin relation med hennes andra syster Holly.\n\nFilmen belönades med bästa originalmanus (Woody Allen), bästa manliga biroll (Michael Caine) och bästa kvinnliga biroll (Dianne Wiest).",
+    "poster_url": "https://capitol.mycloudcinema.com/media/stills/4740/1920/41f7aeb2-64c1-43d4-b613-8ceca5f1ac6d.jpg",
+    "showtimes": [
+      {
+        "datetime": "2027-01-13T17:45:00",
+        "display_text": "Wednesday 13 January 2027 at 17:45",
+        "time": "17:45",
+        "date_section": "13.01",
+        "ticket_url": "https://www.capitolbio.se/boka/54396",
+        "booking_id": "54396",
+        "hall": "Salong 2",
+        "audio_language": "EN",
+        "subtitle_language": "EN",
+        "normalized_datetime": "2027-01-13T17:45:00",
+        "normalized_date": "13.01.2027",
+        "normalized_time": "17:45"
+      }
+    ],
+    "cinemas": [
+      "Capitol"
+    ],
+    "scraped_at": "2026-12-17T12:13:30.924686+00:00",
+    "source": "capitolbio",
+    "tmdb": {
+      "id": 5143,
+      "title": "Hannah and Her Sisters",
+      "overview": "Between two Thanksgivings, Hannah's husband falls in love with her sister Lee, while her hypochondriac ex-husband rekindles his relationship with her sister Holly.",
+      "release_date": "1986-02-07",
+      "rating": 7.45,
+      "vote_count": 1237,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "poster_path": "/gARgIRb2QFRFVrsziwWE389u1pK.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/gARgIRb2QFRFVrsziwWE389u1pK.jpg",
+      "backdrop_path": "/jx6jUMCLhRWB05ngVjaGxPpLq5x.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/jx6jUMCLhRWB05ngVjaGxPpLq5x.jpg",
+      "imdb_id": "tt0091167",
+      "runtime": 107,
+      "budget": 6400000,
+      "revenue": 40084041
+    }
+  },
+  {
+    "film_id": "hitchcock-notorious",
+    "url": "https://www.capitolbio.se/filmer/hitchcock-notorious/4741",
+    "title": "Hitchcock: Notorious",
+    "director": "",
+    "duration": "12 min",
+    "language": "",
+    "description": "Film noir från 1946 i regi av Alfred Hitchcock, med Ingrid Bergman och Cary Grant i huvudrollerna.\n\nIngrid Bergman spelar Alicia Huberman, som värvas av amerikansk underrättelsetjänst för att infiltrera en nazistisk grupp i Rio de Janeiro efter andra världskriget.",
+    "poster_url": "https://capitol.mycloudcinema.com/media/stills/4741/1920/53a13773-7c3e-462d-9e95-651be07bb14d.jpg",
+    "showtimes": [
+      {
+        "datetime": "2027-01-18T17:45:00",
+        "display_text": "Monday 18 January 2027 at 17:45",
+        "time": "17:45",
+        "date_section": "18.01",
+        "ticket_url": "https://www.capitolbio.se/boka/54329",
+        "booking_id": "54329",
+        "hall": "Salong 2",
+        "audio_language": "EN",
+        "subtitle_language": "EN",
+        "normalized_datetime": "2027-01-18T17:45:00",
+        "normalized_date": "18.01.2027",
+        "normalized_time": "17:45"
+      }
+    ],
+    "cinemas": [
+      "Capitol"
+    ],
+    "scraped_at": "2026-12-17T12:13:30.924699+00:00",
+    "source": "capitolbio",
+    "tmdb": {
+      "id": 303,
+      "title": "Notorious",
+      "overview": "In order to help bring Nazis to justice, U.S. government agent T.R. Devlin recruits Alicia Huberman, the American daughter of a convicted German war criminal, as a spy. As they begin to fall for one another, Alicia is instructed to win the affections of Alexander Sebastian, a Nazi hiding out in Brazil. When Sebastian becomes serious about his relationship with Alicia, the stakes get higher, and Devlin must watch her slip further undercover.",
+      "release_date": "1946-08-21",
+      "rating": 7.715,
+      "vote_count": 1850,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Thriller"
+      ],
+      "poster_path": "/yUjKnpColooH88BFQJwwgNOQ56N.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/yUjKnpColooH88BFQJwwgNOQ56N.jpg",
+      "backdrop_path": "/6jRd6vT3NhwIeyqaiWCYzi64lSP.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/6jRd6vT3NhwIeyqaiWCYzi64lSP.jpg",
+      "imdb_id": "tt0038787",
+      "runtime": 103,
+      "budget": 2000000,
+      "revenue": 24500000
+    }
+  },
+  {
+    "film_id": "singalong-hair",
+    "url": "https://www.capitolbio.se/filmer/singalong-hair/4238",
+    "title": "Singalong: Hair",
+    "director": "",
+    "duration": "12 min",
+    "language": "",
+    "description": "En stor Capitolfavorit är tillbaka som singalong!\n\nAllsångsledare för kvällen är Martina Huzell.\n\nKom gärna i god tid och ladda upp i foajébaren! Partyt fortsätter sedan i salongen.\n\nOscarbelönade Milos Forman har tillsammans med manusförfattaren Michael Weller på ett briljant sätt återskapat Broadwayversionen av HAIR och åstadkommit en filmversion som platsar bland de bästa musikalerna genom tiderna. \n\nOBS, inga återköp eller byten gäller på singalonger.",
+    "poster_url": "https://capitol.mycloudcinema.com/media/stills/3212/1920/10556e85-3027-4cfd-b0b9-79153ab8587a.jpg",
+    "showtimes": [
+      {
+        "datetime": "2027-01-25T18:10:00",
+        "display_text": "Monday 25 January 2027 at 18:10",
+        "time": "18:10",
+        "date_section": "25.01",
+        "ticket_url": "https://www.capitolbio.se/boka/53806",
+        "booking_id": "53806",
+        "hall": "Salong 2",
+        "audio_language": "EN",
+        "subtitle_language": "EN",
+        "normalized_datetime": "2027-01-25T18:10:00",
+        "normalized_date": "25.01.2027",
+        "normalized_time": "18:10"
+      }
+    ],
+    "cinemas": [
+      "Capitol"
+    ],
+    "scraped_at": "2026-12-17T12:13:30.924711+00:00",
+    "source": "capitolbio",
+    "tmdb": {
+      "id": 10654,
+      "title": "Hair",
+      "overview": "Upon receiving his draft notice and leaving his family ranch in Oklahoma, Claude heads to New York and befriends a tribe of long-haired hippies on his way to boot camp.",
+      "release_date": "1979-03-15",
+      "rating": 7.255,
+      "vote_count": 793,
+      "genres": [
+        "Music",
+        "Drama",
+        "Comedy"
+      ],
+      "poster_path": "/z0ctToyPWCB2RgIkMpD6RhRKAeH.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/z0ctToyPWCB2RgIkMpD6RhRKAeH.jpg",
+      "backdrop_path": "/jnvtdO5sZLS6k1XVWbSYrMWqJyO.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/jnvtdO5sZLS6k1XVWbSYrMWqJyO.jpg",
+      "imdb_id": "tt0079261",
+      "runtime": 121,
+      "budget": 11000000,
+      "revenue": 15313606
+    }
+  },
+  {
+    "film_id": "blow-up",
+    "url": "https://www.capitolbio.se/filmer/blow-up/1814",
+    "title": "Blow-Up",
+    "director": "",
+    "duration": "12 min",
+    "language": "",
+    "description": "David Hemmings spelar modefotograf som under framkallning finner mystisk detalj i ett fotografis bakgrund och börjar misstänka mord. Liksom Antonionis tidigare verk är denna Julio Cortázar-filmatisering en skarp analys av den moderna tidens leda, som här undersöks inom ramen för ett färgsprak- ande swinging London. Carlo Di Palma fotograferade, Herbie Hancock gjorde musiken och London-profiler som Jane Birkin och The Yardbirds medverkar.",
+    "poster_url": "https://capitol.mycloudcinema.com/media/stills/1814/1920/9d1b0f40-68c8-4d91-aca9-c64ea235de15.jpg",
+    "showtimes": [
+      {
+        "datetime": "2027-02-08T18:00:00",
+        "display_text": "Monday 8 February 2027 at 18:00",
+        "time": "18:00",
+        "date_section": "08.02",
+        "ticket_url": "https://www.capitolbio.se/boka/54570",
+        "booking_id": "54570",
+        "hall": "Salong 2",
+        "audio_language": "EN",
+        "subtitle_language": "EN",
+        "normalized_datetime": "2027-02-08T18:00:00",
+        "normalized_date": "08.02.2027",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Capitol"
+    ],
+    "scraped_at": "2026-12-17T12:13:30.924722+00:00",
+    "source": "capitolbio",
+    "tmdb": {
+      "id": 1052,
+      "title": "Blow-Up",
+      "overview": "A successful mod photographer in London whose world is bounded by fashion, pop music, marijuana, and easy sex, feels his life is boring and despairing. But in the course of a single day he unknowingly captures a death on film.",
+      "release_date": "1966-12-18",
+      "rating": 7.277,
+      "vote_count": 1460,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "poster_path": "/jVDVpydUw8Z50naUDAG4NbRCrSa.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/jVDVpydUw8Z50naUDAG4NbRCrSa.jpg",
+      "backdrop_path": "/rWtRkNGkg05rET8taCA96c7heLb.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/rWtRkNGkg05rET8taCA96c7heLb.jpg",
+      "imdb_id": "tt0060176",
+      "runtime": 111,
+      "budget": 1800000,
+      "revenue": 20000000
+    }
+  }
+]

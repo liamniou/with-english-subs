@@ -1,1 +1,1705 @@
-[]
+[
+  {
+    "film_id": "14211",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14211&cityId=1",
+    "title": "Originaltitel: Je vous salue, Marie",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "lör 16/1 kl. 16:00",
+        "normalized_datetime": "2026-01-16T16:00:00",
+        "normalized_date": "16.01",
+        "normalized_time": "16:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:13:45.929718",
+    "tmdb": {
+      "id": 32720,
+      "title": "Hail Mary",
+      "overview": "A college student gets pregnant without having intercourse, affecting people close and unrelated to her in different ways.",
+      "release_date": "1985-01-23",
+      "rating": 6.3,
+      "vote_count": 101,
+      "genres": [
+        "Drama"
+      ],
+      "poster_path": "/oh1dJ1rlWqRuUa1ceRTBqEikmRF.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/oh1dJ1rlWqRuUa1ceRTBqEikmRF.jpg",
+      "backdrop_path": "/9vSZmqmVIJOZY7sHKjAXqm2FqjZ.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/9vSZmqmVIJOZY7sHKjAXqm2FqjZ.jpg",
+      "imdb_id": "tt0089366",
+      "runtime": 72,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "14207",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14207&cityId=1",
+    "title": "Originaltitel: Moses und Aron",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "mån 18/1 kl. 18:00",
+        "normalized_datetime": "2026-01-18T18:00:00",
+        "normalized_date": "18.01",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Mauritz"
+    ],
+    "scraped_at": "2026-12-17T12:13:59.489106",
+    "tmdb": {
+      "id": 208198,
+      "title": "Moses and Aaron",
+      "overview": "A familiar Biblical tale transformed into a cinematic opera of seemingly endless possibility. In expressive, melodic tones, the fraternal pair debate God’s true message and intent for His creations, a conflict that leads their followers towards chaos and sin. Set almost entirely within a Roman amphitheater whose history lends every precise line-reading and gesture, every startling camera move and cut, a totalizing force.",
+      "release_date": "1975-05-09",
+      "rating": 5.8,
+      "vote_count": 16,
+      "genres": [
+        "Drama"
+      ],
+      "poster_path": "/4ihSmzqa9J1lEz2aV4NdaotqFa2.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/4ihSmzqa9J1lEz2aV4NdaotqFa2.jpg",
+      "backdrop_path": "/e6HbuI2q0KjEy0qYmCImccyu58M.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/e6HbuI2q0KjEy0qYmCImccyu58M.jpg",
+      "imdb_id": "tt0071857",
+      "runtime": 107,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "77",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=77&cityId=1",
+    "title": "Originaltitel: Un chien andalou / L'âge d'or",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "ons 20/1 kl. 18:00",
+        "normalized_datetime": "2026-01-20T18:00:00",
+        "normalized_date": "20.01",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:14:05.238668"
+  },
+  {
+    "film_id": "14206",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14206&cityId=1",
+    "title": "Originaltitel: Subarnarekha",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "tor 21/1 kl. 18:00",
+        "normalized_datetime": "2026-01-21T18:00:00",
+        "normalized_date": "21.01",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:14:09.163385",
+    "tmdb": {
+      "id": 86303,
+      "title": "The Golden Thread",
+      "overview": "After an old college friend offers him a job at an iron foundry, the upright and honest Ishwar leaves a shanty town on the outskirts of Calcutta where he lives with a group of refugees from East Bengal. With plans to forge a solid living for himself, sister Sita and Abhiram, an orphaned boy he offers a home to, Ishwar is accused of selling out and deserting his people.",
+      "release_date": "1965-10-01",
+      "rating": 6.523,
+      "vote_count": 44,
+      "genres": [
+        "Drama"
+      ],
+      "poster_path": "/3le6UjPH0E8ZNgdBwPysDSag5jE.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/3le6UjPH0E8ZNgdBwPysDSag5jE.jpg",
+      "backdrop_path": "/2ZWfSMeOxDQGji53pTOukgqmf2S.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/2ZWfSMeOxDQGji53pTOukgqmf2S.jpg",
+      "imdb_id": "tt0056537",
+      "runtime": 123,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "14204",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14204&cityId=1",
+    "title": "Originaltitel: Der Dibuk",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "lör 23/1 kl. 14:00",
+        "normalized_datetime": "2026-01-23T14:00:00",
+        "normalized_date": "23.01",
+        "normalized_time": "14:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:14:15.077429",
+    "tmdb": {
+      "id": 104748,
+      "title": "The Dybbuk",
+      "overview": "In a Polish shtetl, two young men who have grown up together betrothe their unborn children, ignoring the advice of a mysterious traveler not to pledge the lives of future generations. Soon after, one of them dies, and the wife of the other dies in childbirth. The children grow up in different towns, without ever knowing of the betrothal, but the power of the vow leads them to meet each other when they are marriageable. The young woman, Leah, is promised to another man, but Channon, the son of the father who died, is a practitioner of mysticism, and seeks to win his bride through sorcery.",
+      "release_date": "1937-09-29",
+      "rating": 6.7,
+      "vote_count": 13,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Music"
+      ],
+      "poster_path": "/hX94Iy6w1tMsbCgO6kA20cuy4d9.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/hX94Iy6w1tMsbCgO6kA20cuy4d9.jpg",
+      "backdrop_path": "/jzpK9w2kFo3XgdfoGoWkvqGhjLt.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/jzpK9w2kFo3XgdfoGoWkvqGhjLt.jpg",
+      "imdb_id": "tt0030092",
+      "runtime": 125,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "14218",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14218&cityId=1",
+    "title": "Originaltitel: The Passion of the Christ",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "lör 23/1 kl. 18:30",
+        "normalized_datetime": "2026-01-23T18:30:00",
+        "normalized_date": "23.01",
+        "normalized_time": "18:30"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:14:21.249925",
+    "tmdb": {
+      "id": 615,
+      "title": "The Passion of the Christ",
+      "overview": "A graphic portrayal of the last twelve hours of Jesus of Nazareth's life.",
+      "release_date": "2004-02-25",
+      "rating": 7.536,
+      "vote_count": 5470,
+      "genres": [
+        "Drama"
+      ],
+      "poster_path": "/v9f9MMrq2nGQrN7cHnQRmEq9lSE.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/v9f9MMrq2nGQrN7cHnQRmEq9lSE.jpg",
+      "backdrop_path": "/4840rkbpsiuow5ew155oVKcqJwj.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/4840rkbpsiuow5ew155oVKcqJwj.jpg",
+      "imdb_id": "tt0335345",
+      "runtime": 127,
+      "budget": 30000000,
+      "revenue": 610063468
+    }
+  },
+  {
+    "film_id": "14225",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14225&cityId=1",
+    "title": "Originaltitel: Vedreba",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "mån 25/1 kl. 18:00",
+        "normalized_datetime": "2026-01-25T18:00:00",
+        "normalized_date": "25.01",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Mauritz"
+    ],
+    "scraped_at": "2026-12-17T12:14:28.871215",
+    "tmdb": {
+      "id": 149727,
+      "title": "The Plea",
+      "overview": "Brave sons of Khevsureti and Kisteti fight against each to protect their homelands. But, they confront faulty domestic traditions to respect enemy’s true prowess and find themselves in conflict with own compatriots.",
+      "release_date": "1967-12-24",
+      "rating": 6.9,
+      "vote_count": 28,
+      "genres": [
+        "Drama"
+      ],
+      "poster_path": "/inW0AJ8Cllmru8dPA9ao7cWfxMM.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/inW0AJ8Cllmru8dPA9ao7cWfxMM.jpg",
+      "backdrop_path": "/bB5wP5xRYiNV58L5PWKhY9tWufU.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/bB5wP5xRYiNV58L5PWKhY9tWufU.jpg",
+      "imdb_id": "tt0064680",
+      "runtime": 72,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "14169",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14169&cityId=1",
+    "title": "Originaltitel: L'inferno",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "tor 28/1 kl. 18:00",
+        "normalized_datetime": "2026-01-28T18:00:00",
+        "normalized_date": "28.01",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:14:36.582957",
+    "tmdb": {
+      "id": 70512,
+      "title": "Dante's Inferno",
+      "overview": "The classic tale of Dante's journey through hell, loosely adapted from the Divine Comedy and inspired by the illustrations of Gustav Doré. This historically important film stands as the first feature from Italy and the oldest fully-surviving feature in the world, and boasts beautiful sets and special effects that stand above other cinema of the era.",
+      "release_date": "1911-03-01",
+      "rating": 6.672,
+      "vote_count": 172,
+      "genres": [
+        "Fantasy",
+        "Horror"
+      ],
+      "poster_path": "/ky0z9hDlajlwL3fBqwsCSbjJGjR.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/ky0z9hDlajlwL3fBqwsCSbjJGjR.jpg",
+      "backdrop_path": "/jEk1QNc9fBnbboh9t3nooPoIxBm.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/jEk1QNc9fBnbboh9t3nooPoIxBm.jpg",
+      "imdb_id": "tt0002130",
+      "runtime": 72,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "14219",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14219&cityId=1",
+    "title": "Originaltitel: Ai no mukidashi",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "sön 31/1 kl. 16:00",
+        "normalized_datetime": "2026-01-31T16:00:00",
+        "normalized_date": "31.01",
+        "normalized_time": "16:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:14:50.012350",
+    "tmdb": {
+      "id": 28422,
+      "title": "Love Exposure",
+      "overview": "The story of a teenage boy called Yu, who falls for Yoko, a girl he runs into while operating for the sake of sin as an upskirt photographer in an offshoot of the porn industry. His attempts to woo her are complicated by a spot of cross-dressing - which convinces Yoko that she is lesbian - dalliances with kung-fu and crime, and a constant struggle with the guilt that's a legacy of his Catholic upbringing.",
+      "release_date": "2008-11-29",
+      "rating": 7.9,
+      "vote_count": 568,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "poster_path": "/iCjpPMQRh1jcMQl7CZ5P2fR8aXN.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/iCjpPMQRh1jcMQl7CZ5P2fR8aXN.jpg",
+      "backdrop_path": "/ywVxppdRe8KN53P937p94mcXEoJ.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/ywVxppdRe8KN53P937p94mcXEoJ.jpg",
+      "imdb_id": "tt1128075",
+      "runtime": 237,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "1385",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=1385&cityId=1",
+    "title": "Originaltitel: Natvris khe",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "mån 1/2 kl. 18:00",
+        "normalized_datetime": "2026-02-01T18:00:00",
+        "normalized_date": "01.02",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Mauritz"
+    ],
+    "scraped_at": "2026-12-17T12:14:53.547452",
+    "tmdb": {
+      "id": 150223,
+      "title": "The Wishing Tree",
+      "overview": "Marita arrives at a small village in Georgia to live with her aunt. She meets a poor young lad, Gedia, and falls in love with him. But her relatives are determined to marry the girl off to a local rich man…",
+      "release_date": "1976-12-19",
+      "rating": 7.0,
+      "vote_count": 34,
+      "genres": [
+        "Drama"
+      ],
+      "poster_path": "/pWt4grF2eztN53h1hs1fpiKZxBa.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/pWt4grF2eztN53h1hs1fpiKZxBa.jpg",
+      "backdrop_path": "/zO9ZzreCsmyxeMo0MEPSArzj1Ra.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/zO9ZzreCsmyxeMo0MEPSArzj1Ra.jpg",
+      "imdb_id": "tt0075963",
+      "runtime": 107,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "10024",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=10024&cityId=1",
+    "title": "Originaltitel: Marketa Lazarová",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "tor 4/2 kl. 18:00",
+        "normalized_datetime": "2026-02-04T18:00:00",
+        "normalized_date": "04.02",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:15:01.116278",
+    "tmdb": {
+      "id": 25904,
+      "title": "Marketa Lazarová",
+      "overview": "Mikolás and his brother Adam end up with a young German hostage of noble blood during a robbery. While their clan prepares for the wrath of the German king, Mikolás is sent to pressure his neighbor Lazar into a defense pact. Persuasion fails and he abducts Lazar's daughter Marketa on the eve of her initiation as a nun in an act of vengeance.",
+      "release_date": "1967-11-24",
+      "rating": 7.778,
+      "vote_count": 171,
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "poster_path": "/ithTIIREH8cjB5Vt4SQyOMLtnbn.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/ithTIIREH8cjB5Vt4SQyOMLtnbn.jpg",
+      "backdrop_path": "/1Vbd0TVNZXlzTlyLkYnOMzpq1eH.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/1Vbd0TVNZXlzTlyLkYnOMzpq1eH.jpg",
+      "imdb_id": "tt0063278",
+      "runtime": 166,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "5749",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=5749&cityId=1",
+    "title": "Originaltitel: Vampyr + De nåede færgen",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "lör 6/2 kl. 14:00",
+        "normalized_datetime": "2026-02-06T14:00:00",
+        "normalized_date": "06.02",
+        "normalized_time": "14:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:15:06.544699"
+  },
+  {
+    "film_id": "3709",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=3709&cityId=1",
+    "title": "Originaltitel: Nazarín",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "lör 6/2 kl. 16:00",
+        "normalized_datetime": "2026-02-06T16:00:00",
+        "normalized_date": "06.02",
+        "normalized_time": "16:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:15:10.042832",
+    "tmdb": {
+      "id": 35124,
+      "title": "Nazarín",
+      "overview": "A Catholic priest in a poor community lives a charitable life in accordance with his religious principles, but others do not return the favor.",
+      "release_date": "1959-06-04",
+      "rating": 7.623,
+      "vote_count": 167,
+      "genres": [
+        "Drama"
+      ],
+      "poster_path": "/7W2hnPt4glMnaxJU33wAjKyf7lc.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/7W2hnPt4glMnaxJU33wAjKyf7lc.jpg",
+      "backdrop_path": "/eunBY4OdJseL3LvMeng5zUbxDAG.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/eunBY4OdJseL3LvMeng5zUbxDAG.jpg",
+      "imdb_id": "tt0051983",
+      "runtime": 95,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "10225",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=10225&cityId=1",
+    "title": "Originaltitel: Monanieba",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "mån 8/2 kl. 18:00",
+        "normalized_datetime": "2026-02-08T18:00:00",
+        "normalized_date": "08.02",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Mauritz"
+    ],
+    "scraped_at": "2026-12-17T12:15:21.119941",
+    "tmdb": {
+      "id": 96920,
+      "title": "Repentance",
+      "overview": "The day after his funeral, the corpse of Varlam Aravidze, the mayor of a small Georgian town,  turns up in his son's garden.  Although it is secretly reburied, the corpse keeps returning until the police capture the local woman who is responsible.  This woman says that Varlam should never be laid to rest since his Stalin-like reign of terror led to the disappearance of her family and friends.",
+      "release_date": "1987-05-01",
+      "rating": 7.147,
+      "vote_count": 75,
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "poster_path": "/9kZqQ2tlwfts6ch2s4ibKhjQgzW.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/9kZqQ2tlwfts6ch2s4ibKhjQgzW.jpg",
+      "backdrop_path": "/b6rWjJbPePlyLGLebdmf30042Ok.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/b6rWjJbPePlyLGLebdmf30042Ok.jpg",
+      "imdb_id": "tt0093754",
+      "runtime": 153,
+      "budget": 0,
+      "revenue": 215496
+    }
+  },
+  {
+    "film_id": "1688",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=1688&cityId=1",
+    "title": "Originaltitel: Faust - Eine deutsche Volkssage",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "tor 11/2 kl. 18:00",
+        "normalized_datetime": "2026-02-11T18:00:00",
+        "normalized_date": "11.02",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "S:ta Maria Magdalena kyrka"
+    ],
+    "scraped_at": "2026-12-17T12:15:28.481649",
+    "tmdb": {
+      "id": 10728,
+      "title": "Faust",
+      "overview": "Murnau’s epic adaptation of Goethe’s tragedy stands with Fritz Lang’s Metropolis among the supreme achievements of German silent cinema. Gösta Ekman plays the alchemist who, his faith shaken in a time of plague, is offered the gift of healing and eternal youth… in exchange for his soul.",
+      "release_date": "1926-10-14",
+      "rating": 7.906,
+      "vote_count": 434,
+      "genres": [
+        "Fantasy",
+        "Drama",
+        "Horror"
+      ],
+      "poster_path": "/rN703hMFxmkZfyEzsXvFtuFhkXE.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/rN703hMFxmkZfyEzsXvFtuFhkXE.jpg",
+      "backdrop_path": "/dQbnFqsbtyHS7OD108vuFJiUyzy.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/dQbnFqsbtyHS7OD108vuFJiUyzy.jpg",
+      "imdb_id": "tt0016847",
+      "runtime": 106,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "14154",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14154&cityId=1",
+    "title": "Originaltitel: Michael",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "lör 13/2 kl. 14:00",
+        "normalized_datetime": "2026-02-13T14:00:00",
+        "normalized_date": "13.02",
+        "normalized_time": "14:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:15:33.814026",
+    "tmdb": {
+      "id": 936075,
+      "title": "Michael",
+      "overview": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
+      "release_date": "2026-04-22",
+      "rating": 8.53,
+      "vote_count": 4907,
+      "genres": [
+        "Music",
+        "Drama"
+      ],
+      "poster_path": "/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
+      "backdrop_path": "/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
+      "imdb_id": "tt11378946",
+      "runtime": 128,
+      "budget": 250000000,
+      "revenue": 1028703388
+    }
+  },
+  {
+    "film_id": "14170",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14170&cityId=1",
+    "title": "Originaltitel: Witchcraft Through the Ages",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "lör 13/2 kl. 16:00",
+        "normalized_datetime": "2026-02-13T16:00:00",
+        "normalized_date": "13.02",
+        "normalized_time": "16:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:15:37.257258",
+    "tmdb": {
+      "id": 413708,
+      "title": "Witchcraft Through the Ages",
+      "overview": "Narrated by Beat Generation icon William S. Burroughs, this re-edited and revamped American version of the 1922 Danish classic Häxan features a jazz score and soundtrack featuring violinist Jean-Luc Ponty.",
+      "release_date": "1968-01-03",
+      "rating": 7.3,
+      "vote_count": 8,
+      "genres": [
+        "History",
+        "Horror",
+        "Documentary"
+      ],
+      "poster_path": "/6khlr0emzIm6xZZTx7H3wUmyCKb.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/6khlr0emzIm6xZZTx7H3wUmyCKb.jpg",
+      "backdrop_path": "/m7NeGuNtEq0qRVOBVO2JxEkguvx.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/m7NeGuNtEq0qRVOBVO2JxEkguvx.jpg",
+      "imdb_id": "",
+      "runtime": 76,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "10143",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=10143&cityId=1",
+    "title": "Originaltitel: Neco z Alenky",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "mån 15/2 kl. 18:00",
+        "normalized_datetime": "2026-02-15T18:00:00",
+        "normalized_date": "15.02",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Mauritz"
+    ],
+    "scraped_at": "2026-12-17T12:15:48.764075",
+    "tmdb": {
+      "id": 18917,
+      "title": "Alice",
+      "overview": "A quiet young English girl named Alice finds herself in an alternate version of her own reality after chasing a white rabbit. She becomes surrounded by living inanimate objects and stuffed dead animals, and must find a way out of this nightmare - no matter how twisted or odd that way must be.",
+      "release_date": "1988-08-03",
+      "rating": 7.409,
+      "vote_count": 383,
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Adventure"
+      ],
+      "poster_path": "/3EcTuXjJT6PnAcJDJYI4WbiupCV.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/3EcTuXjJT6PnAcJDJYI4WbiupCV.jpg",
+      "backdrop_path": "/jExkMK7bByCh4AjpEa4eOixtnUt.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/jExkMK7bByCh4AjpEa4eOixtnUt.jpg",
+      "imdb_id": "tt0095715",
+      "runtime": 86,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "14199",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14199&cityId=1",
+    "title": "Originaltitel: Lekce Faust + Poslední trik Pana Schwarzewaldea a Pana Edgara",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "mån 22/2 kl. 18:00",
+        "normalized_datetime": "2026-02-22T18:00:00",
+        "normalized_date": "22.02",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Mauritz"
+    ],
+    "scraped_at": "2026-12-17T12:16:12.633993"
+  },
+  {
+    "film_id": "5607",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=5607&cityId=1",
+    "title": "Originaltitel: Två människor + Thorvaldsen",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "lör 27/2 kl. 14:00",
+        "normalized_datetime": "2026-02-27T14:00:00",
+        "normalized_date": "27.02",
+        "normalized_time": "14:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:16:23.650277"
+  },
+  {
+    "film_id": "10144",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=10144&cityId=1",
+    "title": "Originaltitel: Otesánek + Zvahlav",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "mån 1/3 kl. 18:00",
+        "normalized_datetime": "2026-03-01T18:00:00",
+        "normalized_date": "01.03",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Mauritz"
+    ],
+    "scraped_at": "2026-12-17T12:16:37.750913"
+  },
+  {
+    "film_id": "14174",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14174&cityId=1",
+    "title": "Originaltitel: Karisuma",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "tor 4/3 kl. 18:00",
+        "normalized_datetime": "2026-03-04T18:00:00",
+        "normalized_date": "04.03",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:16:46.072537",
+    "tmdb": {
+      "id": 72490,
+      "title": "Charisma",
+      "overview": "A seasoned detective is called in to rescue a politician held hostage by a lunatic. In a brief moment of uncertainty, he misses the chance for action. Leaving his job and family without explanation, he makes his way to a mountain forest, encountering a peculiar tree called Charisma.",
+      "release_date": "1999-11-10",
+      "rating": 6.961,
+      "vote_count": 64,
+      "genres": [
+        "Mystery",
+        "Drama",
+        "Thriller"
+      ],
+      "poster_path": "/vILXJXcTjBUZFsXViw2vmpxO0uv.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/vILXJXcTjBUZFsXViw2vmpxO0uv.jpg",
+      "backdrop_path": "/7T52ievh2ngiI1FPtVMm1l0ANdv.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/7T52ievh2ngiI1FPtVMm1l0ANdv.jpg",
+      "imdb_id": "tt0201517",
+      "runtime": 104,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "14210",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14210&cityId=1",
+    "title": "Originaltitel: Himala",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "sön 7/3 kl. 18:00",
+        "normalized_datetime": "2026-03-07T18:00:00",
+        "normalized_date": "07.03",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:17:02.868757",
+    "tmdb": {
+      "id": 197976,
+      "title": "Himala",
+      "overview": "When plain orphan Elsa begins having visions of the Virgin Mary, the rest of the residents of her isolated village find themselves questioning their own beliefs and values. Soon, Elsa is healing people with a variety of ailments. As word of this phenomenon spreads, tourists, pilgrims, patients and a documentary filmmaker all arrive on a quest to partake in the miracle.",
+      "release_date": "1982-12-25",
+      "rating": 8.0,
+      "vote_count": 22,
+      "genres": [
+        "Drama"
+      ],
+      "poster_path": "/1mPdNJrn1okqgAtLv1Q71anvpPQ.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/1mPdNJrn1okqgAtLv1Q71anvpPQ.jpg",
+      "backdrop_path": "/qd29blXqjqlRCIoqOy8GdyRsZ5R.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/qd29blXqjqlRCIoqOy8GdyRsZ5R.jpg",
+      "imdb_id": "tt0125144",
+      "runtime": 124,
+      "budget": 68415,
+      "revenue": 684150
+    }
+  },
+  {
+    "film_id": "8213",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=8213&cityId=1",
+    "title": "Originaltitel: Kwaidan",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "tor 11/3 kl. 18:00",
+        "normalized_datetime": "2026-03-11T18:00:00",
+        "normalized_date": "11.03",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:17:15.268062",
+    "tmdb": {
+      "id": 30959,
+      "title": "Kwaidan",
+      "overview": "Taking its title from an archaic Japanese word meaning \"ghost story,\" this anthology adapts four folk tales. A penniless samurai marries for money with tragic results. A man stranded in a blizzard is saved by Yuki the Snow Maiden, but his rescue comes at a cost. Blind musician Hoichi is forced to perform for an audience of ghosts. An author relates the story of a samurai who sees another warrior's reflection in his teacup.",
+      "release_date": "1965-01-06",
+      "rating": 7.747,
+      "vote_count": 503,
+      "genres": [
+        "Horror",
+        "Fantasy",
+        "Drama"
+      ],
+      "poster_path": "/t9UMfViYl47SdZZatKQ1JKjjCgs.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/t9UMfViYl47SdZZatKQ1JKjjCgs.jpg",
+      "backdrop_path": "/9GAU0z2wVA8M2D2w36CaloWYYgv.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/9GAU0z2wVA8M2D2w36CaloWYYgv.jpg",
+      "imdb_id": "tt0058279",
+      "runtime": 183,
+      "budget": 885000,
+      "revenue": 625000
+    }
+  },
+  {
+    "film_id": "14201",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14201&cityId=1",
+    "title": "Originaltitel: Sílení + Byt",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "mån 15/3 kl. 18:00",
+        "normalized_datetime": "2026-03-15T18:00:00",
+        "normalized_date": "15.03",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Mauritz"
+    ],
+    "scraped_at": "2026-12-17T12:17:32.463188",
+    "tmdb": {
+      "id": 8393,
+      "title": "The Gods Must Be Crazy",
+      "overview": "A Coca-Cola bottle dropped from an airplane raises havoc among a normally peaceful tribe of African bushmen who believe it to be a utensil of the gods.",
+      "release_date": "1980-09-10",
+      "rating": 7.289,
+      "vote_count": 1415,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "poster_path": "/wntGWN2mpeS3QaUm1PTKAcTM9K7.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/wntGWN2mpeS3QaUm1PTKAcTM9K7.jpg",
+      "backdrop_path": "/3gzI0UrLqIR9D40qshwduhGZCp3.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/3gzI0UrLqIR9D40qshwduhGZCp3.jpg",
+      "imdb_id": "tt0080801",
+      "runtime": 109,
+      "budget": 5000000,
+      "revenue": 200000000
+    }
+  },
+  {
+    "film_id": "14177",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14177&cityId=1",
+    "title": "Originaltitel: Dekalog, jeden, dwa",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "tis 16/3 kl. 18:00",
+        "normalized_datetime": "2026-03-16T18:00:00",
+        "normalized_date": "16.03",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:17:35.849075"
+  },
+  {
+    "film_id": "10145",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=10145&cityId=1",
+    "title": "Originaltitel: Prezít svuj zivot (teorie a praxe) + Zánik domu Usheru",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "mån 22/3 kl. 18:00",
+        "normalized_datetime": "2026-03-22T18:00:00",
+        "normalized_date": "22.03",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Mauritz"
+    ],
+    "scraped_at": "2026-12-17T12:17:56.325406"
+  },
+  {
+    "film_id": "14178",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14178&cityId=1",
+    "title": "Originaltitel: Dekalog, trzy, cztery",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "tis 23/3 kl. 18:00",
+        "normalized_datetime": "2026-03-23T18:00:00",
+        "normalized_date": "23.03",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:17:59.803383"
+  },
+  {
+    "film_id": "12924",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=12924&cityId=1",
+    "title": "Originaltitel: Belle de jour",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "tor 25/3 kl. 18:00",
+        "normalized_datetime": "2026-03-25T18:00:00",
+        "normalized_date": "25.03",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:18:04.924048",
+    "tmdb": {
+      "id": 649,
+      "title": "Belle de Jour",
+      "overview": "Beautiful young housewife Séverine Serizy cannot reconcile her masochistic fantasies with her everyday life alongside dutiful husband Pierre. When her lovestruck friend Henri mentions a secretive high-class brothel run by Madame Anais, Séverine begins to work there during the day under the name Belle de Jour. But when one of her clients grows possessive, she must try to go back to her normal life.",
+      "release_date": "1967-05-24",
+      "rating": 7.312,
+      "vote_count": 1074,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "poster_path": "/iUAFECovwPA0cVV9bo4uNGLJSGL.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/iUAFECovwPA0cVV9bo4uNGLJSGL.jpg",
+      "backdrop_path": "/9fJPLvrUV32MzpfDwXk7cOnj8hM.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/9fJPLvrUV32MzpfDwXk7cOnj8hM.jpg",
+      "imdb_id": "tt0061395",
+      "runtime": 101,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "10417",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=10417&cityId=1",
+    "title": "Originaltitel: Mogari no mori",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "sön 28/3 kl. 18:00",
+        "normalized_datetime": "2026-03-28T18:00:00",
+        "normalized_date": "28.03",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:18:20.046798",
+    "tmdb": {
+      "id": 2010,
+      "title": "The Mourning Forest",
+      "overview": "A young woman working at a retirement home takes an elderly man living there on an excursion into the countryside, but the two wind up stranded in the titular forest.",
+      "release_date": "2007-05-29",
+      "rating": 6.783,
+      "vote_count": 53,
+      "genres": [
+        "Drama"
+      ],
+      "poster_path": "/fzi6QI5HU1917J9AvWa7uL5AF0.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/fzi6QI5HU1917J9AvWa7uL5AF0.jpg",
+      "backdrop_path": "/wHxeXiEAaeqNKUeZuyrvbB56se3.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/wHxeXiEAaeqNKUeZuyrvbB56se3.jpg",
+      "imdb_id": "tt1016205",
+      "runtime": 98,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "14202",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14202&cityId=1",
+    "title": "Originaltitel: Hmyz + Tma-svetlo-tma",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "mån 29/3 kl. 18:00",
+        "normalized_datetime": "2026-03-29T18:00:00",
+        "normalized_date": "29.03",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Mauritz"
+    ],
+    "scraped_at": "2026-12-17T12:18:23.648978"
+  },
+  {
+    "film_id": "8670",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=8670&cityId=1",
+    "title": "Originaltitel: Uzak",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "sön 4/4 kl. 18:00",
+        "normalized_datetime": "2026-04-04T18:00:00",
+        "normalized_date": "04.04",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:18:44.353409",
+    "tmdb": {
+      "id": 31026,
+      "title": "Distant",
+      "overview": "A young man from rural Turkey arrives in Istanbul with dreams of working on a ship and stays with a cousin while he searches for work. Over time, the former’s struggles to find employment and the latter’s troubles and disappointments strain their relationship and living situation.",
+      "release_date": "2002-12-20",
+      "rating": 7.114,
+      "vote_count": 281,
+      "genres": [
+        "Drama"
+      ],
+      "poster_path": "/7XKGrHh1BRnMiIRMRYRsWPQDJfh.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/7XKGrHh1BRnMiIRMRYRsWPQDJfh.jpg",
+      "backdrop_path": "/tCuAIg6KXy5Q2cewOyl6mKJOsnm.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/tCuAIg6KXy5Q2cewOyl6mKJOsnm.jpg",
+      "imdb_id": "tt0346094",
+      "runtime": 106,
+      "budget": 0,
+      "revenue": 767337
+    }
+  },
+  {
+    "film_id": "14166",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14166&cityId=1",
+    "title": "Originaltitel: La captive",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "mån 5/4 kl. 18:00",
+        "normalized_datetime": "2026-04-05T18:00:00",
+        "normalized_date": "05.04",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Mauritz"
+    ],
+    "scraped_at": "2026-12-17T12:18:47.800264",
+    "tmdb": {
+      "id": 47244,
+      "title": "The Captive",
+      "overview": "Ariane lives with Simon in his large Paris flat. Simon is obsessed with her: he wants to know everything about her, secretly follows her when she goes out, asks questions all the time, even in the most intimate moments. Ariane seems to take it all in stride, but Simon realises that she's hiding something.",
+      "release_date": "2000-09-27",
+      "rating": 5.743,
+      "vote_count": 76,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "poster_path": "/h7M7jy1tzLR5Il0jZptEYw0ECnt.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/h7M7jy1tzLR5Il0jZptEYw0ECnt.jpg",
+      "backdrop_path": "/5bAnFKlLcjRd6SK3it3tCvfwc2C.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/5bAnFKlLcjRd6SK3it3tCvfwc2C.jpg",
+      "imdb_id": "tt0216605",
+      "runtime": 119,
+      "budget": 0,
+      "revenue": 636
+    }
+  },
+  {
+    "film_id": "14195",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14195&cityId=1",
+    "title": "Originaltitel: J'enrage de son absence",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "lör 10/4 kl. 16:30",
+        "normalized_datetime": "2026-04-10T16:30:00",
+        "normalized_date": "10.04",
+        "normalized_time": "16:30"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:19:01.072895",
+    "tmdb": {
+      "id": 129431,
+      "title": "Maddened by His Absence",
+      "overview": "After ten years, Jacques comes back to France to handle his father’s succession. He had left France to live in the USA to escape a painful past he shared with Mado, his former wife, who in the meantime built a new life with Stéphane and their 7 year old son, Paul. Upon his return, Jacques and Mado meet again; he asks to meet her son Paul; Mado hesitates, then accepts but hides it from her husband. Soon, Paul and Jacques get close and they start to see each other secretly.",
+      "release_date": "2012-10-31",
+      "rating": 6.2,
+      "vote_count": 14,
+      "genres": [
+        "Drama"
+      ],
+      "poster_path": "/btZ2E7sk2hcaA5Dh7bNjEvQ2dQw.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/btZ2E7sk2hcaA5Dh7bNjEvQ2dQw.jpg",
+      "backdrop_path": "/a9qclxgoyHfIPEoUW2scBTTABiD.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/a9qclxgoyHfIPEoUW2scBTTABiD.jpg",
+      "imdb_id": "tt1847616",
+      "runtime": 98,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "14179",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14179&cityId=1",
+    "title": "Originaltitel: Dekalog, siedem, osiem",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "tis 13/4 kl. 18:00",
+        "normalized_datetime": "2026-04-13T18:00:00",
+        "normalized_date": "13.04",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:19:14.338105"
+  },
+  {
+    "film_id": "10025",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=10025&cityId=1",
+    "title": "Originaltitel: Bir Zamanlar Anadolu'da",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "ons 14/4 kl. 18:00",
+        "normalized_datetime": "2026-04-14T18:00:00",
+        "normalized_date": "14.04",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:19:17.896321",
+    "tmdb": {
+      "id": 74879,
+      "title": "Once Upon a Time in Anatolia",
+      "overview": "A group of men set out in search of a dead body in the Anatolian steppes",
+      "release_date": "2011-09-23",
+      "rating": 7.478,
+      "vote_count": 585,
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "poster_path": "/o08n2xyXGTkzKy122TTNat57SHb.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/o08n2xyXGTkzKy122TTNat57SHb.jpg",
+      "backdrop_path": "/213Gdu9zjGsVeWQl6p5gJrBq8n8.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/213Gdu9zjGsVeWQl6p5gJrBq8n8.jpg",
+      "imdb_id": "tt1827487",
+      "runtime": 163,
+      "budget": 0,
+      "revenue": 138730
+    }
+  },
+  {
+    "film_id": "7793",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=7793&cityId=1",
+    "title": "Originaltitel: La cérémonie",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "tor 15/4 kl. 18:00",
+        "normalized_datetime": "2026-04-15T18:00:00",
+        "normalized_date": "15.04",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:19:21.332351",
+    "tmdb": {
+      "id": 1802,
+      "title": "La Cérémonie",
+      "overview": "Sophie, a quiet and shy maid working for an upper-class French family, finds a friend in the energetic and uncompromising postmaster Jeanne, who encourages her to stand up against her bourgeois employers.",
+      "release_date": "1995-08-30",
+      "rating": 7.253,
+      "vote_count": 431,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "poster_path": "/vq2x8JfEoVrdQZqo0fppjw7ZI3d.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/vq2x8JfEoVrdQZqo0fppjw7ZI3d.jpg",
+      "backdrop_path": "/gOXtwZxGnUxgpwPN9rEKKLYBTaQ.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/gOXtwZxGnUxgpwPN9rEKKLYBTaQ.jpg",
+      "imdb_id": "tt0112769",
+      "runtime": 112,
+      "budget": 0,
+      "revenue": 10882920
+    }
+  },
+  {
+    "film_id": "603",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=603&cityId=1",
+    "title": "Originaltitel: Blade af Satans Bog",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "lör 17/4 kl. 14:00",
+        "normalized_datetime": "2026-04-17T14:00:00",
+        "normalized_date": "17.04",
+        "normalized_time": "14:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:19:26.861622",
+    "tmdb": {
+      "id": 35075,
+      "title": "Leaves from Satan's Book",
+      "overview": "The power of Satan is highlighted in four historical tales: the betrayal and subsequent arrest of Jesus, the Spanish Inquisition, the French Revolution and the execution of Marie Antoinette, and the Finnish War of Independence in 1918.",
+      "release_date": "1920-11-15",
+      "rating": 6.128,
+      "vote_count": 47,
+      "genres": [
+        "Drama",
+        "History",
+        "Fantasy",
+        "Horror"
+      ],
+      "poster_path": "/kElKCJ7pv6egE52087VWwxOj1vD.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/kElKCJ7pv6egE52087VWwxOj1vD.jpg",
+      "backdrop_path": "/tKAufilplhEQC0Ixr8wXoiCZl5t.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/tKAufilplhEQC0Ixr8wXoiCZl5t.jpg",
+      "imdb_id": "tt0011000",
+      "runtime": 157,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "5556",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=5556&cityId=1",
+    "title": "Originaltitel: Tristana",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "lör 17/4 kl. 17:00",
+        "normalized_datetime": "2026-04-17T17:00:00",
+        "normalized_date": "17.04",
+        "normalized_time": "17:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:19:30.177981",
+    "tmdb": {
+      "id": 35838,
+      "title": "Tristana",
+      "overview": "As a young woman, Tristana is orphaned and taken under the guardianship of Don Lope, a respected member of the community, who takes advantage of his innocent charge. When Tristana falls in love with artist Horacio, she must learn to be more assertive in order to achieve independence from her nefarious guardian, or her blossoming relationship with Horacio is doomed.",
+      "release_date": "1970-03-29",
+      "rating": 7.2,
+      "vote_count": 291,
+      "genres": [
+        "Drama"
+      ],
+      "poster_path": "/zs695dsih9HRlj0YF4rujHTRya5.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/zs695dsih9HRlj0YF4rujHTRya5.jpg",
+      "backdrop_path": "/rAJEXUzsWRuM5zcmiWs2b10AZTC.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/rAJEXUzsWRuM5zcmiWs2b10AZTC.jpg",
+      "imdb_id": "tt0066491",
+      "runtime": 98,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "14220",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14220&cityId=1",
+    "title": "Originaltitel: Adhen",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "mån 19/4 kl. 18:00",
+        "normalized_datetime": "2026-04-19T18:00:00",
+        "normalized_date": "19.04",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Mauritz"
+    ],
+    "scraped_at": "2026-12-17T12:19:41.320732",
+    "tmdb": {
+      "id": 81302,
+      "title": "Dernier maquis",
+      "overview": "Talk of living wages and religious observances upsets the delicate accord between the boss of a run-down truck yard and his workers in this visually arresting take on the French-Algerian immigrant experience.",
+      "release_date": "2008-05-20",
+      "rating": 5.8,
+      "vote_count": 12,
+      "genres": [
+        "Drama"
+      ],
+      "poster_path": "/ptCnfGuEgLWFCPfbLd4DHJvJ5xu.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/ptCnfGuEgLWFCPfbLd4DHJvJ5xu.jpg",
+      "backdrop_path": "/7e3Cxv0XkyP64YmNW5y8AhdBtFQ.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/7e3Cxv0XkyP64YmNW5y8AhdBtFQ.jpg",
+      "imdb_id": "tt1226297",
+      "runtime": 93,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "14180",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14180&cityId=1",
+    "title": "Originaltitel: Dekalog, dziewiec, dziesiec",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "tis 20/4 kl. 18:00",
+        "normalized_datetime": "2026-04-20T18:00:00",
+        "normalized_date": "20.04",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:19:45.056184"
+  },
+  {
+    "film_id": "10598",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=10598&cityId=1",
+    "title": "Originaltitel: Uccellacci e uccellini",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "tor 22/4 kl. 18:00",
+        "normalized_datetime": "2026-04-22T18:00:00",
+        "normalized_date": "22.04",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:19:50.659716",
+    "tmdb": {
+      "id": 33954,
+      "title": "The Hawks and the Sparrows",
+      "overview": "A man and his son take an allegorical stroll through life with a talking bird that spouts social and political philosophy.",
+      "release_date": "1966-05-04",
+      "rating": 7.2,
+      "vote_count": 381,
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "poster_path": "/4IUw0b8k6vHpuCaAqOSELJwaB7p.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/4IUw0b8k6vHpuCaAqOSELJwaB7p.jpg",
+      "backdrop_path": "/sS0P6Kzfb95vopsqXdlNUgvkZQV.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/sS0P6Kzfb95vopsqXdlNUgvkZQV.jpg",
+      "imdb_id": "tt0061132",
+      "runtime": 90,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "6038",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=6038&cityId=1",
+    "title": "Originaltitel: Vredens Dag + Landsbykirken",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "lör 24/4 kl. 14:00",
+        "normalized_datetime": "2026-04-24T14:00:00",
+        "normalized_date": "24.04",
+        "normalized_time": "14:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:19:56.345640"
+  },
+  {
+    "film_id": "188",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=188&cityId=1",
+    "title": "Originaltitel: Amphitryon",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "lör 24/4 kl. 16:30",
+        "normalized_datetime": "2026-04-24T16:30:00",
+        "normalized_date": "24.04",
+        "normalized_time": "16:30"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:19:59.999487",
+    "tmdb": {
+      "id": 1427385,
+      "title": "Amphitryon",
+      "overview": "",
+      "release_date": "1967-06-04",
+      "rating": 0.0,
+      "vote_count": 0,
+      "genres": [],
+      "poster_path": "/zRAUaBkPjd9nJXvmAKMclpwoOgt.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/zRAUaBkPjd9nJXvmAKMclpwoOgt.jpg",
+      "backdrop_path": null,
+      "backdrop_url": null,
+      "imdb_id": "tt35969248",
+      "runtime": 0,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "10689",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=10689&cityId=1",
+    "title": "Originaltitel: A nos amours",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "tis 27/4 kl. 18:00",
+        "normalized_datetime": "2026-04-27T18:00:00",
+        "normalized_date": "27.04",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:20:13.111218",
+    "tmdb": {
+      "id": 2282,
+      "title": "A Nos Amours",
+      "overview": "Fifteen-year-old Suzanne seeks refuge from a disintegrating family in a series of impulsive, promiscuous affairs. Her fulsome sexuality further ratchets up the suppressed passions of her narcissistic brother, insecure mother and brooding, authoritarian father.",
+      "release_date": "1983-11-16",
+      "rating": 6.829,
+      "vote_count": 237,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "poster_path": "/D1R80A0ZepdofdI3mmx1igqNny.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/D1R80A0ZepdofdI3mmx1igqNny.jpg",
+      "backdrop_path": "/n0hy2FtvgPTc6SIYgOnCRj2eUNb.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/n0hy2FtvgPTc6SIYgOnCRj2eUNb.jpg",
+      "imdb_id": "tt0086650",
+      "runtime": 102,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "14176",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14176&cityId=1",
+    "title": "Originaltitel: Inu-Oh",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "lör 1/5 kl. 16:00",
+        "normalized_datetime": "2026-05-01T16:00:00",
+        "normalized_date": "01.05",
+        "normalized_time": "16:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:20:24.261320",
+    "tmdb": {
+      "id": 642538,
+      "title": "Inu-Oh",
+      "overview": "A cursed dancer and a blind musician — both ostracized by society — become business partners and inseparable friends as their larger-than-life concerts propel them to stardom in 14th century Japan.",
+      "release_date": "2022-05-28",
+      "rating": 7.473,
+      "vote_count": 183,
+      "genres": [
+        "Animation",
+        "Drama",
+        "Music",
+        "Fantasy",
+        "History"
+      ],
+      "poster_path": "/67WmijqW7fjmLcc0eKZtW59Hf4d.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/67WmijqW7fjmLcc0eKZtW59Hf4d.jpg",
+      "backdrop_path": "/b0wvlhQdnBMKjkxDDs3OqHVYgCW.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/b0wvlhQdnBMKjkxDDs3OqHVYgCW.jpg",
+      "imdb_id": "tt10540510",
+      "runtime": 98,
+      "budget": 0,
+      "revenue": 484127
+    }
+  },
+  {
+    "film_id": "9446",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=9446&cityId=1",
+    "title": "Originaltitel: Yeelen",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "sön 2/5 kl. 14:00",
+        "normalized_datetime": "2026-05-02T14:00:00",
+        "normalized_date": "02.05",
+        "normalized_time": "14:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:20:29.832006",
+    "tmdb": {
+      "id": 71329,
+      "title": "Yeelen",
+      "overview": "A young man with magical powers journeys to his uncle to request help in fighting his sorcerer father.",
+      "release_date": "1987-07-01",
+      "rating": 6.599,
+      "vote_count": 81,
+      "genres": [
+        "Drama",
+        "Fantasy"
+      ],
+      "poster_path": "/xjckmcnKK6Ex6wHrVydu4F21h3t.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/xjckmcnKK6Ex6wHrVydu4F21h3t.jpg",
+      "backdrop_path": "/qNYWkqaVzgJm2dkGW5TlPMW18eO.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/qNYWkqaVzgJm2dkGW5TlPMW18eO.jpg",
+      "imdb_id": "tt0094349",
+      "runtime": 105,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "14194",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14194&cityId=1",
+    "title": "Originaltitel: Marianne Faithfull, fleur d'âme",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "sön 2/5 kl. 16:30",
+        "normalized_datetime": "2026-05-02T16:30:00",
+        "normalized_date": "02.05",
+        "normalized_time": "16:30"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:20:33.142384",
+    "tmdb": {
+      "id": 473342,
+      "title": "Faithfull",
+      "overview": "Actor and director Sandrine Bonnaire paints an intimate and tender portrait of cultural icon Marianne Faithfull’s burning creativity and incredible life story.",
+      "release_date": "2017-10-05",
+      "rating": 6.5,
+      "vote_count": 8,
+      "genres": [
+        "Documentary"
+      ],
+      "poster_path": "/5GcPK8liEYmvpE1TSGqAJeYBRuW.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/5GcPK8liEYmvpE1TSGqAJeYBRuW.jpg",
+      "backdrop_path": "/fX4uoaazHpwIRyf39Q3sSIyEiYp.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/fX4uoaazHpwIRyf39Q3sSIyEiYp.jpg",
+      "imdb_id": "tt7321252",
+      "runtime": 62,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "14193",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=14193&cityId=1",
+    "title": "Originaltitel: La Captive du désert",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "lör 15/5 kl. 16:00",
+        "normalized_datetime": "2026-05-15T16:00:00",
+        "normalized_date": "15.05",
+        "normalized_time": "16:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:21:15.625038",
+    "tmdb": {
+      "id": 198445,
+      "title": "Captive of the Desert",
+      "overview": "A European researcher is abducted by some ill-educated rebels in a North African country. Their reasons are unclear...",
+      "release_date": "1990-04-18",
+      "rating": 6.0,
+      "vote_count": 10,
+      "genres": [
+        "Drama"
+      ],
+      "poster_path": "/saJqOj7EfCl6DC9uREB51u6M4V1.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/saJqOj7EfCl6DC9uREB51u6M4V1.jpg",
+      "backdrop_path": "/tHeAYY0VJYNGGeyjE0RUfogbPeG.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/tHeAYY0VJYNGGeyjE0RUfogbPeG.jpg",
+      "imdb_id": "tt0099218",
+      "runtime": 98,
+      "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "8669",
+    "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer/?filmId=8669&cityId=1",
+    "title": "Originaltitel: Mayis Sikintisi",
+    "director": "",
+    "showtimes": [
+      {
+        "datetime": "",
+        "display_text": "sön 16/5 kl. 14:00",
+        "normalized_datetime": "2026-05-16T14:00:00",
+        "normalized_date": "16.05",
+        "normalized_time": "14:00"
+      }
+    ],
+    "cinemas": [
+      "Filmhuset - Bio Victor"
+    ],
+    "scraped_at": "2026-12-17T12:21:21.062496",
+    "tmdb": {
+      "id": 52072,
+      "title": "Clouds of May",
+      "overview": "An aspiring filmmaker visits his parents and begins to devise a movie. Amidst creating and casting for the film, he encounters with family & friends who struggle with their own problems, dreams and life.",
+      "release_date": "1999-12-10",
+      "rating": 6.919,
+      "vote_count": 86,
+      "genres": [
+        "Drama"
+      ],
+      "poster_path": "/vWuqYkYSRzhlMc9Vfr2EIpR7OpC.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/vWuqYkYSRzhlMc9Vfr2EIpR7OpC.jpg",
+      "backdrop_path": "/dpXNpZ0qqmU6NApl8j4XtwmjBM4.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/dpXNpZ0qqmU6NApl8j4XtwmjBM4.jpg",
+      "imdb_id": "tt0234217",
+      "runtime": 130,
+      "budget": 0,
+      "revenue": 0
+    }
+  }
+]
