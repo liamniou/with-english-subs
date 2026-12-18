@@ -26,7 +26,7 @@
     "cinemas": [
       "Klarabiografen"
     ],
-    "scraped_at": "2026-12-17T12:21:26.794713+00:00",
+    "scraped_at": "2026-12-18T12:03:02.721881+00:00",
     "source": "klarabiografen",
     "tmdb": {
       "id": 526031,
@@ -75,7 +75,7 @@
     "cinemas": [
       "Klarabiografen"
     ],
-    "scraped_at": "2026-12-17T12:21:26.794823+00:00",
+    "scraped_at": "2026-12-18T12:03:02.721968+00:00",
     "source": "klarabiografen",
     "tmdb": {
       "id": 449377,
@@ -92,6 +92,55 @@
       "imdb_id": "tt4758056",
       "runtime": 85,
       "budget": 0,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "dawn-is-too-far-salam-cinema",
+    "url": "https://kulturhusetstadsteatern.se/bio/dawn-is-too-far-salam-cinema",
+    "title": "The Dawn is Too Far (Salam Cinema)",
+    "director": "",
+    "duration": "Film 55 min + Q&A",
+    "language": "",
+    "description": "Welcome to a screening of the documentary The Dawn Is Too Far in the presence of director Persis Karim.",
+    "poster_url": "https://kulturhusetstadsteatern.se/sites/default/files/2026-12/DITF1.png",
+    "showtimes": [
+      {
+        "datetime": "2027-02-02T18:00:00+01:00",
+        "display_text": "Tuesday 2 February 2027 at 18:00",
+        "time": "18:00",
+        "date_section": "02.02",
+        "ticket_url": "https://tix.kulturhusetstadsteatern.se/sv/buyingflow/tickets/34812/141728/",
+        "tix_event_id": 141728,
+        "tix_event_group_id": 34812,
+        "hall": "Klarabiografen",
+        "normalized_datetime": "2027-02-02T18:00:00",
+        "normalized_date": "02.02.2027",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Klarabiografen"
+    ],
+    "scraped_at": "2026-12-18T12:03:02.722218+00:00",
+    "source": "klarabiografen",
+    "tmdb": {
+      "id": 1551186,
+      "title": "The Dawn is Too Far: Stories of Iranian-American Life",
+      "overview": "The Dawn is Too Far: Stories of Iranian-American Life poetically narrates the story of a community of Iranian Americans who have made the San Francisco Bay Area their home over the past five decades. The film explores Iranian immigration through turbulent histories of dissent, revolution, war, and separation, and the reinvention of identity in a new land and culture. The Dawn is Too Far highlights how Iranian students, activists, and artists have navigated displacement while drawing on and influencing Bay Area culture. This community offers a more nuanced story of the Iranian diaspora—the ways that this community enriches the region where they live, work, and build families. The Dawn is Too Far undermines the tired and overplayed news headlines that are dominated by narratives of enmity and mistrust between the government of Iran and the U.S., to offer a more humane understanding of the how people's lives and the sacrifices they make are part of the larger story of immigration.",
+      "release_date": "2024-08-31",
+      "rating": 0.0,
+      "vote_count": 0,
+      "genres": [
+        "Documentary"
+      ],
+      "poster_path": "/3DwUl4cvulOTwGP3zn3cT63y04T.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/3DwUl4cvulOTwGP3zn3cT63y04T.jpg",
+      "backdrop_path": null,
+      "backdrop_url": null,
+      "imdb_id": "tt33085802",
+      "runtime": 55,
+      "budget": 150000,
       "revenue": 0
     }
   },
@@ -122,7 +171,7 @@
     "cinemas": [
       "Klarabiografen"
     ],
-    "scraped_at": "2026-12-17T12:21:26.795192+00:00",
+    "scraped_at": "2026-12-18T12:03:02.722324+00:00",
     "source": "klarabiografen",
     "tmdb": {
       "id": 719803,
@@ -172,7 +221,7 @@
     "cinemas": [
       "Klarabiografen"
     ],
-    "scraped_at": "2026-12-17T12:21:26.795289+00:00",
+    "scraped_at": "2026-12-18T12:03:02.722399+00:00",
     "source": "klarabiografen",
     "tmdb": {
       "id": 3062,

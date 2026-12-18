@@ -28,7 +28,7 @@
       "Reflexen"
     ],
     "data_source": "Reflexen",
-    "scraped_at": "2026-12-17T12:13:20.132089+00:00",
+    "scraped_at": "2026-12-18T11:52:54.134567+00:00",
     "source": "biose",
     "tmdb": {
       "id": 1476614,
@@ -79,7 +79,7 @@
       "Reflexen"
     ],
     "data_source": "Reflexen",
-    "scraped_at": "2026-12-17T12:13:20.132159+00:00",
+    "scraped_at": "2026-12-18T11:52:54.134631+00:00",
     "source": "biose",
     "tmdb": {
       "id": 848700,
@@ -111,7 +111,7 @@
     "duration": "135 min",
     "language": "Spanska",
     "genre": "Drama",
-    "description": "Vissa historier går inte att regissera.\nDen legendariske filmregissören Esteban Martínez är lika omtalad för sina filmer som för ett förflutet präglat av våld och utsvävningar. När han erbjuder sin dotter Emilia en roll i sin nya film, under förevändningen att hjälpa hennes stagnerade skådespelarkarriär, tvingas de åter närma sig varandra efter många år utan kontakt. Men att leva så nära varandra under inspelningen väcker inte bara gamla känslor till liv - det river också upp sår som aldrig riktigt har läkt.\nDen hyllade regissören Rodrigo Sorogoyen återvänder med ett intensivt och känsloladdat familjedrama med Oscarbelönade Javier Bardem i huvudrollen.",
+    "description": "Betyg 5 ” SUVERÄN FILM…SKÅDESPELARGULD!”, P1 Kulturnytt, Emma Engström\nVissa historier går inte att regissera.\nDen legendariske filmregissören Esteban Martínez är lika omtalad för sina filmer som för ett förflutet präglat av våld och utsvävningar. När han erbjuder sin dotter Emilia en roll i sin nya film, under förevändningen att hjälpa hennes stagnerade skådespelarkarriär, tvingas de åter närma sig varandra efter många år utan kontakt. Men att leva så nära varandra under inspelningen väcker inte bara gamla känslor till liv - det river också upp sår som aldrig riktigt har läkt.\nDen hyllade regissören Rodrigo Sorogoyen återvänder med ett intensivt och känsloladdat familjedrama med Oscarbelönade Javier Bardem i huvudrollen.",
     "poster_url": "https://wp3-prod-bucket.s3.eu-central-1.amazonaws.com/app/uploads/2026/11/16092436/fkb-asset-1000027461-poster-99893e8f.jpg",
     "showtimes": [
       {
@@ -132,15 +132,15 @@
       "Årsta Folkets Hus"
     ],
     "data_source": "Årsta Folkets Hus",
-    "scraped_at": "2026-12-17T12:13:21.964483+00:00",
+    "scraped_at": "2026-12-18T11:52:56.190645+00:00",
     "source": "biose",
     "tmdb": {
       "id": 1074074,
       "title": "The Beloved",
       "overview": "Acclaimed film director Esteban Martínez is a legend both for his films and for his past marked by violence and excess. For his latest project, he offers his daughter Emilia a role under the pretext of helping her with her stalled acting career. Living together on set will foster a closeness they haven’t shared for years, but it will also reopen old wounds that never healed.",
       "release_date": "2026-05-16",
-      "rating": 7.057,
-      "vote_count": 150,
+      "rating": 7.056,
+      "vote_count": 152,
       "genres": [
         "Drama"
       ],

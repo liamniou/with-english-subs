@@ -27,7 +27,7 @@
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2026-12-17T12:13:30.924602+00:00",
+    "scraped_at": "2026-12-18T11:53:05.720016+00:00",
     "source": "capitolbio"
   },
   {
@@ -58,7 +58,7 @@
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2026-12-17T12:13:30.924647+00:00",
+    "scraped_at": "2026-12-18T11:53:05.720090+00:00",
     "source": "capitolbio"
   },
   {
@@ -89,15 +89,15 @@
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2026-12-17T12:13:30.924660+00:00",
+    "scraped_at": "2026-12-18T11:53:05.720102+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 316029,
       "title": "The Greatest Showman",
       "overview": "The story of American showman P.T. Barnum, founder of the circus that became the famous traveling Ringling Bros. and Barnum & Bailey Circus.",
       "release_date": "2017-12-20",
-      "rating": 7.845,
-      "vote_count": 10404,
+      "rating": 7.8,
+      "vote_count": 10405,
       "genres": [
         "Drama"
       ],
@@ -139,7 +139,7 @@
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2026-12-17T12:13:30.924686+00:00",
+    "scraped_at": "2026-12-18T11:53:05.720127+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 5143,
@@ -147,7 +147,7 @@
       "overview": "Between two Thanksgivings, Hannah's husband falls in love with her sister Lee, while her hypochondriac ex-husband rekindles his relationship with her sister Holly.",
       "release_date": "1986-02-07",
       "rating": 7.45,
-      "vote_count": 1237,
+      "vote_count": 1238,
       "genres": [
         "Comedy",
         "Drama"
@@ -190,15 +190,15 @@
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2026-12-17T12:13:30.924699+00:00",
+    "scraped_at": "2026-12-18T11:53:05.720138+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 303,
       "title": "Notorious",
       "overview": "In order to help bring Nazis to justice, U.S. government agent T.R. Devlin recruits Alicia Huberman, the American daughter of a convicted German war criminal, as a spy. As they begin to fall for one another, Alicia is instructed to win the affections of Alexander Sebastian, a Nazi hiding out in Brazil. When Sebastian becomes serious about his relationship with Alicia, the stakes get higher, and Devlin must watch her slip further undercover.",
       "release_date": "1946-08-21",
-      "rating": 7.715,
-      "vote_count": 1850,
+      "rating": 7.712,
+      "vote_count": 1853,
       "genres": [
         "Drama",
         "Romance",
@@ -212,6 +212,58 @@
       "runtime": 103,
       "budget": 2000000,
       "revenue": 24500000
+    }
+  },
+  {
+    "film_id": "z",
+    "url": "https://www.capitolbio.se/filmer/z/4744",
+    "title": "Z",
+    "director": "",
+    "duration": "12 min",
+    "language": "",
+    "description": "Politisk Thriller av Costa-Gavras\n\nZ är baserad på mordet på den grekiske politikern och aktivisten Grigoris Lambrakis 1963. En oppositionsledare (Yves Montand) mördas under en demonstration, men myndigheterna försöker tysta ner det som en olycka tills en undersökande domare (Jean-Louis Trintignant) börjar nysta i fallet.\n\nZ belönades med juryns pris i Cannes och är en av blott fem filmer som har Oscarnominerats både för bästa film och bästa icke-engelskspråkiga film.",
+    "poster_url": "https://capitol.mycloudcinema.com/media/stills/4744/1920/291f8270-9f61-49e0-872a-a397bf0817d1.jpg",
+    "showtimes": [
+      {
+        "datetime": "2027-01-19T17:50:00",
+        "display_text": "Tuesday 19 January 2027 at 17:50",
+        "time": "17:50",
+        "date_section": "19.01",
+        "ticket_url": "https://www.capitolbio.se/boka/54395",
+        "booking_id": "54395",
+        "hall": "Salong 2",
+        "audio_language": "FR",
+        "subtitle_language": "EN",
+        "normalized_datetime": "2027-01-19T17:50:00",
+        "normalized_date": "19.01.2027",
+        "normalized_time": "17:50"
+      }
+    ],
+    "cinemas": [
+      "Capitol"
+    ],
+    "scraped_at": "2026-12-18T11:53:05.720148+00:00",
+    "source": "capitolbio",
+    "tmdb": {
+      "id": 1507696,
+      "title": "Apocalypse Z: New World",
+      "overview": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
+      "release_date": "2026-10-09",
+      "rating": 6.155,
+      "vote_count": 294,
+      "genres": [
+        "Action",
+        "Thriller",
+        "Horror"
+      ],
+      "poster_path": "/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg",
+      "backdrop_path": "/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
+      "imdb_id": "tt37522541",
+      "runtime": 96,
+      "budget": 0,
+      "revenue": 0
     }
   },
   {
@@ -242,15 +294,15 @@
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2026-12-17T12:13:30.924711+00:00",
+    "scraped_at": "2026-12-18T11:53:05.720159+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 10654,
       "title": "Hair",
       "overview": "Upon receiving his draft notice and leaving his family ranch in Oklahoma, Claude heads to New York and befriends a tribe of long-haired hippies on his way to boot camp.",
       "release_date": "1979-03-15",
-      "rating": 7.255,
-      "vote_count": 793,
+      "rating": 7.256,
+      "vote_count": 794,
       "genres": [
         "Music",
         "Drama",
@@ -294,15 +346,15 @@
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2026-12-17T12:13:30.924722+00:00",
+    "scraped_at": "2026-12-18T11:53:05.720171+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 1052,
       "title": "Blow-Up",
       "overview": "A successful mod photographer in London whose world is bounded by fashion, pop music, marijuana, and easy sex, feels his life is boring and despairing. But in the course of a single day he unknowingly captures a death on film.",
       "release_date": "1966-12-18",
-      "rating": 7.277,
-      "vote_count": 1460,
+      "rating": 7.278,
+      "vote_count": 1461,
       "genres": [
         "Drama",
         "Mystery",
