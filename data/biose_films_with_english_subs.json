@@ -28,7 +28,7 @@
       "Reflexen"
     ],
     "data_source": "Reflexen",
-    "scraped_at": "2026-12-18T11:52:54.134567+00:00",
+    "scraped_at": "2026-12-19T11:21:16.537729+00:00",
     "source": "biose",
     "tmdb": {
       "id": 1476614,
@@ -36,7 +36,7 @@
       "overview": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
       "release_date": "2026-06-19",
       "rating": 7.8,
-      "vote_count": 105,
+      "vote_count": 106,
       "genres": [
         "Drama"
       ],
@@ -79,14 +79,14 @@
       "Reflexen"
     ],
     "data_source": "Reflexen",
-    "scraped_at": "2026-12-18T11:52:54.134631+00:00",
+    "scraped_at": "2026-12-19T11:21:16.537831+00:00",
     "source": "biose",
     "tmdb": {
       "id": 848700,
       "title": "Minotaur",
       "overview": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
       "release_date": "2026-10-14",
-      "rating": 7.335,
+      "rating": 7.342,
       "vote_count": 79,
       "genres": [
         "Drama",
@@ -112,7 +112,7 @@
     "language": "Spanska",
     "genre": "Drama",
     "description": "Betyg 5 ” SUVERÄN FILM…SKÅDESPELARGULD!”, P1 Kulturnytt, Emma Engström\nVissa historier går inte att regissera.\nDen legendariske filmregissören Esteban Martínez är lika omtalad för sina filmer som för ett förflutet präglat av våld och utsvävningar. När han erbjuder sin dotter Emilia en roll i sin nya film, under förevändningen att hjälpa hennes stagnerade skådespelarkarriär, tvingas de åter närma sig varandra efter många år utan kontakt. Men att leva så nära varandra under inspelningen väcker inte bara gamla känslor till liv - det river också upp sår som aldrig riktigt har läkt.\nDen hyllade regissören Rodrigo Sorogoyen återvänder med ett intensivt och känsloladdat familjedrama med Oscarbelönade Javier Bardem i huvudrollen.",
-    "poster_url": "https://wp3-prod-bucket.s3.eu-central-1.amazonaws.com/app/uploads/2026/11/16092436/fkb-asset-1000027461-poster-99893e8f.jpg",
+    "poster_url": "https://wp3-prod-bucket.s3.eu-central-1.amazonaws.com/app/uploads/2026/12/18130026/fkb-asset-1000032306-poster-d042c614.jpg",
     "showtimes": [
       {
         "datetime": "2026-12-28T18:00:00",
@@ -132,14 +132,14 @@
       "Årsta Folkets Hus"
     ],
     "data_source": "Årsta Folkets Hus",
-    "scraped_at": "2026-12-18T11:52:56.190645+00:00",
+    "scraped_at": "2026-12-19T11:21:18.608095+00:00",
     "source": "biose",
     "tmdb": {
       "id": 1074074,
       "title": "The Beloved",
       "overview": "Acclaimed film director Esteban Martínez is a legend both for his films and for his past marked by violence and excess. For his latest project, he offers his daughter Emilia a role under the pretext of helping her with her stalled acting career. Living together on set will foster a closeness they haven’t shared for years, but it will also reopen old wounds that never healed.",
       "release_date": "2026-05-16",
-      "rating": 7.056,
+      "rating": 7.1,
       "vote_count": 152,
       "genres": [
         "Drama"
@@ -152,6 +152,70 @@
       "runtime": 136,
       "budget": 0,
       "revenue": 0
+    }
+  },
+  {
+    "film_id": "arsta-folkets-hus-50748",
+    "url": "https://bio.se/biografer/arsta-folkets-hus/film/50748/ljuva-framtid",
+    "title": "Ljuva framtid",
+    "director": "",
+    "duration": "196 min",
+    "language": "Franska",
+    "genre": "Drama",
+    "description": "Ett oväntat möte. En livsomvälvande vänskap. Ett samtal som aldrig vill ta slut.\nMarie-Lou är chef för ett äldreboende i utkanten av Paris och har valt att gå sin egen väg. Trots motstånd från delar av personalen strävar hon efter att införa en ny \"vårdfilosofi\" som bygger på lyhördhet och respekt för de boendes värdighet, även om det innebär vissa risker. När hon möter Mari, en japansk teaterregissör som är allvarligt sjuk, förändras hennes liv. De två kvinnorna utvecklar en djup vänskap och förenas i sin ambition att göra det omöjliga möjligt.\nDen hyllade japanska regissören Ryûsuke Hamaguchi (Drive My Car, Ondska finns inte) är tillbaka med ett känsloladdat och livsbejakande drama om livets stora frågor. Ljuva framtid är lika omvälvande som den fina vänskapen filmen skildrar med exakt träffsäkerhet.",
+    "poster_url": "https://wp3-prod-bucket.s3.eu-central-1.amazonaws.com/app/uploads/2026/11/09130013/fkb-asset-1000029945-poster-9240496e.jpg",
+    "showtimes": [
+      {
+        "datetime": "2027-02-28T18:00:00",
+        "display_text": "Sunday 28 February 2027 at 18:00",
+        "time": "18:00",
+        "date_section": "28.02",
+        "ticket_url": "https://bio.se/bokning/cinemaId/2230/sessionId/559",
+        "hall": "Salongen",
+        "audio_language": "Franska",
+        "subtitle_language": "EN",
+        "normalized_datetime": "2027-02-28T18:00:00",
+        "normalized_date": "28.02.2027",
+        "normalized_time": "18:00"
+      },
+      {
+        "datetime": "2027-03-02T13:00:00",
+        "display_text": "Tuesday 2 March 2027 at 13:00",
+        "time": "13:00",
+        "date_section": "02.03",
+        "ticket_url": "https://bio.se/bokning/cinemaId/2230/sessionId/560",
+        "hall": "Salongen",
+        "audio_language": "Franska",
+        "subtitle_language": "EN",
+        "normalized_datetime": "2027-03-02T13:00:00",
+        "normalized_date": "02.03.2027",
+        "normalized_time": "13:00"
+      }
+    ],
+    "cinemas": [
+      "Årsta Folkets Hus"
+    ],
+    "data_source": "Årsta Folkets Hus",
+    "scraped_at": "2026-12-19T11:21:18.608248+00:00",
+    "source": "biose",
+    "tmdb": {
+      "id": 1476614,
+      "title": "All of a Sudden",
+      "overview": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
+      "release_date": "2026-06-19",
+      "rating": 7.8,
+      "vote_count": 106,
+      "genres": [
+        "Drama"
+      ],
+      "poster_path": "/7gap2MLgtb7XvfMkwlV1VHPARIs.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/7gap2MLgtb7XvfMkwlV1VHPARIs.jpg",
+      "backdrop_path": "/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
+      "imdb_id": "tt36834996",
+      "runtime": 197,
+      "budget": 0,
+      "revenue": 4065
     }
   }
 ]

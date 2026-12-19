@@ -6,79 +6,6 @@
     "director": "Denis Villeneuve",
     "showtimes": [
       {
-        "datetime": "2026-12-18T19:30:00.000Z",
-        "display_text": "Friday December 18, 2026 at 19:30",
-        "movie_id": "5847",
-        "cinema_id": "10",
-        "booking_url": "https://www.biorio.se/sv/boka/2948",
-        "api_data": {
-          "id": 2948,
-          "movieId": 5847,
-          "screenId": 1,
-          "screen": {
-            "id": 1,
-            "name": "Salong 1",
-            "capacity": 180
-          },
-          "startTime": "2026-12-18T19:30:00.000Z",
-          "endTime": "2026-12-18T21:55:00.000Z",
-          "date": "2026-12-18",
-          "time": "20:30",
-          "capacity": 180,
-          "ticketsSold": 91,
-          "status": "on_sale",
-          "is3D": false,
-          "isImax": false,
-          "membersOnly": false,
-          "excludeFromMemberBenefits": false,
-          "tags": [],
-          "basePrice": 150,
-          "onlineAvailableFrom": "2026-10-20T07:00:00.000Z",
-          "campaignFreeTicket": false
-        },
-        "normalized_datetime": "2026-12-18T19:30:00",
-        "normalized_date": "18.12",
-        "normalized_time": "19:30"
-      },
-      {
-        "datetime": "2026-12-19T09:30:00.000Z",
-        "display_text": "Saturday December 19, 2026 at 09:30",
-        "movie_id": "5847",
-        "cinema_id": "10",
-        "booking_url": "https://www.biorio.se/sv/boka/2947",
-        "api_data": {
-          "id": 2947,
-          "movieId": 5847,
-          "screenId": 1,
-          "screen": {
-            "id": 1,
-            "name": "Salong 1",
-            "capacity": 180
-          },
-          "startTime": "2026-12-19T09:30:00.000Z",
-          "endTime": "2026-12-19T11:55:00.000Z",
-          "date": "2026-12-19",
-          "time": "10:30",
-          "capacity": 180,
-          "ticketsSold": 85,
-          "status": "on_sale",
-          "is3D": false,
-          "isImax": false,
-          "membersOnly": false,
-          "excludeFromMemberBenefits": false,
-          "category": "Frukostbio",
-          "tags": [
-            "Frukostbio"
-          ],
-          "basePrice": 150,
-          "onlineAvailableFrom": "2026-10-20T07:00:00.000Z",
-          "campaignFreeTicket": false
-        },
-        "normalized_datetime": "2026-12-19T09:30:00",
-        "normalized_date": "19.12",
-        "normalized_time": "09:30"
-      },
-      {
         "datetime": "2026-12-19T17:00:00.000Z",
         "display_text": "Saturday December 19, 2026 at 17:00",
         "movie_id": "5847",
@@ -98,7 +25,7 @@
           "date": "2026-12-19",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 96,
+          "ticketsSold": 118,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -206,7 +133,7 @@
           "date": "2026-12-25",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 8,
+          "ticketsSold": 10,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -241,7 +168,7 @@
           "date": "2026-12-29",
           "time": "19:50",
           "capacity": 180,
-          "ticketsSold": 18,
+          "ticketsSold": 21,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -328,12 +255,50 @@
         "normalized_datetime": "2027-01-02T14:30:00",
         "normalized_date": "02.01.2027",
         "normalized_time": "14:30"
+      },
+      {
+        "datetime": "2027-01-06T09:30:00.000Z",
+        "display_text": "Wednesday January 06, 2027 at 09:30",
+        "movie_id": "5847",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/3239",
+        "api_data": {
+          "id": 3239,
+          "movieId": 5847,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2027-01-06T09:30:00.000Z",
+          "endTime": "2027-01-06T11:55:00.000Z",
+          "date": "2027-01-06",
+          "time": "10:30",
+          "capacity": 180,
+          "ticketsSold": 0,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "category": "Frukostbio",
+          "tags": [
+            "Frukostbio"
+          ],
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2027-01-06T09:30:00",
+        "normalized_date": "06.01.2027",
+        "normalized_time": "09:30"
       }
     ],
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-18T11:52:06.326091",
+    "scraped_at": "2026-12-19T11:20:34.336753",
     "source": "biorio"
   },
   {
@@ -362,7 +327,7 @@
           "date": "2026-12-20",
           "time": "13:20",
           "capacity": 180,
-          "ticketsSold": 72,
+          "ticketsSold": 73,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -384,7 +349,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-18T11:52:10.131849",
+    "scraped_at": "2026-12-19T11:20:36.441536",
     "source": "biorio",
     "tmdb": {
       "id": 20334,
@@ -434,7 +399,7 @@
           "date": "2026-12-22",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 66,
+          "ticketsSold": 69,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -456,7 +421,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-18T11:52:13.582009",
+    "scraped_at": "2026-12-19T11:20:40.141826",
     "source": "biorio"
   },
   {
@@ -485,7 +450,7 @@
           "date": "2027-01-17",
           "time": "15:45",
           "capacity": 180,
-          "ticketsSold": 22,
+          "ticketsSold": 24,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -504,7 +469,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-18T11:52:30.797858",
+    "scraped_at": "2026-12-19T11:20:56.029167",
     "source": "biorio",
     "tmdb": {
       "id": 34070,
@@ -575,7 +540,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-18T11:52:38.884366",
+    "scraped_at": "2026-12-19T11:21:02.649435",
     "source": "biorio",
     "tmdb": {
       "id": 2767,
@@ -624,7 +589,7 @@
           "date": "2027-02-15",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 6,
+          "ticketsSold": 9,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -647,15 +612,15 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-18T11:52:42.353913",
+    "scraped_at": "2026-12-19T11:21:05.685014",
     "source": "biorio",
     "tmdb": {
       "id": 4977,
       "title": "Paprika",
       "overview": "Dr. Atsuko Chiba is a research psychologist who uses a device called the DC Mini to enter her patients' dreams, wherein she adopts the alter-ego \"Paprika\". When the device is stolen, she must stop rogue elements from merging the dream and waking worlds.",
       "release_date": "2006-10-01",
-      "rating": 7.811,
-      "vote_count": 3127,
+      "rating": 7.81,
+      "vote_count": 3128,
       "genres": [
         "Animation",
         "Science Fiction",
