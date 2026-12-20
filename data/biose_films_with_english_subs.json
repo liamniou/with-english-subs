@@ -11,24 +11,24 @@
     "poster_url": "https://wp3-prod-bucket.s3.eu-central-1.amazonaws.com/app/uploads/2026/11/09130013/fkb-asset-1000029945-poster-9240496e.jpg",
     "showtimes": [
       {
-        "datetime": "2027-01-10T19:30:00",
-        "display_text": "Sunday 10 January 2027 at 19:30",
-        "time": "19:30",
+        "datetime": "2027-01-10T18:30:00",
+        "display_text": "Sunday 10 January 2027 at 18:30",
+        "time": "18:30",
         "date_section": "10.01",
         "ticket_url": "https://bio.se/bokning/cinemaId/13762/sessionId/673",
         "hall": "Reflexen",
         "audio_language": "Franska",
         "subtitle_language": "EN",
-        "normalized_datetime": "2027-01-10T19:30:00",
+        "normalized_datetime": "2027-01-10T18:30:00",
         "normalized_date": "10.01.2027",
-        "normalized_time": "19:30"
+        "normalized_time": "18:30"
       }
     ],
     "cinemas": [
       "Reflexen"
     ],
     "data_source": "Reflexen",
-    "scraped_at": "2026-12-19T11:21:16.537729+00:00",
+    "scraped_at": "2026-12-20T11:29:18.449199+00:00",
     "source": "biose",
     "tmdb": {
       "id": 1476614,
@@ -46,8 +46,8 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w1280/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
       "imdb_id": "tt36834996",
       "runtime": 197,
-      "budget": 0,
-      "revenue": 4065
+      "budget": 7000000,
+      "revenue": 269437
     }
   },
   {
@@ -79,7 +79,7 @@
       "Reflexen"
     ],
     "data_source": "Reflexen",
-    "scraped_at": "2026-12-19T11:21:16.537831+00:00",
+    "scraped_at": "2026-12-20T11:29:18.449255+00:00",
     "source": "biose",
     "tmdb": {
       "id": 848700,
@@ -132,15 +132,15 @@
       "Årsta Folkets Hus"
     ],
     "data_source": "Årsta Folkets Hus",
-    "scraped_at": "2026-12-19T11:21:18.608095+00:00",
+    "scraped_at": "2026-12-20T11:29:20.359470+00:00",
     "source": "biose",
     "tmdb": {
       "id": 1074074,
       "title": "The Beloved",
       "overview": "Acclaimed film director Esteban Martínez is a legend both for his films and for his past marked by violence and excess. For his latest project, he offers his daughter Emilia a role under the pretext of helping her with her stalled acting career. Living together on set will foster a closeness they haven’t shared for years, but it will also reopen old wounds that never healed.",
       "release_date": "2026-05-16",
-      "rating": 7.1,
-      "vote_count": 152,
+      "rating": 7.075,
+      "vote_count": 153,
       "genres": [
         "Drama"
       ],
@@ -196,7 +196,7 @@
       "Årsta Folkets Hus"
     ],
     "data_source": "Årsta Folkets Hus",
-    "scraped_at": "2026-12-19T11:21:18.608248+00:00",
+    "scraped_at": "2026-12-20T11:29:20.359550+00:00",
     "source": "biose",
     "tmdb": {
       "id": 1476614,
@@ -214,8 +214,8 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w1280/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
       "imdb_id": "tt36834996",
       "runtime": 197,
-      "budget": 0,
-      "revenue": 4065
+      "budget": 7000000,
+      "revenue": 269437
     }
   }
 ]

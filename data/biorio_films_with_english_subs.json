@@ -1,45 +1,133 @@
 [
   {
-    "film_id": "dune-part-three",
-    "url": "https://www.biorio.se/sv/filmer/dune-part-three",
-    "title": "Dune: Part ThreeDune: Part Three (Wb/Legendary) · Denis Villeneuve, 2026",
-    "director": "Denis Villeneuve",
+    "film_id": "the-shop-around-the-corner",
+    "url": "https://www.biorio.se/sv/filmer/the-shop-around-the-corner",
+    "title": "The Shop Around the Corner",
+    "director": "Ernst Lubitsch",
     "showtimes": [
       {
-        "datetime": "2026-12-19T17:00:00.000Z",
-        "display_text": "Saturday December 19, 2026 at 17:00",
-        "movie_id": "5847",
+        "datetime": "2026-12-20T12:20:00.000Z",
+        "display_text": "Sunday December 20, 2026 at 12:20",
+        "movie_id": "6064",
         "cinema_id": "10",
-        "booking_url": "https://www.biorio.se/sv/boka/2994",
+        "booking_url": "https://www.biorio.se/sv/boka/3089",
         "api_data": {
-          "id": 2994,
-          "movieId": 5847,
+          "id": 3089,
+          "movieId": 6064,
           "screenId": 1,
           "screen": {
             "id": 1,
             "name": "Salong 1",
             "capacity": 180
           },
-          "startTime": "2026-12-19T17:00:00.000Z",
-          "endTime": "2026-12-19T19:25:00.000Z",
-          "date": "2026-12-19",
-          "time": "18:00",
+          "startTime": "2026-12-20T12:20:00.000Z",
+          "endTime": "2026-12-20T13:57:00.000Z",
+          "date": "2026-12-20",
+          "time": "13:20",
           "capacity": 180,
-          "ticketsSold": 118,
+          "ticketsSold": 81,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
           "membersOnly": false,
           "excludeFromMemberBenefits": false,
-          "tags": [],
+          "category": "Snowtime",
+          "tags": [
+            "Snowtime"
+          ],
           "basePrice": 150,
           "onlineAvailableFrom": null,
           "campaignFreeTicket": false
         },
-        "normalized_datetime": "2026-12-19T17:00:00",
-        "normalized_date": "19.12",
+        "normalized_datetime": "2026-12-20T12:20:00",
+        "normalized_date": "20.12",
+        "normalized_time": "12:20"
+      }
+    ],
+    "cinemas": [
+      "Bio Rio Stockholm"
+    ],
+    "scraped_at": "2026-12-20T11:28:36.036522",
+    "source": "biorio",
+    "tmdb": {
+      "id": 20334,
+      "title": "The Shop Around the Corner",
+      "overview": "Two employees at a gift shop can barely stand one another, without realising that they are falling in love through the post as each other's anonymous pen pal.",
+      "release_date": "1940-01-12",
+      "rating": 8.0,
+      "vote_count": 918,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "poster_path": "/dZ1aEzGYRiqJwPfjS6VL7wUkHmF.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/dZ1aEzGYRiqJwPfjS6VL7wUkHmF.jpg",
+      "backdrop_path": "/wqgZSvgoctaadgwUdPYVsksivxn.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/wqgZSvgoctaadgwUdPYVsksivxn.jpg",
+      "imdb_id": "tt0033045",
+      "runtime": 99,
+      "budget": 500000,
+      "revenue": 0
+    }
+  },
+  {
+    "film_id": "tokyo-godfathers",
+    "url": "https://www.biorio.se/sv/filmer/tokyo-godfathers",
+    "title": "Tokyo Godfathers東京ゴッドファーザーズ · Satoshi Kon, 2003",
+    "director": "Satoshi Kon",
+    "showtimes": [
+      {
+        "datetime": "2026-12-22T17:00:00.000Z",
+        "display_text": "Tuesday December 22, 2026 at 17:00",
+        "movie_id": "5678",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/3188",
+        "api_data": {
+          "id": 3188,
+          "movieId": 5678,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2026-12-22T17:00:00.000Z",
+          "endTime": "2026-12-22T18:32:00.000Z",
+          "date": "2026-12-22",
+          "time": "18:00",
+          "capacity": 180,
+          "ticketsSold": 77,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "category": "Snowtime",
+          "tags": [
+            "Snowtime"
+          ],
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2026-12-22T17:00:00",
+        "normalized_date": "22.12",
         "normalized_time": "17:00"
-      },
+      }
+    ],
+    "cinemas": [
+      "Bio Rio Stockholm"
+    ],
+    "scraped_at": "2026-12-20T11:28:40.479132",
+    "source": "biorio"
+  },
+  {
+    "film_id": "dune-part-three",
+    "url": "https://www.biorio.se/sv/filmer/dune-part-three",
+    "title": "Dune: Part ThreeDune: Part Three (Wb/Legendary) · Denis Villeneuve, 2026",
+    "director": "Denis Villeneuve",
+    "showtimes": [
       {
         "datetime": "2026-12-23T17:00:00.000Z",
         "display_text": "Wednesday December 23, 2026 at 17:00",
@@ -60,7 +148,7 @@
           "date": "2026-12-23",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 9,
+          "ticketsSold": 11,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -95,7 +183,7 @@
           "date": "2026-12-25",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 6,
+          "ticketsSold": 12,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -168,7 +256,7 @@
           "date": "2026-12-29",
           "time": "19:50",
           "capacity": 180,
-          "ticketsSold": 21,
+          "ticketsSold": 23,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -206,7 +294,7 @@
           "date": "2026-12-30",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 4,
+          "ticketsSold": 6,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -241,7 +329,7 @@
           "date": "2027-01-02",
           "time": "15:30",
           "capacity": 180,
-          "ticketsSold": 4,
+          "ticketsSold": 7,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -298,130 +386,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-19T11:20:34.336753",
-    "source": "biorio"
-  },
-  {
-    "film_id": "the-shop-around-the-corner",
-    "url": "https://www.biorio.se/sv/filmer/the-shop-around-the-corner",
-    "title": "The Shop Around the Corner",
-    "director": "Ernst Lubitsch",
-    "showtimes": [
-      {
-        "datetime": "2026-12-20T12:20:00.000Z",
-        "display_text": "Sunday December 20, 2026 at 12:20",
-        "movie_id": "6064",
-        "cinema_id": "10",
-        "booking_url": "https://www.biorio.se/sv/boka/3089",
-        "api_data": {
-          "id": 3089,
-          "movieId": 6064,
-          "screenId": 1,
-          "screen": {
-            "id": 1,
-            "name": "Salong 1",
-            "capacity": 180
-          },
-          "startTime": "2026-12-20T12:20:00.000Z",
-          "endTime": "2026-12-20T13:57:00.000Z",
-          "date": "2026-12-20",
-          "time": "13:20",
-          "capacity": 180,
-          "ticketsSold": 73,
-          "status": "on_sale",
-          "is3D": false,
-          "isImax": false,
-          "membersOnly": false,
-          "excludeFromMemberBenefits": false,
-          "category": "Snowtime",
-          "tags": [
-            "Snowtime"
-          ],
-          "basePrice": 150,
-          "onlineAvailableFrom": null,
-          "campaignFreeTicket": false
-        },
-        "normalized_datetime": "2026-12-20T12:20:00",
-        "normalized_date": "20.12",
-        "normalized_time": "12:20"
-      }
-    ],
-    "cinemas": [
-      "Bio Rio Stockholm"
-    ],
-    "scraped_at": "2026-12-19T11:20:36.441536",
-    "source": "biorio",
-    "tmdb": {
-      "id": 20334,
-      "title": "The Shop Around the Corner",
-      "overview": "Two employees at a gift shop can barely stand one another, without realising that they are falling in love through the post as each other's anonymous pen pal.",
-      "release_date": "1940-01-12",
-      "rating": 8.034,
-      "vote_count": 916,
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "poster_path": "/dZ1aEzGYRiqJwPfjS6VL7wUkHmF.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/dZ1aEzGYRiqJwPfjS6VL7wUkHmF.jpg",
-      "backdrop_path": "/wqgZSvgoctaadgwUdPYVsksivxn.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/wqgZSvgoctaadgwUdPYVsksivxn.jpg",
-      "imdb_id": "tt0033045",
-      "runtime": 99,
-      "budget": 500000,
-      "revenue": 0
-    }
-  },
-  {
-    "film_id": "tokyo-godfathers",
-    "url": "https://www.biorio.se/sv/filmer/tokyo-godfathers",
-    "title": "Tokyo Godfathers東京ゴッドファーザーズ · Satoshi Kon, 2003",
-    "director": "Satoshi Kon",
-    "showtimes": [
-      {
-        "datetime": "2026-12-22T17:00:00.000Z",
-        "display_text": "Tuesday December 22, 2026 at 17:00",
-        "movie_id": "5678",
-        "cinema_id": "10",
-        "booking_url": "https://www.biorio.se/sv/boka/3188",
-        "api_data": {
-          "id": 3188,
-          "movieId": 5678,
-          "screenId": 1,
-          "screen": {
-            "id": 1,
-            "name": "Salong 1",
-            "capacity": 180
-          },
-          "startTime": "2026-12-22T17:00:00.000Z",
-          "endTime": "2026-12-22T18:32:00.000Z",
-          "date": "2026-12-22",
-          "time": "18:00",
-          "capacity": 180,
-          "ticketsSold": 69,
-          "status": "on_sale",
-          "is3D": false,
-          "isImax": false,
-          "membersOnly": false,
-          "excludeFromMemberBenefits": false,
-          "category": "Snowtime",
-          "tags": [
-            "Snowtime"
-          ],
-          "basePrice": 150,
-          "onlineAvailableFrom": null,
-          "campaignFreeTicket": false
-        },
-        "normalized_datetime": "2026-12-22T17:00:00",
-        "normalized_date": "22.12",
-        "normalized_time": "17:00"
-      }
-    ],
-    "cinemas": [
-      "Bio Rio Stockholm"
-    ],
-    "scraped_at": "2026-12-19T11:20:40.141826",
+    "scraped_at": "2026-12-20T11:28:42.489332",
     "source": "biorio"
   },
   {
@@ -469,7 +434,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-19T11:20:56.029167",
+    "scraped_at": "2026-12-20T11:28:57.703607",
     "source": "biorio",
     "tmdb": {
       "id": 34070,
@@ -540,7 +505,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-19T11:21:02.649435",
+    "scraped_at": "2026-12-20T11:29:04.289314",
     "source": "biorio",
     "tmdb": {
       "id": 2767,
@@ -589,7 +554,7 @@
           "date": "2027-02-15",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 9,
+          "ticketsSold": 13,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -612,15 +577,15 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-19T11:21:05.685014",
+    "scraped_at": "2026-12-20T11:29:07.770277",
     "source": "biorio",
     "tmdb": {
       "id": 4977,
       "title": "Paprika",
       "overview": "Dr. Atsuko Chiba is a research psychologist who uses a device called the DC Mini to enter her patients' dreams, wherein she adopts the alter-ego \"Paprika\". When the device is stolen, she must stop rogue elements from merging the dream and waking worlds.",
       "release_date": "2006-10-01",
-      "rating": 7.81,
-      "vote_count": 3128,
+      "rating": 7.811,
+      "vote_count": 3131,
       "genres": [
         "Animation",
         "Science Fiction",
