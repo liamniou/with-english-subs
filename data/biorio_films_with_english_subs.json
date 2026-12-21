@@ -1,77 +1,5 @@
 [
   {
-    "film_id": "the-shop-around-the-corner",
-    "url": "https://www.biorio.se/sv/filmer/the-shop-around-the-corner",
-    "title": "The Shop Around the Corner",
-    "director": "Ernst Lubitsch",
-    "showtimes": [
-      {
-        "datetime": "2026-12-20T12:20:00.000Z",
-        "display_text": "Sunday December 20, 2026 at 12:20",
-        "movie_id": "6064",
-        "cinema_id": "10",
-        "booking_url": "https://www.biorio.se/sv/boka/3089",
-        "api_data": {
-          "id": 3089,
-          "movieId": 6064,
-          "screenId": 1,
-          "screen": {
-            "id": 1,
-            "name": "Salong 1",
-            "capacity": 180
-          },
-          "startTime": "2026-12-20T12:20:00.000Z",
-          "endTime": "2026-12-20T13:57:00.000Z",
-          "date": "2026-12-20",
-          "time": "13:20",
-          "capacity": 180,
-          "ticketsSold": 81,
-          "status": "on_sale",
-          "is3D": false,
-          "isImax": false,
-          "membersOnly": false,
-          "excludeFromMemberBenefits": false,
-          "category": "Snowtime",
-          "tags": [
-            "Snowtime"
-          ],
-          "basePrice": 150,
-          "onlineAvailableFrom": null,
-          "campaignFreeTicket": false
-        },
-        "normalized_datetime": "2026-12-20T12:20:00",
-        "normalized_date": "20.12",
-        "normalized_time": "12:20"
-      }
-    ],
-    "cinemas": [
-      "Bio Rio Stockholm"
-    ],
-    "scraped_at": "2026-12-20T11:28:36.036522",
-    "source": "biorio",
-    "tmdb": {
-      "id": 20334,
-      "title": "The Shop Around the Corner",
-      "overview": "Two employees at a gift shop can barely stand one another, without realising that they are falling in love through the post as each other's anonymous pen pal.",
-      "release_date": "1940-01-12",
-      "rating": 8.0,
-      "vote_count": 918,
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "poster_path": "/dZ1aEzGYRiqJwPfjS6VL7wUkHmF.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/dZ1aEzGYRiqJwPfjS6VL7wUkHmF.jpg",
-      "backdrop_path": "/wqgZSvgoctaadgwUdPYVsksivxn.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/wqgZSvgoctaadgwUdPYVsksivxn.jpg",
-      "imdb_id": "tt0033045",
-      "runtime": 99,
-      "budget": 500000,
-      "revenue": 0
-    }
-  },
-  {
     "film_id": "tokyo-godfathers",
     "url": "https://www.biorio.se/sv/filmer/tokyo-godfathers",
     "title": "Tokyo Godfathers東京ゴッドファーザーズ · Satoshi Kon, 2003",
@@ -97,7 +25,7 @@
           "date": "2026-12-22",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 77,
+          "ticketsSold": 89,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -119,7 +47,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-20T11:28:40.479132",
+    "scraped_at": "2026-12-21T13:57:52.594806",
     "source": "biorio"
   },
   {
@@ -148,7 +76,7 @@
           "date": "2026-12-23",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 11,
+          "ticketsSold": 16,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -221,7 +149,7 @@
           "date": "2026-12-25",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 10,
+          "ticketsSold": 12,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -256,7 +184,7 @@
           "date": "2026-12-29",
           "time": "19:50",
           "capacity": 180,
-          "ticketsSold": 23,
+          "ticketsSold": 32,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -294,7 +222,7 @@
           "date": "2026-12-30",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 6,
+          "ticketsSold": 9,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -329,7 +257,7 @@
           "date": "2027-01-02",
           "time": "15:30",
           "capacity": 180,
-          "ticketsSold": 7,
+          "ticketsSold": 11,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -364,7 +292,7 @@
           "date": "2027-01-06",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 0,
+          "ticketsSold": 6,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -381,12 +309,82 @@
         "normalized_datetime": "2027-01-06T09:30:00",
         "normalized_date": "06.01.2027",
         "normalized_time": "09:30"
+      },
+      {
+        "datetime": "2027-01-07T19:10:00.000Z",
+        "display_text": "Thursday January 07, 2027 at 19:10",
+        "movie_id": "5847",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/3251",
+        "api_data": {
+          "id": 3251,
+          "movieId": 5847,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2027-01-07T19:10:00.000Z",
+          "endTime": "2027-01-07T21:35:00.000Z",
+          "date": "2027-01-07",
+          "time": "20:10",
+          "capacity": 180,
+          "ticketsSold": 0,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "tags": [],
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2027-01-07T19:10:00",
+        "normalized_date": "07.01.2027",
+        "normalized_time": "19:10"
+      },
+      {
+        "datetime": "2027-01-09T19:30:00.000Z",
+        "display_text": "Saturday January 09, 2027 at 19:30",
+        "movie_id": "5847",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/3253",
+        "api_data": {
+          "id": 3253,
+          "movieId": 5847,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2027-01-09T19:30:00.000Z",
+          "endTime": "2027-01-09T21:55:00.000Z",
+          "date": "2027-01-09",
+          "time": "20:30",
+          "capacity": 180,
+          "ticketsSold": 0,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "tags": [],
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2027-01-09T19:30:00",
+        "normalized_date": "09.01.2027",
+        "normalized_time": "19:30"
       }
     ],
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-20T11:28:42.489332",
+    "scraped_at": "2026-12-21T13:57:55.754584",
     "source": "biorio"
   },
   {
@@ -415,7 +413,7 @@
           "date": "2027-01-17",
           "time": "15:45",
           "capacity": 180,
-          "ticketsSold": 24,
+          "ticketsSold": 25,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -434,7 +432,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-20T11:28:57.703607",
+    "scraped_at": "2026-12-21T13:58:13.666821",
     "source": "biorio",
     "tmdb": {
       "id": 34070,
@@ -505,14 +503,14 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-20T11:29:04.289314",
+    "scraped_at": "2026-12-21T13:58:20.586820",
     "source": "biorio",
     "tmdb": {
       "id": 2767,
       "title": "The Lovers on the Bridge",
       "overview": "Set against Paris' oldest bridge, the Pont Neuf, while it was closed for repairs, this film is a love story between two young vagrants: Alex, a would be circus performer addicted to alcohol and sedatives and Michele, a painter driven to a life on the streets because of a failed relationship and an affliction which is slowly turning her blind.",
       "release_date": "1991-10-16",
-      "rating": 7.417,
+      "rating": 7.4,
       "vote_count": 411,
       "genres": [
         "Drama",
@@ -577,7 +575,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-20T11:29:07.770277",
+    "scraped_at": "2026-12-21T13:58:24.249331",
     "source": "biorio",
     "tmdb": {
       "id": 4977,
@@ -585,7 +583,7 @@
       "overview": "Dr. Atsuko Chiba is a research psychologist who uses a device called the DC Mini to enter her patients' dreams, wherein she adopts the alter-ego \"Paprika\". When the device is stolen, she must stop rogue elements from merging the dream and waking worlds.",
       "release_date": "2006-10-01",
       "rating": 7.811,
-      "vote_count": 3131,
+      "vote_count": 3132,
       "genres": [
         "Animation",
         "Science Fiction",
