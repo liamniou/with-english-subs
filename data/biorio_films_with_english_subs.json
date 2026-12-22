@@ -25,7 +25,7 @@
           "date": "2026-12-22",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 89,
+          "ticketsSold": 116,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -47,7 +47,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-21T13:57:52.594806",
+    "scraped_at": "2026-12-22T13:18:41.319597",
     "source": "biorio"
   },
   {
@@ -76,7 +76,7 @@
           "date": "2026-12-23",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 16,
+          "ticketsSold": 20,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -111,7 +111,7 @@
           "date": "2026-12-25",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 12,
+          "ticketsSold": 18,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -149,7 +149,7 @@
           "date": "2026-12-25",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 12,
+          "ticketsSold": 16,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -184,7 +184,7 @@
           "date": "2026-12-29",
           "time": "19:50",
           "capacity": 180,
-          "ticketsSold": 32,
+          "ticketsSold": 34,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -257,7 +257,7 @@
           "date": "2027-01-02",
           "time": "15:30",
           "capacity": 180,
-          "ticketsSold": 11,
+          "ticketsSold": 12,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -292,7 +292,7 @@
           "date": "2027-01-06",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 6,
+          "ticketsSold": 9,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -330,7 +330,7 @@
           "date": "2027-01-07",
           "time": "20:10",
           "capacity": 180,
-          "ticketsSold": 0,
+          "ticketsSold": 2,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -384,7 +384,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-21T13:57:55.754584",
+    "scraped_at": "2026-12-22T13:18:44.355693",
     "source": "biorio"
   },
   {
@@ -432,7 +432,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-21T13:58:13.666821",
+    "scraped_at": "2026-12-22T13:19:02.614044",
     "source": "biorio",
     "tmdb": {
       "id": 34070,
@@ -481,7 +481,7 @@
           "date": "2027-02-07",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 1,
+          "ticketsSold": 2,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -503,7 +503,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-21T13:58:20.586820",
+    "scraped_at": "2026-12-22T13:19:10.265026",
     "source": "biorio",
     "tmdb": {
       "id": 2767,
@@ -518,8 +518,8 @@
       ],
       "poster_path": "/un81oln6mAv66sqnkgPSpWONUqP.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/un81oln6mAv66sqnkgPSpWONUqP.jpg",
-      "backdrop_path": "/6vWdQxx4yqV5kEeAqtzBHndo3Eg.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/6vWdQxx4yqV5kEeAqtzBHndo3Eg.jpg",
+      "backdrop_path": "/gKf1jqlTmsgAFW1eO7CBXVAZKyv.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/gKf1jqlTmsgAFW1eO7CBXVAZKyv.jpg",
       "imdb_id": "tt0101318",
       "runtime": 126,
       "budget": 28000000,
@@ -575,7 +575,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-21T13:58:24.249331",
+    "scraped_at": "2026-12-22T13:19:13.317157",
     "source": "biorio",
     "tmdb": {
       "id": 4977,
@@ -583,7 +583,7 @@
       "overview": "Dr. Atsuko Chiba is a research psychologist who uses a device called the DC Mini to enter her patients' dreams, wherein she adopts the alter-ego \"Paprika\". When the device is stolen, she must stop rogue elements from merging the dream and waking worlds.",
       "release_date": "2006-10-01",
       "rating": 7.811,
-      "vote_count": 3132,
+      "vote_count": 3136,
       "genres": [
         "Animation",
         "Science Fiction",

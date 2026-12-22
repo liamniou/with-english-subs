@@ -1,97 +1,5 @@
 [
   {
-    "film_id": "dune-part-three",
-    "url": "https://biofagelbla.se/program/",
-    "title": "Dune: Part Three",
-    "director": "Denis Villeneuve",
-    "duration": "2h 25 mins",
-    "language": "Engelska",
-    "showtimes": [
-      {
-        "datetime": "2026-12-21T17:30:00+01:00",
-        "display_text": "Måndag, 21st December 17:30",
-        "time": "17:30",
-        "date_section": "Måndag, 21st December",
-        "ticket_url": "https://biofagelbla.se/movie/dune-part-three/?showtime=61569",
-        "showtime_id": "61569",
-        "normalized_datetime": "2026-12-21T17:30:00",
-        "normalized_date": "21.12",
-        "normalized_time": "17:30"
-      }
-    ],
-    "cinemas": [
-      "Bio Fågel Blå Stockholm"
-    ],
-    "scraped_at": "2026-12-21T14:06:42.663052+00:00",
-    "source": "fagelbla",
-    "tmdb": {
-      "id": 1170608,
-      "title": "Dune: Part Three",
-      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-      "release_date": "2026-12-15",
-      "rating": 7.4,
-      "vote_count": 482,
-      "genres": [
-        "Science Fiction",
-        "Drama"
-      ],
-      "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "imdb_id": "tt31378509",
-      "runtime": 151,
-      "budget": 270000000,
-      "revenue": 181000000
-    }
-  },
-  {
-    "film_id": "die-hard",
-    "url": "https://biofagelbla.se/program/",
-    "title": "Die Hard",
-    "director": "John McTiernan, Marion Tumen",
-    "duration": "2h 12 mins",
-    "language": "Engelska",
-    "showtimes": [
-      {
-        "datetime": "2026-12-21T20:30:00+01:00",
-        "display_text": "Måndag, 21st December 20:30",
-        "time": "20:30",
-        "date_section": "Måndag, 21st December",
-        "ticket_url": "https://biofagelbla.se/movie/die-hard/?showtime=60562",
-        "showtime_id": "60562",
-        "normalized_datetime": "2026-12-21T20:30:00",
-        "normalized_date": "21.12",
-        "normalized_time": "20:30"
-      }
-    ],
-    "cinemas": [
-      "Bio Fågel Blå Stockholm"
-    ],
-    "scraped_at": "2026-12-21T14:06:42.663149+00:00",
-    "source": "fagelbla",
-    "tmdb": {
-      "id": 562,
-      "title": "Die Hard",
-      "overview": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has manages to escape... An off-duty cop hiding somewhere inside. He's alone, tired... and the only chance anyone has got.",
-      "release_date": "1988-07-15",
-      "rating": 7.82,
-      "vote_count": 13027,
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "poster_path": "/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
-      "backdrop_path": "/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
-      "imdb_id": "tt0095016",
-      "runtime": 132,
-      "budget": 28000000,
-      "revenue": 140767956
-    }
-  },
-  {
     "film_id": "its-a-wonderful-life",
     "url": "https://biofagelbla.se/program/",
     "title": "It’s a Wonderful Life",
@@ -114,15 +22,15 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-21T14:06:42.663300+00:00",
+    "scraped_at": "2026-12-22T13:27:08.895894+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1585,
       "title": "It's a Wonderful Life",
       "overview": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin.",
       "release_date": "1946-12-20",
-      "rating": 8.28,
-      "vote_count": 5256,
+      "rating": 8.279,
+      "vote_count": 5260,
       "genres": [
         "Drama",
         "Family",
@@ -161,18 +69,19 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-21T14:06:42.663366+00:00",
+    "scraped_at": "2026-12-22T13:27:08.896024+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
       "title": "Dune: Part Three",
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "release_date": "2026-12-15",
-      "rating": 7.4,
-      "vote_count": 482,
+      "rating": 7.433,
+      "vote_count": 547,
       "genres": [
         "Science Fiction",
-        "Drama"
+        "Drama",
+        "Action"
       ],
       "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
@@ -181,7 +90,7 @@
       "imdb_id": "tt31378509",
       "runtime": 151,
       "budget": 270000000,
-      "revenue": 181000000
+      "revenue": 181001145
     }
   },
   {
@@ -207,18 +116,19 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-21T14:06:42.663461+00:00",
+    "scraped_at": "2026-12-22T13:27:08.896176+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
       "title": "Dune: Part Three",
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "release_date": "2026-12-15",
-      "rating": 7.4,
-      "vote_count": 482,
+      "rating": 7.433,
+      "vote_count": 547,
       "genres": [
         "Science Fiction",
-        "Drama"
+        "Drama",
+        "Action"
       ],
       "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
@@ -227,7 +137,7 @@
       "imdb_id": "tt31378509",
       "runtime": 151,
       "budget": 270000000,
-      "revenue": 181000000
+      "revenue": 181001145
     }
   },
   {
@@ -253,18 +163,19 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-21T14:06:42.663539+00:00",
+    "scraped_at": "2026-12-22T13:27:08.896305+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
       "title": "Dune: Part Three",
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "release_date": "2026-12-15",
-      "rating": 7.4,
-      "vote_count": 482,
+      "rating": 7.433,
+      "vote_count": 547,
       "genres": [
         "Science Fiction",
-        "Drama"
+        "Drama",
+        "Action"
       ],
       "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
@@ -273,7 +184,7 @@
       "imdb_id": "tt31378509",
       "runtime": 151,
       "budget": 270000000,
-      "revenue": 181000000
+      "revenue": 181001145
     }
   },
   {
@@ -299,18 +210,19 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-21T14:06:42.663621+00:00",
+    "scraped_at": "2026-12-22T13:27:08.896450+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
       "title": "Dune: Part Three",
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "release_date": "2026-12-15",
-      "rating": 7.4,
-      "vote_count": 482,
+      "rating": 7.433,
+      "vote_count": 547,
       "genres": [
         "Science Fiction",
-        "Drama"
+        "Drama",
+        "Action"
       ],
       "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
@@ -319,7 +231,7 @@
       "imdb_id": "tt31378509",
       "runtime": 151,
       "budget": 270000000,
-      "revenue": 181000000
+      "revenue": 181001145
     }
   },
   {
@@ -345,18 +257,19 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-21T14:06:42.663781+00:00",
+    "scraped_at": "2026-12-22T13:27:08.896618+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
       "title": "Dune: Part Three",
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "release_date": "2026-12-15",
-      "rating": 7.4,
-      "vote_count": 482,
+      "rating": 7.433,
+      "vote_count": 547,
       "genres": [
         "Science Fiction",
-        "Drama"
+        "Drama",
+        "Action"
       ],
       "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
@@ -365,7 +278,7 @@
       "imdb_id": "tt31378509",
       "runtime": 151,
       "budget": 270000000,
-      "revenue": 181000000
+      "revenue": 181001145
     }
   },
   {
@@ -391,7 +304,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-21T14:06:42.664803+00:00",
+    "scraped_at": "2026-12-22T13:27:08.896885+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 164,
@@ -438,18 +351,19 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-21T14:06:42.665030+00:00",
+    "scraped_at": "2026-12-22T13:27:08.897145+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
       "title": "Dune: Part Three",
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "release_date": "2026-12-15",
-      "rating": 7.4,
-      "vote_count": 482,
+      "rating": 7.433,
+      "vote_count": 547,
       "genres": [
         "Science Fiction",
-        "Drama"
+        "Drama",
+        "Action"
       ],
       "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
@@ -458,7 +372,7 @@
       "imdb_id": "tt31378509",
       "runtime": 151,
       "budget": 270000000,
-      "revenue": 181000000
+      "revenue": 181001145
     }
   },
   {
@@ -484,15 +398,15 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-21T14:06:42.665168+00:00",
+    "scraped_at": "2026-12-22T13:27:08.897274+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 78,
       "title": "Blade Runner",
       "overview": "In the smog-choked dystopian Los Angeles of 2019, blade runner Rick Deckard is called out of retirement to terminate a quartet of replicants who have escaped to Earth seeking their creator for a way to extend their short life spans.",
       "release_date": "1982-06-25",
-      "rating": 7.936,
-      "vote_count": 15855,
+      "rating": 7.935,
+      "vote_count": 15864,
       "genres": [
         "Science Fiction",
         "Drama",
@@ -531,7 +445,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-21T14:06:42.665316+00:00",
+    "scraped_at": "2026-12-22T13:27:08.898223+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 26372,
@@ -577,7 +491,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-21T14:06:42.665428+00:00",
+    "scraped_at": "2026-12-22T13:27:08.898347+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 907,
@@ -624,7 +538,7 @@
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-21T14:06:42.665667+00:00",
+    "scraped_at": "2026-12-22T13:27:08.898547+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 164,
