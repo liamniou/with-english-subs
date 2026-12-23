@@ -27,7 +27,7 @@
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2026-12-22T13:19:32.756909+00:00",
+    "scraped_at": "2026-12-23T12:58:38.892373+00:00",
     "source": "capitolbio"
   },
   {
@@ -58,7 +58,7 @@
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2026-12-22T13:19:32.756954+00:00",
+    "scraped_at": "2026-12-23T12:58:38.892424+00:00",
     "source": "capitolbio"
   },
   {
@@ -89,15 +89,15 @@
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2026-12-22T13:19:32.756970+00:00",
+    "scraped_at": "2026-12-23T12:58:38.892446+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 316029,
       "title": "The Greatest Showman",
       "overview": "The story of American showman P.T. Barnum, founder of the circus that became the famous traveling Ringling Bros. and Barnum & Bailey Circus.",
       "release_date": "2017-12-20",
-      "rating": 7.845,
-      "vote_count": 10413,
+      "rating": 7.844,
+      "vote_count": 10416,
       "genres": [
         "Drama"
       ],
@@ -139,7 +139,7 @@
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2026-12-22T13:19:32.756990+00:00",
+    "scraped_at": "2026-12-23T12:58:38.892481+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 5143,
@@ -190,14 +190,14 @@
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2026-12-22T13:19:32.757006+00:00",
+    "scraped_at": "2026-12-23T12:58:38.892502+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 303,
       "title": "Notorious",
       "overview": "In order to help bring Nazis to justice, U.S. government agent T.R. Devlin recruits Alicia Huberman, the American daughter of a convicted German war criminal, as a spy. As they begin to fall for one another, Alicia is instructed to win the affections of Alexander Sebastian, a Nazi hiding out in Brazil. When Sebastian becomes serious about his relationship with Alicia, the stakes get higher, and Devlin must watch her slip further undercover.",
       "release_date": "1946-08-21",
-      "rating": 7.711,
+      "rating": 7.7,
       "vote_count": 1854,
       "genres": [
         "Drama",
@@ -212,58 +212,6 @@
       "runtime": 103,
       "budget": 2000000,
       "revenue": 24500000
-    }
-  },
-  {
-    "film_id": "z",
-    "url": "https://www.capitolbio.se/filmer/z/4744",
-    "title": "Z",
-    "director": "",
-    "duration": "12 min",
-    "language": "",
-    "description": "Politisk Thriller av Costa-Gavras\n\nZ är baserad på mordet på den grekiske politikern och aktivisten Grigoris Lambrakis 1963. En oppositionsledare (Yves Montand) mördas under en demonstration, men myndigheterna försöker tysta ner det som en olycka tills en undersökande domare (Jean-Louis Trintignant) börjar nysta i fallet.\n\nZ belönades med juryns pris i Cannes och är en av blott fem filmer som har Oscarnominerats både för bästa film och bästa icke-engelskspråkiga film.",
-    "poster_url": "https://capitol.mycloudcinema.com/media/stills/4744/1920/291f8270-9f61-49e0-872a-a397bf0817d1.jpg",
-    "showtimes": [
-      {
-        "datetime": "2027-01-19T17:50:00",
-        "display_text": "Tuesday 19 January 2027 at 17:50",
-        "time": "17:50",
-        "date_section": "19.01",
-        "ticket_url": "https://www.capitolbio.se/boka/54395",
-        "booking_id": "54395",
-        "hall": "Salong 2",
-        "audio_language": "FR",
-        "subtitle_language": "EN",
-        "normalized_datetime": "2027-01-19T17:50:00",
-        "normalized_date": "19.01.2027",
-        "normalized_time": "17:50"
-      }
-    ],
-    "cinemas": [
-      "Capitol"
-    ],
-    "scraped_at": "2026-12-22T13:19:32.757021+00:00",
-    "source": "capitolbio",
-    "tmdb": {
-      "id": 1507696,
-      "title": "Apocalypse Z: New World",
-      "overview": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
-      "release_date": "2026-10-09",
-      "rating": 6.152,
-      "vote_count": 299,
-      "genres": [
-        "Action",
-        "Thriller",
-        "Horror"
-      ],
-      "poster_path": "/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg",
-      "backdrop_path": "/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
-      "imdb_id": "tt37522541",
-      "runtime": 96,
-      "budget": 0,
-      "revenue": 0
     }
   },
   {
@@ -294,7 +242,7 @@
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2026-12-22T13:19:32.757039+00:00",
+    "scraped_at": "2026-12-23T12:58:38.892521+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 10654,
@@ -316,6 +264,110 @@
       "runtime": 121,
       "budget": 11000000,
       "revenue": 15313606
+    }
+  },
+  {
+    "film_id": "blow-up",
+    "url": "https://www.capitolbio.se/filmer/blow-up/1814",
+    "title": "Blow-Up",
+    "director": "",
+    "duration": "12 min",
+    "language": "",
+    "description": "David Hemmings spelar modefotograf som under framkallning finner mystisk detalj i ett fotografis bakgrund och börjar misstänka mord. Liksom Antonionis tidigare verk är denna Julio Cortázar-filmatisering en skarp analys av den moderna tidens leda, som här undersöks inom ramen för ett färgsprak- ande swinging London. Carlo Di Palma fotograferade, Herbie Hancock gjorde musiken och London-profiler som Jane Birkin och The Yardbirds medverkar.",
+    "poster_url": "https://capitol.mycloudcinema.com/media/stills/1814/1920/9d1b0f40-68c8-4d91-aca9-c64ea235de15.jpg",
+    "showtimes": [
+      {
+        "datetime": "2027-02-08T18:00:00",
+        "display_text": "Monday 8 February 2027 at 18:00",
+        "time": "18:00",
+        "date_section": "08.02",
+        "ticket_url": "https://www.capitolbio.se/boka/54570",
+        "booking_id": "54570",
+        "hall": "Salong 2",
+        "audio_language": "EN",
+        "subtitle_language": "EN",
+        "normalized_datetime": "2027-02-08T18:00:00",
+        "normalized_date": "08.02.2027",
+        "normalized_time": "18:00"
+      }
+    ],
+    "cinemas": [
+      "Capitol"
+    ],
+    "scraped_at": "2026-12-23T12:58:38.892540+00:00",
+    "source": "capitolbio",
+    "tmdb": {
+      "id": 1052,
+      "title": "Blow-Up",
+      "overview": "A successful mod photographer in London whose world is bounded by fashion, pop music, marijuana, and easy sex, feels his life is boring and despairing. But in the course of a single day he unknowingly captures a death on film.",
+      "release_date": "1966-12-18",
+      "rating": 7.279,
+      "vote_count": 1464,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "poster_path": "/jVDVpydUw8Z50naUDAG4NbRCrSa.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/jVDVpydUw8Z50naUDAG4NbRCrSa.jpg",
+      "backdrop_path": "/rWtRkNGkg05rET8taCA96c7heLb.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/rWtRkNGkg05rET8taCA96c7heLb.jpg",
+      "imdb_id": "tt0060176",
+      "runtime": 111,
+      "budget": 1800000,
+      "revenue": 20000000
+    }
+  },
+  {
+    "film_id": "frukostbio-moonstruck",
+    "url": "https://www.capitolbio.se/filmer/frukostbio-moonstruck/2466",
+    "title": "Frukostbio: Moonstruck",
+    "director": "",
+    "duration": "12 min",
+    "language": "",
+    "description": "Se en av filmhistoriens romantiska klassiker!\n\nAvrunda veckan med frukostbio hos Capitol, se en tänkvärd och spännande film hos oss tillsammans med vår hemlagade frukost. Varje söndag kl 10.30\n\nMoonstruck är en flerfaldigt Oscarbelönad kärlekskomedi om drömmar och opera. Änkan Loretta bor tillsammans med sin excentriska italienska familj i Brooklyn. Hon tror på ödet och tackar ja när den tråkige Johnny friar. Men när hon möter sin blivande svåger Ronny uppstår ljuv musik. \nMångalen belönades med tre stycken Oscar för Bästa originalmanus, Bästa kvinnliga huvudroll (Cher) och Bästa kvinnliga biroll (Olympia Dukakis).\n\n-Vi serverar de förköpta menyerna vid era platser i salongen, Dine in serveras ej under frukostvisningar.\n- Senast lördag kl.10.00 (dagen innan visningen) måste din frukostorder vara genomförd vid förbeställning.\n\nVÄLKOMNA!\n\nFler frukostar att boka hittar du här",
+    "poster_url": "https://capitol.mycloudcinema.com/media/stills/2466/1920/57bbef49-85a1-46f5-a21e-12cb520f1846.jpg",
+    "showtimes": [
+      {
+        "datetime": "2027-02-14T10:30:00",
+        "display_text": "Sunday 14 February 2027 at 10:30",
+        "time": "10:30",
+        "date_section": "14.02",
+        "ticket_url": "https://www.capitolbio.se/boka/54611",
+        "booking_id": "54611",
+        "hall": "Salong 1",
+        "audio_language": "EN",
+        "subtitle_language": "EN",
+        "normalized_datetime": "2027-02-14T10:30:00",
+        "normalized_date": "14.02.2027",
+        "normalized_time": "10:30"
+      }
+    ],
+    "cinemas": [
+      "Capitol"
+    ],
+    "scraped_at": "2026-12-23T12:58:38.892563+00:00",
+    "source": "capitolbio",
+    "tmdb": {
+      "id": 2039,
+      "title": "Moonstruck",
+      "overview": "37-year-old Italian-American widow Loretta Castorini believes she is unlucky in love, and so accepts a marriage proposal from her boyfriend Johnny, even though she doesn't love him. When she meets his estranged younger brother Ronny, an emotional and passionate man, she finds herself drawn to him. She tries to resist, but Ronny, who blames his brother for the loss of his hand, has no scruples about aggressively pursuing her while Johnny is out of the country. As Loretta falls for Ronny, she learns that she's not the only one in her family with a secret romance.",
+      "release_date": "1987-12-16",
+      "rating": 6.836,
+      "vote_count": 1188,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "poster_path": "/2mnVWpvsHEHHnfvLn1NXYVvBGl5.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/2mnVWpvsHEHHnfvLn1NXYVvBGl5.jpg",
+      "backdrop_path": "/5RQ5SIcrtKeUYeYeJLRTljR8LcN.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/5RQ5SIcrtKeUYeYeJLRTljR8LcN.jpg",
+      "imdb_id": "tt0093565",
+      "runtime": 102,
+      "budget": 15000000,
+      "revenue": 122100000
     }
   }
 ]
