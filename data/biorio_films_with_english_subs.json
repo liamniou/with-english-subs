@@ -6,41 +6,6 @@
     "director": "Denis Villeneuve",
     "showtimes": [
       {
-        "datetime": "2026-12-23T17:00:00.000Z",
-        "display_text": "Wednesday December 23, 2026 at 17:00",
-        "movie_id": "5847",
-        "cinema_id": "10",
-        "booking_url": "https://www.biorio.se/sv/boka/3060",
-        "api_data": {
-          "id": 3060,
-          "movieId": 5847,
-          "screenId": 1,
-          "screen": {
-            "id": 1,
-            "name": "Salong 1",
-            "capacity": 180
-          },
-          "startTime": "2026-12-23T17:00:00.000Z",
-          "endTime": "2026-12-23T19:25:00.000Z",
-          "date": "2026-12-23",
-          "time": "18:00",
-          "capacity": 180,
-          "ticketsSold": 21,
-          "status": "on_sale",
-          "is3D": false,
-          "isImax": false,
-          "membersOnly": false,
-          "excludeFromMemberBenefits": false,
-          "tags": [],
-          "basePrice": 150,
-          "onlineAvailableFrom": null,
-          "campaignFreeTicket": false
-        },
-        "normalized_datetime": "2026-12-23T17:00:00",
-        "normalized_date": "23.12",
-        "normalized_time": "17:00"
-      },
-      {
         "datetime": "2026-12-25T09:30:00.000Z",
         "display_text": "Friday December 25, 2026 at 09:30",
         "movie_id": "5847",
@@ -60,7 +25,7 @@
           "date": "2026-12-25",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 21,
+          "ticketsSold": 22,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -98,7 +63,7 @@
           "date": "2026-12-25",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 22,
+          "ticketsSold": 25,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -133,7 +98,7 @@
           "date": "2026-12-29",
           "time": "19:50",
           "capacity": 180,
-          "ticketsSold": 52,
+          "ticketsSold": 61,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -171,7 +136,7 @@
           "date": "2026-12-30",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 12,
+          "ticketsSold": 19,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -241,7 +206,7 @@
           "date": "2027-01-06",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 11,
+          "ticketsSold": 13,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -333,7 +298,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-23T12:57:44.305549",
+    "scraped_at": "2026-12-24T13:02:47.524836",
     "source": "biorio"
   },
   {
@@ -381,7 +346,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-23T12:58:04.302844",
+    "scraped_at": "2026-12-24T13:03:07.621676",
     "source": "biorio",
     "tmdb": {
       "id": 34070,
@@ -452,7 +417,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-23T12:58:12.850517",
+    "scraped_at": "2026-12-24T13:03:16.074429",
     "source": "biorio",
     "tmdb": {
       "id": 2767,
@@ -524,7 +489,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-23T12:58:16.095230",
+    "scraped_at": "2026-12-24T13:03:19.497265",
     "source": "biorio",
     "tmdb": {
       "id": 4977,
@@ -532,7 +497,7 @@
       "overview": "Dr. Atsuko Chiba is a research psychologist who uses a device called the DC Mini to enter her patients' dreams, wherein she adopts the alter-ego \"Paprika\". When the device is stolen, she must stop rogue elements from merging the dream and waking worlds.",
       "release_date": "2006-10-01",
       "rating": 7.812,
-      "vote_count": 3140,
+      "vote_count": 3144,
       "genres": [
         "Animation",
         "Science Fiction",
