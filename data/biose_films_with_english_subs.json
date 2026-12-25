@@ -28,7 +28,7 @@
       "Reflexen"
     ],
     "data_source": "Reflexen",
-    "scraped_at": "2026-12-24T13:03:31.016924+00:00",
+    "scraped_at": "2026-12-25T12:56:00.166415+00:00",
     "source": "biose",
     "tmdb": {
       "id": 1476614,
@@ -36,7 +36,7 @@
       "overview": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
       "release_date": "2026-06-19",
       "rating": 7.8,
-      "vote_count": 111,
+      "vote_count": 112,
       "genres": [
         "Drama"
       ],
@@ -45,7 +45,7 @@
       "backdrop_path": "/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w1280/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
       "imdb_id": "tt36834996",
-      "runtime": 196,
+      "runtime": 197,
       "budget": 7000000,
       "revenue": 269437
     }
@@ -79,14 +79,14 @@
       "Reflexen"
     ],
     "data_source": "Reflexen",
-    "scraped_at": "2026-12-24T13:03:31.017003+00:00",
+    "scraped_at": "2026-12-25T12:56:00.166486+00:00",
     "source": "biose",
     "tmdb": {
       "id": 848700,
       "title": "Minotaur",
       "overview": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
       "release_date": "2026-10-14",
-      "rating": 7.321,
+      "rating": 7.3,
       "vote_count": 81,
       "genres": [
         "Drama",
@@ -132,14 +132,14 @@
       "Årsta Folkets Hus"
     ],
     "data_source": "Årsta Folkets Hus",
-    "scraped_at": "2026-12-24T13:03:33.105123+00:00",
+    "scraped_at": "2026-12-25T12:56:03.214979+00:00",
     "source": "biose",
     "tmdb": {
       "id": 1074074,
       "title": "The Beloved",
       "overview": "Acclaimed film director Esteban Martínez is a legend both for his films and for his past marked by violence and excess. For his latest project, he offers his daughter Emilia a role under the pretext of helping her with her stalled acting career. Living together on set will foster a closeness they haven’t shared for years, but it will also reopen old wounds that never healed.",
       "release_date": "2026-05-16",
-      "rating": 7.08,
+      "rating": 7.1,
       "vote_count": 156,
       "genres": [
         "Drama"
@@ -196,7 +196,7 @@
       "Årsta Folkets Hus"
     ],
     "data_source": "Årsta Folkets Hus",
-    "scraped_at": "2026-12-24T13:03:33.105242+00:00",
+    "scraped_at": "2026-12-25T12:56:03.215081+00:00",
     "source": "biose",
     "tmdb": {
       "id": 1476614,
@@ -204,7 +204,7 @@
       "overview": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
       "release_date": "2026-06-19",
       "rating": 7.8,
-      "vote_count": 111,
+      "vote_count": 112,
       "genres": [
         "Drama"
       ],
@@ -213,7 +213,7 @@
       "backdrop_path": "/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w1280/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
       "imdb_id": "tt36834996",
-      "runtime": 196,
+      "runtime": 197,
       "budget": 7000000,
       "revenue": 269437
     }

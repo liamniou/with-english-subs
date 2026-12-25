@@ -2,47 +2,9 @@
   {
     "film_id": "dune-part-three",
     "url": "https://www.biorio.se/sv/filmer/dune-part-three",
-    "title": "Dune: Part ThreeDune: Part Three (Wb/Legendary) · Denis Villeneuve, 2026",
+    "title": "Dune: Part Three",
     "director": "Denis Villeneuve",
     "showtimes": [
-      {
-        "datetime": "2026-12-25T09:30:00.000Z",
-        "display_text": "Friday December 25, 2026 at 09:30",
-        "movie_id": "5847",
-        "cinema_id": "10",
-        "booking_url": "https://www.biorio.se/sv/boka/3184",
-        "api_data": {
-          "id": 3184,
-          "movieId": 5847,
-          "screenId": 1,
-          "screen": {
-            "id": 1,
-            "name": "Salong 1",
-            "capacity": 180
-          },
-          "startTime": "2026-12-25T09:30:00.000Z",
-          "endTime": "2026-12-25T11:55:00.000Z",
-          "date": "2026-12-25",
-          "time": "10:30",
-          "capacity": 180,
-          "ticketsSold": 22,
-          "status": "on_sale",
-          "is3D": false,
-          "isImax": false,
-          "membersOnly": false,
-          "excludeFromMemberBenefits": false,
-          "category": "Frukostbio",
-          "tags": [
-            "Frukostbio"
-          ],
-          "basePrice": 150,
-          "onlineAvailableFrom": null,
-          "campaignFreeTicket": false
-        },
-        "normalized_datetime": "2026-12-25T09:30:00",
-        "normalized_date": "25.12",
-        "normalized_time": "09:30"
-      },
       {
         "datetime": "2026-12-25T19:30:00.000Z",
         "display_text": "Friday December 25, 2026 at 19:30",
@@ -63,7 +25,7 @@
           "date": "2026-12-25",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 25,
+          "ticketsSold": 43,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -98,7 +60,7 @@
           "date": "2026-12-29",
           "time": "19:50",
           "capacity": 180,
-          "ticketsSold": 61,
+          "ticketsSold": 63,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -136,7 +98,7 @@
           "date": "2026-12-30",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 19,
+          "ticketsSold": 23,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -171,7 +133,7 @@
           "date": "2027-01-02",
           "time": "15:30",
           "capacity": 180,
-          "ticketsSold": 16,
+          "ticketsSold": 24,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -206,7 +168,7 @@
           "date": "2027-01-06",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 13,
+          "ticketsSold": 15,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -298,8 +260,29 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-24T13:02:47.524836",
-    "source": "biorio"
+    "scraped_at": "2026-12-25T12:55:22.694098",
+    "source": "biorio",
+    "tmdb": {
+      "id": 1170608,
+      "title": "Dune: Part Three",
+      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "release_date": "2026-12-15",
+      "rating": 7.442,
+      "vote_count": 736,
+      "genres": [
+        "Science Fiction",
+        "Drama",
+        "Action"
+      ],
+      "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "imdb_id": "tt31378509",
+      "runtime": 151,
+      "budget": 250000000,
+      "revenue": 251672876
+    }
   },
   {
     "film_id": "sanger-fran-andra-vaningen",
@@ -346,7 +329,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-24T13:03:07.621676",
+    "scraped_at": "2026-12-25T12:55:39.782251",
     "source": "biorio",
     "tmdb": {
       "id": 34070,
@@ -417,7 +400,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-24T13:03:16.074429",
+    "scraped_at": "2026-12-25T12:55:47.242251",
     "source": "biorio",
     "tmdb": {
       "id": 2767,
@@ -489,7 +472,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-24T13:03:19.497265",
+    "scraped_at": "2026-12-25T12:55:50.486700",
     "source": "biorio",
     "tmdb": {
       "id": 4977,

@@ -22,15 +22,15 @@
     "cinemas": [
       "Zita Folkets Bio Stockholm"
     ],
-    "scraped_at": "2026-12-24T13:13:53.535475+00:00",
+    "scraped_at": "2026-12-25T13:05:00.417660+00:00",
     "source": "zita",
     "tmdb": {
       "id": 4946,
       "title": "The Swimming Pool",
       "overview": "Set in a magnificent villa near a sun-drenched St. Tropez, lovers Jean-Paul and Marianne are spending a happy, lazy summer holiday. Their only concern is to gratify their mutual passion - until the day when Marianne invites her former lover and his beautiful teenage daughter to spend a few days with them. From the first moment, a certain uneasiness and tension begin to develop between the four, which soon escalates in a dangerous love-game.",
       "release_date": "1969-01-31",
-      "rating": 6.978,
-      "vote_count": 600,
+      "rating": 6.983,
+      "vote_count": 601,
       "genres": [
         "Drama",
         "Thriller"
@@ -41,51 +41,6 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w1280/wZ2VyKzicIigva0yvBYB3D07P01.jpg",
       "imdb_id": "tt0064816",
       "runtime": 123,
-      "budget": 0,
-      "revenue": 0
-    }
-  },
-  {
-    "film_id": "en-juldröm",
-    "url": "https://zita.se/en-juldrom",
-    "title": "En Juldröm",
-    "director": "",
-    "genre": "Sverige202421 dec 202515 minDrama, Familjefilm, KortfilmBarntillåtenFolkets BioLinus Andersson...🔍SvenskaEngelska",
-    "duration": "",
-    "showtimes": [
-      {
-        "datetime": "2026-12-24T12:30:00",
-        "display_text": "i 24 december 12:30",
-        "time": "12:30",
-        "date": "i 24 december",
-        "cinema": "(Zita 3)",
-        "source_url": "https://zita.se/pages/ajax-screenings.php?id=5712",
-        "normalized_datetime": "2026-12-24T12:30:00",
-        "normalized_date": "24.12",
-        "normalized_time": "12:30"
-      }
-    ],
-    "cinemas": [
-      "Zita Folkets Bio Stockholm"
-    ],
-    "scraped_at": "2026-12-24T13:13:58.342276+00:00",
-    "source": "zita",
-    "tmdb": {
-      "id": 1576197,
-      "title": "En juldröm",
-      "overview": "Zhala wishes for a real Swedish Christmas, complete with a visit from Santa Claus. But as a newly arrived refugee, it is difficult for her single father, Ahmed, to make his daughter's Christmas dream come true.",
-      "release_date": "2025-11-27",
-      "rating": 0.0,
-      "vote_count": 0,
-      "genres": [
-        "Drama"
-      ],
-      "poster_path": "/wTYwWp4btmrrlmcU0K0H7ZDtk7I.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/wTYwWp4btmrrlmcU0K0H7ZDtk7I.jpg",
-      "backdrop_path": "/vy0us82wd3KdZ7RebJpHYaQnmuv.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/vy0us82wd3KdZ7RebJpHYaQnmuv.jpg",
-      "imdb_id": "tt38881612",
-      "runtime": 15,
       "budget": 0,
       "revenue": 0
     }

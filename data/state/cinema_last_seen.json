@@ -1,7 +1,7 @@
 {
   "bioaspen": {
     "alerted": false,
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
   },
   "biobristol": {
     "alerted": true,
@@ -9,30 +9,30 @@
   },
   "biorio": {
     "alerted": false,
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
   },
   "biose": {
     "alerted": false,
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
   },
   "capitolbio": {
     "alerted": false,
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
   },
   "cinemateket": {
     "alerted": false,
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
   },
   "fagelbla": {
     "alerted": false,
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
   },
   "klarabiografen": {
     "alerted": false,
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
   },
   "zita": {
     "alerted": false,
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
   }
 }
