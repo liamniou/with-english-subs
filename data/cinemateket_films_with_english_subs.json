@@ -16,7 +16,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T12:56:34.918406",
+    "scraped_at": "2026-12-26T12:16:17.678332",
     "tmdb": {
       "id": 32720,
       "title": "Hail Mary",
@@ -54,7 +54,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-25T12:56:46.526906",
+    "scraped_at": "2026-12-26T12:16:28.859706",
     "tmdb": {
       "id": 208198,
       "title": "Moses and Aaron",
@@ -92,7 +92,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T12:56:52.020383"
+    "scraped_at": "2026-12-26T12:16:34.206069"
   },
   {
     "film_id": "14206",
@@ -111,7 +111,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T12:56:55.485655",
+    "scraped_at": "2026-12-26T12:16:37.573597",
     "tmdb": {
       "id": 86303,
       "title": "The Golden Thread",
@@ -149,7 +149,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T12:57:00.419806",
+    "scraped_at": "2026-12-26T12:16:42.941889",
     "tmdb": {
       "id": 104748,
       "title": "The Dybbuk",
@@ -189,14 +189,14 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T12:57:05.962624",
+    "scraped_at": "2026-12-26T12:16:47.931275",
     "tmdb": {
       "id": 615,
       "title": "The Passion of the Christ",
       "overview": "A graphic portrayal of the last twelve hours of Jesus of Nazareth's life.",
       "release_date": "2004-02-25",
-      "rating": 7.535,
-      "vote_count": 5488,
+      "rating": 7.536,
+      "vote_count": 5490,
       "genres": [
         "Drama"
       ],
@@ -227,7 +227,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-25T12:57:12.612272",
+    "scraped_at": "2026-12-26T12:16:55.075565",
     "tmdb": {
       "id": 149727,
       "title": "The Plea",
@@ -265,7 +265,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T12:57:19.184479",
+    "scraped_at": "2026-12-26T12:17:01.253687",
     "tmdb": {
       "id": 70512,
       "title": "Dante's Inferno",
@@ -304,7 +304,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T12:57:31.379515",
+    "scraped_at": "2026-12-26T12:17:13.227450",
     "tmdb": {
       "id": 28422,
       "title": "Love Exposure",
@@ -345,7 +345,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-25T12:57:34.760952",
+    "scraped_at": "2026-12-26T12:17:16.326279",
     "tmdb": {
       "id": 150223,
       "title": "The Wishing Tree",
@@ -383,7 +383,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T12:57:42.494427",
+    "scraped_at": "2026-12-26T12:17:22.972329",
     "tmdb": {
       "id": 25904,
       "title": "Marketa Lazarová",
@@ -422,7 +422,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T12:57:47.784054"
+    "scraped_at": "2026-12-26T12:17:27.842371"
   },
   {
     "film_id": "3709",
@@ -441,7 +441,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T12:57:51.226485",
+    "scraped_at": "2026-12-26T12:17:31.051910",
     "tmdb": {
       "id": 35124,
       "title": "Nazarín",
@@ -479,7 +479,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-25T12:58:01.677250",
+    "scraped_at": "2026-12-26T12:17:40.962915",
     "tmdb": {
       "id": 96920,
       "title": "Repentance",
@@ -518,7 +518,7 @@
     "cinemas": [
       "S:ta Maria Magdalena kyrka"
     ],
-    "scraped_at": "2026-12-25T12:58:09.325001",
+    "scraped_at": "2026-12-26T12:17:47.505673",
     "tmdb": {
       "id": 10728,
       "title": "Faust",
@@ -558,14 +558,14 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T12:58:14.727552",
+    "scraped_at": "2026-12-26T12:17:52.238531",
     "tmdb": {
       "id": 936075,
       "title": "Michael",
       "overview": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
       "release_date": "2026-04-22",
-      "rating": 8.517,
-      "vote_count": 4947,
+      "rating": 8.513,
+      "vote_count": 4957,
       "genres": [
         "Music",
         "Drama"
@@ -597,7 +597,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T12:58:18.092230",
+    "scraped_at": "2026-12-26T12:17:55.206524",
     "tmdb": {
       "id": 413708,
       "title": "Witchcraft Through the Ages",
@@ -637,14 +637,14 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-25T12:58:28.407922",
+    "scraped_at": "2026-12-26T12:18:04.625990",
     "tmdb": {
       "id": 18917,
       "title": "Alice",
       "overview": "A quiet young English girl named Alice finds herself in an alternate version of her own reality after chasing a white rabbit. She becomes surrounded by living inanimate objects and stuffed dead animals, and must find a way out of this nightmare - no matter how twisted or odd that way must be.",
       "release_date": "1988-08-03",
-      "rating": 7.4,
-      "vote_count": 384,
+      "rating": 7.401,
+      "vote_count": 385,
       "genres": [
         "Animation",
         "Fantasy",
@@ -677,7 +677,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-25T12:58:49.693497"
+    "scraped_at": "2026-12-26T12:18:24.246971"
   },
   {
     "film_id": "5607",
@@ -696,7 +696,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T12:59:00.088603"
+    "scraped_at": "2026-12-26T12:18:34.429713"
   },
   {
     "film_id": "10144",
@@ -715,7 +715,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-25T12:59:12.192090"
+    "scraped_at": "2026-12-26T12:18:47.606583"
   },
   {
     "film_id": "14174",
@@ -734,7 +734,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T12:59:18.658380",
+    "scraped_at": "2026-12-26T12:18:54.371577",
     "tmdb": {
       "id": 72490,
       "title": "Charisma",
@@ -774,7 +774,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T12:59:32.183226",
+    "scraped_at": "2026-12-26T12:19:08.205243",
     "tmdb": {
       "id": 197976,
       "title": "Himala",
@@ -812,7 +812,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T12:59:40.540722",
+    "scraped_at": "2026-12-26T12:19:16.369987",
     "tmdb": {
       "id": 30959,
       "title": "Kwaidan",
@@ -852,7 +852,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-25T12:59:55.800832",
+    "scraped_at": "2026-12-26T12:19:31.817221",
     "tmdb": {
       "id": 8393,
       "title": "The Gods Must Be Crazy",
@@ -891,7 +891,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T12:59:58.839153"
+    "scraped_at": "2026-12-26T12:19:34.880396"
   },
   {
     "film_id": "10145",
@@ -910,7 +910,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-25T13:00:17.842368"
+    "scraped_at": "2026-12-26T12:19:53.103953"
   },
   {
     "film_id": "14178",
@@ -929,7 +929,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T13:00:20.983192"
+    "scraped_at": "2026-12-26T12:19:56.042621"
   },
   {
     "film_id": "12924",
@@ -948,7 +948,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T13:00:25.727829",
+    "scraped_at": "2026-12-26T12:20:00.839792",
     "tmdb": {
       "id": 649,
       "title": "Belle de Jour",
@@ -987,7 +987,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T13:00:39.023900",
+    "scraped_at": "2026-12-26T12:20:13.799994",
     "tmdb": {
       "id": 2010,
       "title": "The Mourning Forest",
@@ -1025,7 +1025,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-25T13:00:42.150595"
+    "scraped_at": "2026-12-26T12:20:16.903141"
   },
   {
     "film_id": "8670",
@@ -1044,7 +1044,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T13:01:00.682066",
+    "scraped_at": "2026-12-26T12:20:34.975124",
     "tmdb": {
       "id": 31026,
       "title": "Distant",
@@ -1082,7 +1082,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-25T13:01:03.786574",
+    "scraped_at": "2026-12-26T12:20:38.087170",
     "tmdb": {
       "id": 47244,
       "title": "The Captive",
@@ -1121,7 +1121,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T13:01:15.588784",
+    "scraped_at": "2026-12-26T12:20:49.319279",
     "tmdb": {
       "id": 129431,
       "title": "Maddened by His Absence",
@@ -1159,7 +1159,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T13:01:27.215902"
+    "scraped_at": "2026-12-26T12:21:00.882754"
   },
   {
     "film_id": "10025",
@@ -1178,14 +1178,14 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T13:01:30.732734",
+    "scraped_at": "2026-12-26T12:21:03.875622",
     "tmdb": {
       "id": 74879,
       "title": "Once Upon a Time in Anatolia",
       "overview": "A group of men set out in search of a dead body in the Anatolian steppes.",
       "release_date": "2011-09-23",
-      "rating": 7.5,
-      "vote_count": 586,
+      "rating": 7.48,
+      "vote_count": 587,
       "genres": [
         "Drama",
         "Crime"
@@ -1217,13 +1217,13 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T13:01:33.817271",
+    "scraped_at": "2026-12-26T12:21:06.870123",
     "tmdb": {
       "id": 1802,
       "title": "La Cérémonie",
       "overview": "Sophie, a quiet and shy maid working for an upper-class French family, finds a friend in the energetic and uncompromising postmaster Jeanne, who encourages her to stand up against her bourgeois employers.",
       "release_date": "1995-08-30",
-      "rating": 7.252,
+      "rating": 7.3,
       "vote_count": 432,
       "genres": [
         "Drama",
@@ -1256,7 +1256,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T13:01:39.236231",
+    "scraped_at": "2026-12-26T12:21:11.627865",
     "tmdb": {
       "id": 35075,
       "title": "Leaves from Satan's Book",
@@ -1297,13 +1297,13 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T13:01:42.881149",
+    "scraped_at": "2026-12-26T12:21:14.507024",
     "tmdb": {
       "id": 35838,
       "title": "Tristana",
       "overview": "As a young woman, Tristana is orphaned and taken under the guardianship of Don Lope, a respected member of the community, who takes advantage of his innocent charge. When Tristana falls in love with artist Horacio, she must learn to be more assertive in order to achieve independence from her nefarious guardian, or her blossoming relationship with Horacio is doomed.",
       "release_date": "1970-03-29",
-      "rating": 7.189,
+      "rating": 7.2,
       "vote_count": 294,
       "genres": [
         "Drama"
@@ -1335,7 +1335,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-25T13:01:54.309556",
+    "scraped_at": "2026-12-26T12:21:24.266333",
     "tmdb": {
       "id": 81302,
       "title": "Dernier maquis",
@@ -1373,7 +1373,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T13:01:57.628657"
+    "scraped_at": "2026-12-26T12:21:27.030151"
   },
   {
     "film_id": "10598",
@@ -1392,7 +1392,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T13:02:03.338627"
+    "scraped_at": "2026-12-26T12:21:31.955289"
   },
   {
     "film_id": "6038",
@@ -1411,7 +1411,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T13:02:08.152043"
+    "scraped_at": "2026-12-26T12:21:36.567012"
   },
   {
     "film_id": "188",
@@ -1430,7 +1430,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T13:02:11.738775",
+    "scraped_at": "2026-12-26T12:21:39.612994",
     "tmdb": {
       "id": 1427385,
       "title": "Amphitryon",
@@ -1466,7 +1466,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T13:02:23.722912",
+    "scraped_at": "2026-12-26T12:21:50.804836",
     "tmdb": {
       "id": 2282,
       "title": "A Nos Amours",
@@ -1505,7 +1505,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T13:02:33.851703",
+    "scraped_at": "2026-12-26T12:22:00.587713",
     "tmdb": {
       "id": 642538,
       "title": "Inu-Oh",
@@ -1547,7 +1547,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T13:02:38.663592",
+    "scraped_at": "2026-12-26T12:22:05.118250",
     "tmdb": {
       "id": 71329,
       "title": "Yeelen",
@@ -1586,7 +1586,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T13:02:41.954960",
+    "scraped_at": "2026-12-26T12:22:08.198011",
     "tmdb": {
       "id": 473342,
       "title": "Faithfull",
@@ -1624,7 +1624,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T13:03:16.128619",
+    "scraped_at": "2026-12-26T12:22:42.749597",
     "tmdb": {
       "id": 198445,
       "title": "Captive of the Desert",
@@ -1662,7 +1662,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-25T13:03:20.962460",
+    "scraped_at": "2026-12-26T12:22:47.699952",
     "tmdb": {
       "id": 52072,
       "title": "Clouds of May",

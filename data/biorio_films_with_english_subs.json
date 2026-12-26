@@ -6,41 +6,6 @@
     "director": "Denis Villeneuve",
     "showtimes": [
       {
-        "datetime": "2026-12-25T19:30:00.000Z",
-        "display_text": "Friday December 25, 2026 at 19:30",
-        "movie_id": "5847",
-        "cinema_id": "10",
-        "booking_url": "https://www.biorio.se/sv/boka/3190",
-        "api_data": {
-          "id": 3190,
-          "movieId": 5847,
-          "screenId": 1,
-          "screen": {
-            "id": 1,
-            "name": "Salong 1",
-            "capacity": 180
-          },
-          "startTime": "2026-12-25T19:30:00.000Z",
-          "endTime": "2026-12-25T21:55:00.000Z",
-          "date": "2026-12-25",
-          "time": "20:30",
-          "capacity": 180,
-          "ticketsSold": 43,
-          "status": "on_sale",
-          "is3D": false,
-          "isImax": false,
-          "membersOnly": false,
-          "excludeFromMemberBenefits": false,
-          "tags": [],
-          "basePrice": 150,
-          "onlineAvailableFrom": null,
-          "campaignFreeTicket": false
-        },
-        "normalized_datetime": "2026-12-25T19:30:00",
-        "normalized_date": "25.12",
-        "normalized_time": "19:30"
-      },
-      {
         "datetime": "2026-12-29T18:50:00.000Z",
         "display_text": "Tuesday December 29, 2026 at 18:50",
         "movie_id": "5847",
@@ -60,7 +25,7 @@
           "date": "2026-12-29",
           "time": "19:50",
           "capacity": 180,
-          "ticketsSold": 63,
+          "ticketsSold": 70,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -98,7 +63,7 @@
           "date": "2026-12-30",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 23,
+          "ticketsSold": 25,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -133,7 +98,7 @@
           "date": "2027-01-02",
           "time": "15:30",
           "capacity": 180,
-          "ticketsSold": 24,
+          "ticketsSold": 26,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -168,7 +133,7 @@
           "date": "2027-01-06",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 15,
+          "ticketsSold": 17,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -206,7 +171,7 @@
           "date": "2027-01-07",
           "time": "20:10",
           "capacity": 180,
-          "ticketsSold": 2,
+          "ticketsSold": 4,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -241,7 +206,7 @@
           "date": "2027-01-09",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 2,
+          "ticketsSold": 3,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -260,15 +225,15 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-25T12:55:22.694098",
+    "scraped_at": "2026-12-26T12:15:11.504531",
     "source": "biorio",
     "tmdb": {
       "id": 1170608,
       "title": "Dune: Part Three",
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "release_date": "2026-12-15",
-      "rating": 7.442,
-      "vote_count": 736,
+      "rating": 7.4,
+      "vote_count": 762,
       "genres": [
         "Science Fiction",
         "Drama",
@@ -329,7 +294,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-25T12:55:39.782251",
+    "scraped_at": "2026-12-26T12:15:24.273108",
     "source": "biorio",
     "tmdb": {
       "id": 34070,
@@ -400,7 +365,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-25T12:55:47.242251",
+    "scraped_at": "2026-12-26T12:15:32.062120",
     "source": "biorio",
     "tmdb": {
       "id": 2767,
@@ -449,7 +414,7 @@
           "date": "2027-02-15",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 15,
+          "ticketsSold": 16,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -472,7 +437,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-25T12:55:50.486700",
+    "scraped_at": "2026-12-26T12:15:35.062430",
     "source": "biorio",
     "tmdb": {
       "id": 4977,
