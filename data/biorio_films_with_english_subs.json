@@ -25,7 +25,7 @@
           "date": "2026-12-29",
           "time": "19:50",
           "capacity": 180,
-          "ticketsSold": 70,
+          "ticketsSold": 83,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -63,7 +63,7 @@
           "date": "2026-12-30",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 25,
+          "ticketsSold": 37,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -98,7 +98,7 @@
           "date": "2027-01-02",
           "time": "15:30",
           "capacity": 180,
-          "ticketsSold": 26,
+          "ticketsSold": 28,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -206,7 +206,7 @@
           "date": "2027-01-09",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 3,
+          "ticketsSold": 2,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -225,7 +225,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-26T12:15:11.504531",
+    "scraped_at": "2026-12-27T12:29:03.350510",
     "source": "biorio",
     "tmdb": {
       "id": 1170608,
@@ -233,7 +233,7 @@
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "release_date": "2026-12-15",
       "rating": 7.4,
-      "vote_count": 762,
+      "vote_count": 836,
       "genres": [
         "Science Fiction",
         "Drama",
@@ -294,7 +294,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-26T12:15:24.273108",
+    "scraped_at": "2026-12-27T12:29:18.265798",
     "source": "biorio",
     "tmdb": {
       "id": 34070,
@@ -316,6 +316,92 @@
       "budget": 0,
       "revenue": 80334
     }
+  },
+  {
+    "film_id": "medan-vi-faller",
+    "url": "https://www.biorio.se/sv/filmer/medan-vi-faller",
+    "title": "Medan vi fallerLa Haine · Mathieu Kassovitz, 1995",
+    "director": "Mathieu Kassovitz",
+    "showtimes": [
+      {
+        "datetime": "2027-01-25T17:00:00.000Z",
+        "display_text": "Monday January 25, 2027 at 17:00",
+        "movie_id": "5486",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/3142",
+        "api_data": {
+          "id": 3142,
+          "movieId": 5486,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2027-01-25T17:00:00.000Z",
+          "endTime": "2027-01-25T18:38:00.000Z",
+          "date": "2027-01-25",
+          "time": "18:00",
+          "capacity": 180,
+          "ticketsSold": 16,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "tags": [],
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2027-01-25T17:00:00",
+        "normalized_date": "25.01.2027",
+        "normalized_time": "17:00"
+      },
+      {
+        "datetime": "2027-03-04T17:00:00.000Z",
+        "display_text": "Thursday March 04, 2027 at 17:00",
+        "movie_id": "5486",
+        "cinema_id": "10",
+        "booking_url": "https://www.biorio.se/sv/boka/3271",
+        "api_data": {
+          "id": 3271,
+          "movieId": 5486,
+          "screenId": 1,
+          "screen": {
+            "id": 1,
+            "name": "Salong 1",
+            "capacity": 180
+          },
+          "startTime": "2027-03-04T17:00:00.000Z",
+          "endTime": "2027-03-04T18:38:00.000Z",
+          "date": "2027-03-04",
+          "time": "18:00",
+          "capacity": 180,
+          "ticketsSold": 0,
+          "status": "on_sale",
+          "is3D": false,
+          "isImax": false,
+          "membersOnly": false,
+          "excludeFromMemberBenefits": false,
+          "category": "English subtitles",
+          "tags": [
+            "English subtitles"
+          ],
+          "basePrice": 150,
+          "onlineAvailableFrom": null,
+          "campaignFreeTicket": false
+        },
+        "normalized_datetime": "2027-03-04T17:00:00",
+        "normalized_date": "04.03.2027",
+        "normalized_time": "17:00"
+      }
+    ],
+    "cinemas": [
+      "Bio Rio Stockholm"
+    ],
+    "scraped_at": "2026-12-27T12:29:21.820552",
+    "source": "biorio"
   },
   {
     "film_id": "de-alskande-pa-pont-neuf",
@@ -365,15 +451,15 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-26T12:15:32.062120",
+    "scraped_at": "2026-12-27T12:29:26.376608",
     "source": "biorio",
     "tmdb": {
       "id": 2767,
       "title": "The Lovers on the Bridge",
       "overview": "Set against Paris' oldest bridge, the Pont Neuf, while it was closed for repairs, this film is a love story between two young vagrants: Alex, a would be circus performer addicted to alcohol and sedatives and Michele, a painter driven to a life on the streets because of a failed relationship and an affliction which is slowly turning her blind.",
       "release_date": "1991-10-16",
-      "rating": 7.4,
-      "vote_count": 411,
+      "rating": 7.419,
+      "vote_count": 412,
       "genres": [
         "Drama",
         "Romance"
@@ -414,7 +500,7 @@
           "date": "2027-02-15",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 16,
+          "ticketsSold": 18,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -437,15 +523,15 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-26T12:15:35.062430",
+    "scraped_at": "2026-12-27T12:29:29.661353",
     "source": "biorio",
     "tmdb": {
       "id": 4977,
       "title": "Paprika",
       "overview": "Dr. Atsuko Chiba is a research psychologist who uses a device called the DC Mini to enter her patients' dreams, wherein she adopts the alter-ego \"Paprika\". When the device is stolen, she must stop rogue elements from merging the dream and waking worlds.",
       "release_date": "2006-10-01",
-      "rating": 7.812,
-      "vote_count": 3144,
+      "rating": 7.813,
+      "vote_count": 3148,
       "genres": [
         "Animation",
         "Science Fiction",
