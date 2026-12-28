@@ -25,7 +25,7 @@
           "date": "2026-12-29",
           "time": "19:50",
           "capacity": 180,
-          "ticketsSold": 83,
+          "ticketsSold": 118,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -63,7 +63,7 @@
           "date": "2026-12-30",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 37,
+          "ticketsSold": 48,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -98,7 +98,7 @@
           "date": "2027-01-02",
           "time": "15:30",
           "capacity": 180,
-          "ticketsSold": 28,
+          "ticketsSold": 37,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -133,7 +133,7 @@
           "date": "2027-01-06",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 17,
+          "ticketsSold": 21,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -225,15 +225,15 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-27T12:29:03.350510",
+    "scraped_at": "2026-12-28T15:19:38.542393",
     "source": "biorio",
     "tmdb": {
       "id": 1170608,
       "title": "Dune: Part Three",
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "release_date": "2026-12-15",
-      "rating": 7.4,
-      "vote_count": 836,
+      "rating": 7.424,
+      "vote_count": 884,
       "genres": [
         "Science Fiction",
         "Drama",
@@ -246,7 +246,7 @@
       "imdb_id": "tt31378509",
       "runtime": 151,
       "budget": 250000000,
-      "revenue": 251672876
+      "revenue": 348772876
     }
   },
   {
@@ -275,7 +275,7 @@
           "date": "2027-01-17",
           "time": "15:45",
           "capacity": 180,
-          "ticketsSold": 25,
+          "ticketsSold": 27,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -294,7 +294,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-27T12:29:18.265798",
+    "scraped_at": "2026-12-28T15:19:53.259319",
     "source": "biorio",
     "tmdb": {
       "id": 34070,
@@ -343,7 +343,7 @@
           "date": "2027-01-25",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 16,
+          "ticketsSold": 17,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -400,7 +400,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-27T12:29:21.820552",
+    "scraped_at": "2026-12-28T15:19:57.047836",
     "source": "biorio"
   },
   {
@@ -451,15 +451,15 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-27T12:29:26.376608",
+    "scraped_at": "2026-12-28T15:20:01.720391",
     "source": "biorio",
     "tmdb": {
       "id": 2767,
       "title": "The Lovers on the Bridge",
       "overview": "Set against Paris' oldest bridge, the Pont Neuf, while it was closed for repairs, this film is a love story between two young vagrants: Alex, a would be circus performer addicted to alcohol and sedatives and Michele, a painter driven to a life on the streets because of a failed relationship and an affliction which is slowly turning her blind.",
       "release_date": "1991-10-16",
-      "rating": 7.419,
-      "vote_count": 412,
+      "rating": 7.426,
+      "vote_count": 414,
       "genres": [
         "Drama",
         "Romance"
@@ -500,7 +500,7 @@
           "date": "2027-02-15",
           "time": "18:00",
           "capacity": 180,
-          "ticketsSold": 18,
+          "ticketsSold": 21,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -523,15 +523,15 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-27T12:29:29.661353",
+    "scraped_at": "2026-12-28T15:20:04.917274",
     "source": "biorio",
     "tmdb": {
       "id": 4977,
       "title": "Paprika",
       "overview": "Dr. Atsuko Chiba is a research psychologist who uses a device called the DC Mini to enter her patients' dreams, wherein she adopts the alter-ego \"Paprika\". When the device is stolen, she must stop rogue elements from merging the dream and waking worlds.",
       "release_date": "2006-10-01",
-      "rating": 7.813,
-      "vote_count": 3148,
+      "rating": 7.814,
+      "vote_count": 3154,
       "genres": [
         "Animation",
         "Science Fiction",
