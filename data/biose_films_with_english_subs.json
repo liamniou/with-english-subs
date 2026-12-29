@@ -28,15 +28,15 @@
       "Reflexen"
     ],
     "data_source": "Reflexen",
-    "scraped_at": "2026-12-28T15:20:15.174551+00:00",
+    "scraped_at": "2026-12-29T14:23:04.568924+00:00",
     "source": "biose",
     "tmdb": {
       "id": 1476614,
       "title": "All of a Sudden",
       "overview": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
       "release_date": "2026-06-19",
-      "rating": 7.9,
-      "vote_count": 116,
+      "rating": 7.881,
+      "vote_count": 118,
       "genres": [
         "Drama"
       ],
@@ -79,15 +79,15 @@
       "Reflexen"
     ],
     "data_source": "Reflexen",
-    "scraped_at": "2026-12-28T15:20:15.174618+00:00",
+    "scraped_at": "2026-12-29T14:23:04.568991+00:00",
     "source": "biose",
     "tmdb": {
       "id": 848700,
       "title": "Minotaur",
       "overview": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
       "release_date": "2026-10-14",
-      "rating": 7.4,
-      "vote_count": 82,
+      "rating": 7.381,
+      "vote_count": 84,
       "genres": [
         "Drama",
         "Crime",
@@ -101,57 +101,6 @@
       "runtime": 142,
       "budget": 7500000,
       "revenue": 386999
-    }
-  },
-  {
-    "film_id": "arsta-folkets-hus-50726",
-    "url": "https://bio.se/biografer/arsta-folkets-hus/film/50726/den-alskade",
-    "title": "Den älskade",
-    "director": "",
-    "duration": "135 min",
-    "language": "Spanska",
-    "genre": "Drama",
-    "description": "Betyg 5 ” SUVERÄN FILM…SKÅDESPELARGULD!”, P1 Kulturnytt, Emma Engström\nVissa historier går inte att regissera.\nDen legendariske filmregissören Esteban Martínez är lika omtalad för sina filmer som för ett förflutet präglat av våld och utsvävningar. När han erbjuder sin dotter Emilia en roll i sin nya film, under förevändningen att hjälpa hennes stagnerade skådespelarkarriär, tvingas de åter närma sig varandra efter många år utan kontakt. Men att leva så nära varandra under inspelningen väcker inte bara gamla känslor till liv - det river också upp sår som aldrig riktigt har läkt.\nDen hyllade regissören Rodrigo Sorogoyen återvänder med ett intensivt och känsloladdat familjedrama med Oscarbelönade Javier Bardem i huvudrollen.",
-    "poster_url": "https://wp3-prod-bucket.s3.eu-central-1.amazonaws.com/app/uploads/2026/12/18130026/fkb-asset-1000032306-poster-d042c614.jpg",
-    "showtimes": [
-      {
-        "datetime": "2026-12-28T18:00:00",
-        "display_text": "Monday 28 December 2026 at 18:00",
-        "time": "18:00",
-        "date_section": "28.12",
-        "ticket_url": "https://bio.se/bokning/cinemaId/2230/sessionId/525",
-        "hall": "Salongen",
-        "audio_language": "Spanska",
-        "subtitle_language": "EN",
-        "normalized_datetime": "2026-12-28T18:00:00",
-        "normalized_date": "28.12",
-        "normalized_time": "18:00"
-      }
-    ],
-    "cinemas": [
-      "Årsta Folkets Hus"
-    ],
-    "data_source": "Årsta Folkets Hus",
-    "scraped_at": "2026-12-28T15:20:16.903299+00:00",
-    "source": "biose",
-    "tmdb": {
-      "id": 1074074,
-      "title": "The Beloved",
-      "overview": "Acclaimed film director Esteban Martínez is a legend both for his films and for his past marked by violence and excess. For his latest project, he offers his daughter Emilia a role under the pretext of helping her with her stalled acting career. Living together on set will foster a closeness they haven’t shared for years, but it will also reopen old wounds that never healed.",
-      "release_date": "2026-05-16",
-      "rating": 7.085,
-      "vote_count": 158,
-      "genres": [
-        "Drama"
-      ],
-      "poster_path": "/whk02IOeEHz8KCYZGm3fF92zg0v.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/whk02IOeEHz8KCYZGm3fF92zg0v.jpg",
-      "backdrop_path": "/cOVksdufHNF6OHuH7D3yBSxSBbL.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/cOVksdufHNF6OHuH7D3yBSxSBbL.jpg",
-      "imdb_id": "tt33451014",
-      "runtime": 136,
-      "budget": 0,
-      "revenue": 0
     }
   },
   {
@@ -196,15 +145,15 @@
       "Årsta Folkets Hus"
     ],
     "data_source": "Årsta Folkets Hus",
-    "scraped_at": "2026-12-28T15:20:16.903393+00:00",
+    "scraped_at": "2026-12-29T14:23:06.258503+00:00",
     "source": "biose",
     "tmdb": {
       "id": 1476614,
       "title": "All of a Sudden",
       "overview": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
       "release_date": "2026-06-19",
-      "rating": 7.9,
-      "vote_count": 116,
+      "rating": 7.881,
+      "vote_count": 118,
       "genres": [
         "Drama"
       ],
