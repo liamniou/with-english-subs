@@ -6,41 +6,6 @@
     "director": "Denis Villeneuve",
     "showtimes": [
       {
-        "datetime": "2026-12-30T19:30:00.000Z",
-        "display_text": "Wednesday December 30, 2026 at 19:30",
-        "movie_id": "5847",
-        "cinema_id": "10",
-        "booking_url": "https://www.biorio.se/sv/boka/3218",
-        "api_data": {
-          "id": 3218,
-          "movieId": 5847,
-          "screenId": 1,
-          "screen": {
-            "id": 1,
-            "name": "Salong 1",
-            "capacity": 180
-          },
-          "startTime": "2026-12-30T19:30:00.000Z",
-          "endTime": "2026-12-30T21:55:00.000Z",
-          "date": "2026-12-30",
-          "time": "20:30",
-          "capacity": 180,
-          "ticketsSold": 72,
-          "status": "on_sale",
-          "is3D": false,
-          "isImax": false,
-          "membersOnly": false,
-          "excludeFromMemberBenefits": false,
-          "tags": [],
-          "basePrice": 150,
-          "onlineAvailableFrom": null,
-          "campaignFreeTicket": false
-        },
-        "normalized_datetime": "2026-12-30T19:30:00",
-        "normalized_date": "30.12",
-        "normalized_time": "19:30"
-      },
-      {
         "datetime": "2027-01-02T14:30:00.000Z",
         "display_text": "Saturday January 02, 2027 at 14:30",
         "movie_id": "5847",
@@ -60,7 +25,7 @@
           "date": "2027-01-02",
           "time": "15:30",
           "capacity": 180,
-          "ticketsSold": 45,
+          "ticketsSold": 56,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -95,7 +60,7 @@
           "date": "2027-01-06",
           "time": "10:30",
           "capacity": 180,
-          "ticketsSold": 26,
+          "ticketsSold": 32,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -187,15 +152,15 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-30T13:30:26.342036",
+    "scraped_at": "2026-12-31T13:45:31.049952",
     "source": "biorio",
     "tmdb": {
       "id": 1170608,
       "title": "Dune: Part Three",
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "release_date": "2026-12-15",
-      "rating": 7.406,
-      "vote_count": 1020,
+      "rating": 7.409,
+      "vote_count": 1084,
       "genres": [
         "Science Fiction",
         "Drama",
@@ -208,7 +173,7 @@
       "imdb_id": "tt31378509",
       "runtime": 151,
       "budget": 250000000,
-      "revenue": 348772876
+      "revenue": 356673000
     }
   },
   {
@@ -256,15 +221,15 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-30T13:30:41.588751",
+    "scraped_at": "2026-12-31T13:45:45.430872",
     "source": "biorio",
     "tmdb": {
       "id": 34070,
       "title": "Songs from the Second Floor",
       "overview": "A monumental traffic jam serves as the backdrop for the lives of the inhabitants of a Swedish city.",
       "release_date": "2000-10-06",
-      "rating": 7.0,
-      "vote_count": 340,
+      "rating": 7.028,
+      "vote_count": 341,
       "genres": [
         "Drama",
         "Comedy"
@@ -362,7 +327,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-30T13:30:45.598827",
+    "scraped_at": "2026-12-31T13:45:49.552287",
     "source": "biorio"
   },
   {
@@ -413,14 +378,14 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-30T13:30:50.791935",
+    "scraped_at": "2026-12-31T13:45:54.559627",
     "source": "biorio",
     "tmdb": {
       "id": 2767,
       "title": "The Lovers on the Bridge",
       "overview": "Set against Paris' oldest bridge, the Pont Neuf, while it was closed for repairs, this film is a love story between two young vagrants: Alex, a would be circus performer addicted to alcohol and sedatives and Michele, a painter driven to a life on the streets because of a failed relationship and an affliction which is slowly turning her blind.",
       "release_date": "1991-10-16",
-      "rating": 7.426,
+      "rating": 7.4,
       "vote_count": 414,
       "genres": [
         "Drama",
@@ -485,7 +450,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2026-12-30T13:30:54.201815",
+    "scraped_at": "2026-12-31T13:45:57.720374",
     "source": "biorio",
     "tmdb": {
       "id": 4977,
@@ -493,7 +458,7 @@
       "overview": "Dr. Atsuko Chiba is a research psychologist who uses a device called the DC Mini to enter her patients' dreams, wherein she adopts the alter-ego \"Paprika\". When the device is stolen, she must stop rogue elements from merging the dream and waking worlds.",
       "release_date": "2006-10-01",
       "rating": 7.813,
-      "vote_count": 3158,
+      "vote_count": 3159,
       "genres": [
         "Animation",
         "Science Fiction",

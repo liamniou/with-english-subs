@@ -22,7 +22,7 @@
     "cinemas": [
       "Zita Folkets Bio Stockholm"
     ],
-    "scraped_at": "2026-12-30T13:42:09.811957+00:00",
+    "scraped_at": "2026-12-31T13:55:28.612827+00:00",
     "source": "zita",
     "tmdb": {
       "id": 4946,
@@ -41,51 +41,6 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w1280/wZ2VyKzicIigva0yvBYB3D07P01.jpg",
       "imdb_id": "tt0064816",
       "runtime": 123,
-      "budget": 0,
-      "revenue": 0
-    }
-  },
-  {
-    "film_id": "den-sjunde-kontinenten",
-    "url": "https://zita.se/den-sjunde-kontinenten",
-    "title": "Den sjunde kontinenten",
-    "director": "",
-    "genre": "Der siebente KontinentÖsterrrike19891 jan 1989107 minDrama, thrillerFrån 15 årFolkets Bio StockholmTyskaEngelska",
-    "duration": "",
-    "showtimes": [
-      {
-        "datetime": "",
-        "display_text": "20:00",
-        "time": "20:00",
-        "date": "",
-        "cinema": "(Zita 1)",
-        "source_url": "https://zita.se/pages/ajax-screenings.php?id=6144",
-        "normalized_datetime": "2026-12-30T20:00:00",
-        "normalized_date": "30.12",
-        "normalized_time": "20:00"
-      }
-    ],
-    "cinemas": [
-      "Zita Folkets Bio Stockholm"
-    ],
-    "scraped_at": "2026-12-30T13:42:13.035743+00:00",
-    "source": "zita",
-    "tmdb": {
-      "id": 32761,
-      "title": "The Seventh Continent",
-      "overview": "Chronicles three years of a middle-class family seemingly caught up in their daily routines, troubled only by minor incidents. Behind their apparent calm and repetitive existence, however, they're planning something much more sinister.",
-      "release_date": "1989-10-20",
-      "rating": 7.5,
-      "vote_count": 387,
-      "genres": [
-        "Drama"
-      ],
-      "poster_path": "/hPwtcwwmOnW7Mqr1s170LHxa74A.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/hPwtcwwmOnW7Mqr1s170LHxa74A.jpg",
-      "backdrop_path": "/aI4PZbPUeuOc91OCi7TmjFza5Rk.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/aI4PZbPUeuOc91OCi7TmjFza5Rk.jpg",
-      "imdb_id": "tt0098327",
-      "runtime": 107,
       "budget": 0,
       "revenue": 0
     }

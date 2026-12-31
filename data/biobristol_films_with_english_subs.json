@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "film_id": "den-lskade",
+    "url": "https://www.biobristol.se/f/den-lskade/576",
+    "title": "Den älskade",
+    "director": "Rodrigo Sorogoyen",
+    "duration": "135 min",
+    "language": "Spanska",
+    "description": "Den hyllade regissören Rodrigo Sorogoyen återvänder med ett intensivt och känsloladdat familjedrama med Oscarbelönade Javier Bardem i huvudrollen.\n\nDen legendariske filmregissören Esteban Martínez är lika omtalad för sina filmer som för ett förflutet präglat av våld och utsvävningar. När han erbjuder sin dotter Emilia en roll i sin nya film, under förevändningen att hjälpa hennes stagnerade skådespelarkarriär, tvingas de åter närma sig varandra efter många år utan kontakt. Men att leva så nära varandra under inspelningen väcker inte bara gamla känslor till liv - det river också upp sår som aldrig riktigt har läkt.",
+    "poster_url": "https://marscode.s3.eu-north-1.amazonaws.com/assets/img/1792318036386",
+    "showtimes": [
+      {
+        "datetime": "2027-01-03T15:00:00",
+        "display_text": "Sunday 3 January 2027 at 15:00",
+        "time": "15:00",
+        "date_section": "03.01",
+        "ticket_url": "https://www.biobristol.se/checkout?showId=6b350d18c3b767b010f3d631",
+        "show_id": "6b350d18c3b767b010f3d631",
+        "hall": "Bristol",
+        "audio_language": "",
+        "subtitle_language": "EN",
+        "normalized_datetime": "2027-01-03T15:00:00",
+        "normalized_date": "03.01.2027",
+        "normalized_time": "15:00"
+      }
+    ],
+    "cinemas": [
+      "Bio Bristol"
+    ],
+    "scraped_at": "2026-12-31T13:45:25.306513+00:00",
+    "source": "biobristol",
+    "tmdb": {
+      "id": 1074074,
+      "title": "The Beloved",
+      "overview": "Acclaimed film director Esteban Martínez is a legend both for his films and for his past marked by violence and excess. For his latest project, he offers his daughter Emilia a role under the pretext of helping her with her stalled acting career. Living together on set will foster a closeness they haven’t shared for years, but it will also reopen old wounds that never healed.",
+      "release_date": "2026-05-16",
+      "rating": 7.106,
+      "vote_count": 165,
+      "genres": [
+        "Drama"
+      ],
+      "poster_path": "/whk02IOeEHz8KCYZGm3fF92zg0v.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/whk02IOeEHz8KCYZGm3fF92zg0v.jpg",
+      "backdrop_path": "/cOVksdufHNF6OHuH7D3yBSxSBbL.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/cOVksdufHNF6OHuH7D3yBSxSBbL.jpg",
+      "imdb_id": "tt33451014",
+      "runtime": 136,
+      "budget": 0,
+      "revenue": 0
+    }
+  }
+]
