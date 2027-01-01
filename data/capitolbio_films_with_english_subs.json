@@ -20,14 +20,14 @@
         "audio_language": "EN",
         "subtitle_language": "EN",
         "normalized_datetime": "2027-01-03T14:00:00",
-        "normalized_date": "03.01.2027",
+        "normalized_date": "03.01",
         "normalized_time": "14:00"
       }
     ],
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2026-12-31T13:46:18.347161+00:00",
+    "scraped_at": "2027-01-01T14:20:13.438817+00:00",
     "source": "capitolbio"
   },
   {
@@ -51,14 +51,14 @@
         "audio_language": "EN",
         "subtitle_language": "EN",
         "normalized_datetime": "2027-01-04T14:00:00",
-        "normalized_date": "04.01.2027",
+        "normalized_date": "04.01",
         "normalized_time": "14:00"
       }
     ],
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2026-12-31T13:46:18.347210+00:00",
+    "scraped_at": "2027-01-01T14:20:13.438859+00:00",
     "source": "capitolbio"
   },
   {
@@ -82,22 +82,22 @@
         "audio_language": "EN",
         "subtitle_language": "EN",
         "normalized_datetime": "2027-01-11T18:10:00",
-        "normalized_date": "11.01.2027",
+        "normalized_date": "11.01",
         "normalized_time": "18:10"
       }
     ],
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2026-12-31T13:46:18.347224+00:00",
+    "scraped_at": "2027-01-01T14:20:13.438876+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 316029,
       "title": "The Greatest Showman",
       "overview": "The story of American showman P.T. Barnum, founder of the circus that became the famous traveling Ringling Bros. and Barnum & Bailey Circus.",
       "release_date": "2017-12-20",
-      "rating": 7.844,
-      "vote_count": 10436,
+      "rating": 7.843,
+      "vote_count": 10438,
       "genres": [
         "Drama"
       ],
@@ -132,22 +132,22 @@
         "audio_language": "EN",
         "subtitle_language": "EN",
         "normalized_datetime": "2027-01-13T17:45:00",
-        "normalized_date": "13.01.2027",
+        "normalized_date": "13.01",
         "normalized_time": "17:45"
       }
     ],
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2026-12-31T13:46:18.347242+00:00",
+    "scraped_at": "2027-01-01T14:20:13.438902+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 5143,
       "title": "Hannah and Her Sisters",
       "overview": "Between two Thanksgivings, Hannah's husband falls in love with her sister Lee, while her hypochondriac ex-husband rekindles his relationship with her sister Holly.",
       "release_date": "1986-02-07",
-      "rating": 7.447,
-      "vote_count": 1246,
+      "rating": 7.449,
+      "vote_count": 1247,
       "genres": [
         "Comedy",
         "Drama"
@@ -183,22 +183,22 @@
         "audio_language": "EN",
         "subtitle_language": "EN",
         "normalized_datetime": "2027-01-18T17:45:00",
-        "normalized_date": "18.01.2027",
+        "normalized_date": "18.01",
         "normalized_time": "17:45"
       }
     ],
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2026-12-31T13:46:18.347256+00:00",
+    "scraped_at": "2027-01-01T14:20:13.438918+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 303,
       "title": "Notorious",
       "overview": "In order to help bring Nazis to justice, U.S. government agent T.R. Devlin recruits Alicia Huberman, the American daughter of a convicted German war criminal, as a spy. As they begin to fall for one another, Alicia is instructed to win the affections of Alexander Sebastian, a Nazi hiding out in Brazil. When Sebastian becomes serious about his relationship with Alicia, the stakes get higher, and Devlin must watch her slip further undercover.",
       "release_date": "1946-08-21",
-      "rating": 7.7,
-      "vote_count": 1858,
+      "rating": 7.712,
+      "vote_count": 1860,
       "genres": [
         "Drama",
         "Romance",
@@ -235,22 +235,22 @@
         "audio_language": "FR",
         "subtitle_language": "EN",
         "normalized_datetime": "2027-01-20T17:50:00",
-        "normalized_date": "20.01.2027",
+        "normalized_date": "20.01",
         "normalized_time": "17:50"
       }
     ],
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2026-12-31T13:46:18.347270+00:00",
+    "scraped_at": "2027-01-01T14:20:13.438933+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 1507696,
       "title": "Apocalypse Z: New World",
       "overview": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
       "release_date": "2026-10-09",
-      "rating": 6.142,
-      "vote_count": 310,
+      "rating": 6.129,
+      "vote_count": 311,
       "genres": [
         "Action",
         "Thriller",
@@ -287,22 +287,22 @@
         "audio_language": "EN",
         "subtitle_language": "EN",
         "normalized_datetime": "2027-01-25T18:10:00",
-        "normalized_date": "25.01.2027",
+        "normalized_date": "25.01",
         "normalized_time": "18:10"
       }
     ],
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2026-12-31T13:46:18.347283+00:00",
+    "scraped_at": "2027-01-01T14:20:13.438947+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 10654,
       "title": "Hair",
       "overview": "Upon receiving his draft notice and leaving his family ranch in Oklahoma, Claude heads to New York and befriends a tribe of long-haired hippies on his way to boot camp.",
       "release_date": "1979-03-15",
-      "rating": 7.26,
-      "vote_count": 797,
+      "rating": 7.258,
+      "vote_count": 798,
       "genres": [
         "Music",
         "Drama",
@@ -339,14 +339,14 @@
         "audio_language": "EN",
         "subtitle_language": "EN",
         "normalized_datetime": "2027-02-01T18:05:00",
-        "normalized_date": "01.02.2027",
+        "normalized_date": "01.02",
         "normalized_time": "18:05"
       }
     ],
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2026-12-31T13:46:18.347299+00:00",
+    "scraped_at": "2027-01-01T14:20:13.438964+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 796,
@@ -354,7 +354,7 @@
       "overview": "Slaking a thirst for dangerous games, Kathryn challenges her stepbrother, Sebastian, to deflower their headmaster's daughter before the summer ends. If he succeeds, the prize is the chance to bed Kathryn. But if he loses, Kathryn will claim his most prized possession.",
       "release_date": "1999-03-05",
       "rating": 6.867,
-      "vote_count": 3859,
+      "vote_count": 3861,
       "genres": [
         "Drama",
         "Romance"
@@ -390,14 +390,14 @@
         "audio_language": "EN",
         "subtitle_language": "EN",
         "normalized_datetime": "2027-02-07T14:00:00",
-        "normalized_date": "07.02.2027",
+        "normalized_date": "07.02",
         "normalized_time": "14:00"
       }
     ],
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2026-12-31T13:46:18.347315+00:00",
+    "scraped_at": "2027-01-01T14:20:13.438984+00:00",
     "source": "capitolbio"
   },
   {
@@ -421,21 +421,21 @@
         "audio_language": "EN",
         "subtitle_language": "EN",
         "normalized_datetime": "2027-02-10T18:00:00",
-        "normalized_date": "10.02.2027",
+        "normalized_date": "10.02",
         "normalized_time": "18:00"
       }
     ],
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2026-12-31T13:46:18.347329+00:00",
+    "scraped_at": "2027-01-01T14:20:13.438999+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 1052,
       "title": "Blow-Up",
       "overview": "A successful mod photographer in London whose world is bounded by fashion, pop music, marijuana, and easy sex, feels his life is boring and despairing. But in the course of a single day he unknowingly captures a death on film.",
       "release_date": "1966-12-18",
-      "rating": 7.282,
+      "rating": 7.3,
       "vote_count": 1468,
       "genres": [
         "Drama",
@@ -473,14 +473,14 @@
         "audio_language": "EN",
         "subtitle_language": "EN",
         "normalized_datetime": "2027-02-14T10:30:00",
-        "normalized_date": "14.02.2027",
+        "normalized_date": "14.02",
         "normalized_time": "10:30"
       }
     ],
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2026-12-31T13:46:18.347341+00:00",
+    "scraped_at": "2027-01-01T14:20:13.439013+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 2039,

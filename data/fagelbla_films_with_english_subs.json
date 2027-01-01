@@ -15,22 +15,22 @@
         "ticket_url": "https://biofagelbla.se/movie/breakfast-at-tiffanys/?showtime=61320",
         "showtime_id": "61320",
         "normalized_datetime": "2027-01-02T10:30:00",
-        "normalized_date": "02.01.2027",
+        "normalized_date": "02.01",
         "normalized_time": "10:30"
       }
     ],
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-31T13:54:37.322429+00:00",
+    "scraped_at": "2027-01-01T14:27:19.173540+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 164,
       "title": "Breakfast at Tiffany's",
       "overview": "Holly Golightly is an eccentric New York City playgirl determined to marry a Brazilian millionaire. But when young writer Paul Varjak moves into her apartment building, her past threatens to get in their way.",
       "release_date": "1961-10-06",
-      "rating": 7.604,
-      "vote_count": 4685,
+      "rating": 7.6,
+      "vote_count": 4686,
       "genres": [
         "Comedy",
         "Romance",
@@ -62,22 +62,22 @@
         "ticket_url": "https://biofagelbla.se/movie/dune-part-three/?showtime=62380",
         "showtime_id": "62380",
         "normalized_datetime": "2027-01-03T19:30:00",
-        "normalized_date": "03.01.2027",
+        "normalized_date": "03.01",
         "normalized_time": "19:30"
       }
     ],
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-31T13:54:37.322666+00:00",
+    "scraped_at": "2027-01-01T14:27:19.173776+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
       "title": "Dune: Part Three",
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "release_date": "2026-12-15",
-      "rating": 7.409,
-      "vote_count": 1084,
+      "rating": 7.407,
+      "vote_count": 1119,
       "genres": [
         "Science Fiction",
         "Drama",
@@ -85,12 +85,12 @@
       ],
       "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "backdrop_path": "/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
       "imdb_id": "tt31378509",
       "runtime": 151,
       "budget": 250000000,
-      "revenue": 356673000
+      "revenue": 373773000
     }
   },
   {
@@ -109,22 +109,22 @@
         "ticket_url": "https://biofagelbla.se/movie/dune-part-three/?showtime=62638",
         "showtime_id": "62638",
         "normalized_datetime": "2027-01-05T20:30:00",
-        "normalized_date": "05.01.2027",
+        "normalized_date": "05.01",
         "normalized_time": "20:30"
       }
     ],
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-31T13:54:37.322855+00:00",
+    "scraped_at": "2027-01-01T14:27:19.173951+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
       "title": "Dune: Part Three",
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "release_date": "2026-12-15",
-      "rating": 7.409,
-      "vote_count": 1084,
+      "rating": 7.407,
+      "vote_count": 1119,
       "genres": [
         "Science Fiction",
         "Drama",
@@ -132,12 +132,12 @@
       ],
       "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "backdrop_path": "/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
       "imdb_id": "tt31378509",
       "runtime": 151,
       "budget": 250000000,
-      "revenue": 356673000
+      "revenue": 373773000
     }
   },
   {
@@ -156,22 +156,22 @@
         "ticket_url": "https://biofagelbla.se/movie/blade-runner/?showtime=62391",
         "showtime_id": "62391",
         "normalized_datetime": "2027-01-09T10:30:00",
-        "normalized_date": "09.01.2027",
+        "normalized_date": "09.01",
         "normalized_time": "10:30"
       }
     ],
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-31T13:54:37.323096+00:00",
+    "scraped_at": "2027-01-01T14:27:19.174225+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 78,
       "title": "Blade Runner",
       "overview": "In the smog-choked dystopian Los Angeles of 2019, blade runner Rick Deckard is called out of retirement to terminate a quartet of replicants who have escaped to Earth seeking their creator for a way to extend their short life spans.",
       "release_date": "1982-06-25",
-      "rating": 7.934,
-      "vote_count": 15927,
+      "rating": 7.935,
+      "vote_count": 15934,
       "genres": [
         "Science Fiction",
         "Drama",
@@ -203,22 +203,22 @@
         "ticket_url": "https://biofagelbla.se/movie/dune-part-three/?showtime=62658",
         "showtime_id": "62658",
         "normalized_datetime": "2027-01-09T20:30:00",
-        "normalized_date": "09.01.2027",
+        "normalized_date": "09.01",
         "normalized_time": "20:30"
       }
     ],
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-31T13:54:37.323194+00:00",
+    "scraped_at": "2027-01-01T14:27:19.174352+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 1170608,
       "title": "Dune: Part Three",
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "release_date": "2026-12-15",
-      "rating": 7.409,
-      "vote_count": 1084,
+      "rating": 7.407,
+      "vote_count": 1119,
       "genres": [
         "Science Fiction",
         "Drama",
@@ -226,12 +226,12 @@
       ],
       "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "backdrop_path": "/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
       "imdb_id": "tt31378509",
       "runtime": 151,
       "budget": 250000000,
-      "revenue": 356673000
+      "revenue": 373773000
     }
   },
   {
@@ -250,14 +250,14 @@
         "ticket_url": "https://biofagelbla.se/movie/skammen/?showtime=62389",
         "showtime_id": "62389",
         "normalized_datetime": "2027-01-11T17:45:00",
-        "normalized_date": "11.01.2027",
+        "normalized_date": "11.01",
         "normalized_time": "17:45"
       }
     ],
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-31T13:54:37.323323+00:00",
+    "scraped_at": "2027-01-01T14:27:19.174534+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 26372,
@@ -296,22 +296,22 @@
         "ticket_url": "https://biofagelbla.se/movie/doctor-zhivago/?showtime=62255",
         "showtime_id": "62255",
         "normalized_datetime": "2027-01-16T13:00:00",
-        "normalized_date": "16.01.2027",
+        "normalized_date": "16.01",
         "normalized_time": "13:00"
       }
     ],
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-31T13:54:37.323469+00:00",
+    "scraped_at": "2027-01-01T14:27:19.174739+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 907,
       "title": "Doctor Zhivago",
       "overview": "The life of a Russian physician and poet who, although married to another, falls in love with a political activist's wife and experiences hardship during World War I and then the October Revolution.",
       "release_date": "1965-12-22",
-      "rating": 7.557,
-      "vote_count": 1359,
+      "rating": 7.6,
+      "vote_count": 1360,
       "genres": [
         "Drama",
         "Romance",
@@ -343,22 +343,22 @@
         "ticket_url": "https://biofagelbla.se/movie/breakfast-at-tiffanys/?showtime=61864",
         "showtime_id": "61864",
         "normalized_datetime": "2027-01-30T10:30:00",
-        "normalized_date": "30.01.2027",
+        "normalized_date": "30.01",
         "normalized_time": "10:30"
       }
     ],
     "cinemas": [
       "Bio Fågel Blå Stockholm"
     ],
-    "scraped_at": "2026-12-31T13:54:37.323687+00:00",
+    "scraped_at": "2027-01-01T14:27:19.175051+00:00",
     "source": "fagelbla",
     "tmdb": {
       "id": 164,
       "title": "Breakfast at Tiffany's",
       "overview": "Holly Golightly is an eccentric New York City playgirl determined to marry a Brazilian millionaire. But when young writer Paul Varjak moves into her apartment building, her past threatens to get in their way.",
       "release_date": "1961-10-06",
-      "rating": 7.604,
-      "vote_count": 4685,
+      "rating": 7.6,
+      "vote_count": 4686,
       "genres": [
         "Comedy",
         "Romance",

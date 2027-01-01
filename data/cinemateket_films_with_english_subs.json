@@ -8,7 +8,7 @@
       {
         "datetime": "",
         "display_text": "lör 16/1 kl. 16:00",
-        "normalized_datetime": "2026-01-16T16:00:00",
+        "normalized_datetime": "2027-01-16T16:00:00",
         "normalized_date": "16.01",
         "normalized_time": "16:00"
       }
@@ -16,7 +16,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:46:46.892428",
+    "scraped_at": "2027-01-01T14:20:27.116500",
     "tmdb": {
       "id": 32720,
       "title": "Hail Mary",
@@ -46,7 +46,7 @@
       {
         "datetime": "",
         "display_text": "mån 18/1 kl. 18:00",
-        "normalized_datetime": "2026-01-18T18:00:00",
+        "normalized_datetime": "2027-01-18T18:00:00",
         "normalized_date": "18.01",
         "normalized_time": "18:00"
       }
@@ -54,7 +54,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-31T13:46:59.504831",
+    "scraped_at": "2027-01-01T14:20:38.263983",
     "tmdb": {
       "id": 208198,
       "title": "Moses and Aaron",
@@ -84,7 +84,7 @@
       {
         "datetime": "",
         "display_text": "ons 20/1 kl. 18:00",
-        "normalized_datetime": "2026-01-20T18:00:00",
+        "normalized_datetime": "2027-01-20T18:00:00",
         "normalized_date": "20.01",
         "normalized_time": "18:00"
       }
@@ -92,7 +92,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:47:05.644327"
+    "scraped_at": "2027-01-01T14:20:43.306328"
   },
   {
     "film_id": "14206",
@@ -103,7 +103,7 @@
       {
         "datetime": "",
         "display_text": "tor 21/1 kl. 18:00",
-        "normalized_datetime": "2026-01-21T18:00:00",
+        "normalized_datetime": "2027-01-21T18:00:00",
         "normalized_date": "21.01",
         "normalized_time": "18:00"
       }
@@ -111,7 +111,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:47:09.587638",
+    "scraped_at": "2027-01-01T14:20:46.720910",
     "tmdb": {
       "id": 86303,
       "title": "The Golden Thread",
@@ -141,7 +141,7 @@
       {
         "datetime": "",
         "display_text": "lör 23/1 kl. 14:00",
-        "normalized_datetime": "2026-01-23T14:00:00",
+        "normalized_datetime": "2027-01-23T14:00:00",
         "normalized_date": "23.01",
         "normalized_time": "14:00"
       }
@@ -149,7 +149,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:47:15.817534",
+    "scraped_at": "2027-01-01T14:20:51.890125",
     "tmdb": {
       "id": 104748,
       "title": "The Dybbuk",
@@ -181,7 +181,7 @@
       {
         "datetime": "",
         "display_text": "lör 23/1 kl. 18:30",
-        "normalized_datetime": "2026-01-23T18:30:00",
+        "normalized_datetime": "2027-01-23T18:30:00",
         "normalized_date": "23.01",
         "normalized_time": "18:30"
       }
@@ -189,14 +189,14 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:47:21.914659",
+    "scraped_at": "2027-01-01T14:20:57.299097",
     "tmdb": {
       "id": 615,
       "title": "The Passion of the Christ",
       "overview": "A graphic portrayal of the last twelve hours of Jesus of Nazareth's life.",
       "release_date": "2004-02-25",
-      "rating": 7.534,
-      "vote_count": 5499,
+      "rating": 7.535,
+      "vote_count": 5500,
       "genres": [
         "Drama"
       ],
@@ -219,7 +219,7 @@
       {
         "datetime": "",
         "display_text": "mån 25/1 kl. 18:00",
-        "normalized_datetime": "2026-01-25T18:00:00",
+        "normalized_datetime": "2027-01-25T18:00:00",
         "normalized_date": "25.01",
         "normalized_time": "18:00"
       }
@@ -227,7 +227,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-31T13:47:30.272813",
+    "scraped_at": "2027-01-01T14:21:04.580852",
     "tmdb": {
       "id": 149727,
       "title": "The Plea",
@@ -257,7 +257,7 @@
       {
         "datetime": "",
         "display_text": "tor 28/1 kl. 18:00",
-        "normalized_datetime": "2026-01-28T18:00:00",
+        "normalized_datetime": "2027-01-28T18:00:00",
         "normalized_date": "28.01",
         "normalized_time": "18:00"
       }
@@ -265,7 +265,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:47:37.890206",
+    "scraped_at": "2027-01-01T14:21:11.406590",
     "tmdb": {
       "id": 70512,
       "title": "Dante's Inferno",
@@ -296,7 +296,7 @@
       {
         "datetime": "",
         "display_text": "sön 31/1 kl. 16:00",
-        "normalized_datetime": "2026-01-31T16:00:00",
+        "normalized_datetime": "2027-01-31T16:00:00",
         "normalized_date": "31.01",
         "normalized_time": "16:00"
       }
@@ -304,7 +304,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:47:52.309002",
+    "scraped_at": "2027-01-01T14:21:23.510736",
     "tmdb": {
       "id": 28422,
       "title": "Love Exposure",
@@ -337,7 +337,7 @@
       {
         "datetime": "",
         "display_text": "mån 1/2 kl. 18:00",
-        "normalized_datetime": "2026-02-01T18:00:00",
+        "normalized_datetime": "2027-02-01T18:00:00",
         "normalized_date": "01.02",
         "normalized_time": "18:00"
       }
@@ -345,7 +345,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-31T13:47:55.983430",
+    "scraped_at": "2027-01-01T14:21:27.047476",
     "tmdb": {
       "id": 150223,
       "title": "The Wishing Tree",
@@ -375,7 +375,7 @@
       {
         "datetime": "",
         "display_text": "tor 4/2 kl. 18:00",
-        "normalized_datetime": "2026-02-04T18:00:00",
+        "normalized_datetime": "2027-02-04T18:00:00",
         "normalized_date": "04.02",
         "normalized_time": "18:00"
       }
@@ -383,7 +383,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:48:04.175128",
+    "scraped_at": "2027-01-01T14:21:33.699865",
     "tmdb": {
       "id": 25904,
       "title": "Marketa Lazarová",
@@ -414,7 +414,7 @@
       {
         "datetime": "",
         "display_text": "lör 6/2 kl. 14:00",
-        "normalized_datetime": "2026-02-06T14:00:00",
+        "normalized_datetime": "2027-02-06T14:00:00",
         "normalized_date": "06.02",
         "normalized_time": "14:00"
       }
@@ -422,7 +422,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:48:09.762043"
+    "scraped_at": "2027-01-01T14:21:38.718255"
   },
   {
     "film_id": "3709",
@@ -433,7 +433,7 @@
       {
         "datetime": "",
         "display_text": "lör 6/2 kl. 16:00",
-        "normalized_datetime": "2026-02-06T16:00:00",
+        "normalized_datetime": "2027-02-06T16:00:00",
         "normalized_date": "06.02",
         "normalized_time": "16:00"
       }
@@ -441,7 +441,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:48:13.522032",
+    "scraped_at": "2027-01-01T14:21:41.971927",
     "tmdb": {
       "id": 35124,
       "title": "Nazarín",
@@ -471,7 +471,7 @@
       {
         "datetime": "",
         "display_text": "mån 8/2 kl. 18:00",
-        "normalized_datetime": "2026-02-08T18:00:00",
+        "normalized_datetime": "2027-02-08T18:00:00",
         "normalized_date": "08.02",
         "normalized_time": "18:00"
       }
@@ -479,7 +479,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-31T13:48:25.324746",
+    "scraped_at": "2027-01-01T14:21:52.752570",
     "tmdb": {
       "id": 96920,
       "title": "Repentance",
@@ -510,7 +510,7 @@
       {
         "datetime": "",
         "display_text": "tor 11/2 kl. 18:00",
-        "normalized_datetime": "2026-02-11T18:00:00",
+        "normalized_datetime": "2027-02-11T18:00:00",
         "normalized_date": "11.02",
         "normalized_time": "18:00"
       }
@@ -518,14 +518,14 @@
     "cinemas": [
       "S:ta Maria Magdalena kyrka"
     ],
-    "scraped_at": "2026-12-31T13:48:32.826951",
+    "scraped_at": "2027-01-01T14:21:59.381042",
     "tmdb": {
       "id": 10728,
       "title": "Faust",
       "overview": "Murnau’s epic adaptation of Goethe’s tragedy stands with Fritz Lang’s Metropolis among the supreme achievements of German silent cinema. Gösta Ekman plays the alchemist who, his faith shaken in a time of plague, is offered the gift of healing and eternal youth… in exchange for his soul.",
       "release_date": "1926-10-14",
-      "rating": 7.897,
-      "vote_count": 439,
+      "rating": 7.9,
+      "vote_count": 440,
       "genres": [
         "Fantasy",
         "Drama",
@@ -550,7 +550,7 @@
       {
         "datetime": "",
         "display_text": "lör 13/2 kl. 14:00",
-        "normalized_datetime": "2026-02-13T14:00:00",
+        "normalized_datetime": "2027-02-13T14:00:00",
         "normalized_date": "13.02",
         "normalized_time": "14:00"
       }
@@ -558,14 +558,14 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:48:38.269567",
+    "scraped_at": "2027-01-01T14:22:04.145684",
     "tmdb": {
       "id": 936075,
       "title": "Michael",
       "overview": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
       "release_date": "2026-04-22",
-      "rating": 8.502,
-      "vote_count": 5000,
+      "rating": 8.5,
+      "vote_count": 5008,
       "genres": [
         "Music",
         "Drama"
@@ -589,7 +589,7 @@
       {
         "datetime": "",
         "display_text": "lör 13/2 kl. 16:00",
-        "normalized_datetime": "2026-02-13T16:00:00",
+        "normalized_datetime": "2027-02-13T16:00:00",
         "normalized_date": "13.02",
         "normalized_time": "16:00"
       }
@@ -597,7 +597,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:48:41.794515",
+    "scraped_at": "2027-01-01T14:22:07.463901",
     "tmdb": {
       "id": 413708,
       "title": "Witchcraft Through the Ages",
@@ -629,7 +629,7 @@
       {
         "datetime": "",
         "display_text": "mån 15/2 kl. 18:00",
-        "normalized_datetime": "2026-02-15T18:00:00",
+        "normalized_datetime": "2027-02-15T18:00:00",
         "normalized_date": "15.02",
         "normalized_time": "18:00"
       }
@@ -637,14 +637,14 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-31T13:48:53.288968",
+    "scraped_at": "2027-01-01T14:22:17.275930",
     "tmdb": {
       "id": 18917,
       "title": "Alice",
       "overview": "A quiet young English girl named Alice finds herself in an alternate version of her own reality after chasing a white rabbit. She becomes surrounded by living inanimate objects and stuffed dead animals, and must find a way out of this nightmare - no matter how twisted or odd that way must be.",
       "release_date": "1988-08-03",
-      "rating": 7.4,
-      "vote_count": 387,
+      "rating": 7.393,
+      "vote_count": 388,
       "genres": [
         "Animation",
         "Fantasy",
@@ -669,7 +669,7 @@
       {
         "datetime": "",
         "display_text": "mån 22/2 kl. 18:00",
-        "normalized_datetime": "2026-02-22T18:00:00",
+        "normalized_datetime": "2027-02-22T18:00:00",
         "normalized_date": "22.02",
         "normalized_time": "18:00"
       }
@@ -677,7 +677,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-31T13:49:16.143299"
+    "scraped_at": "2027-01-01T14:22:37.882638"
   },
   {
     "film_id": "5607",
@@ -688,7 +688,7 @@
       {
         "datetime": "",
         "display_text": "lör 27/2 kl. 14:00",
-        "normalized_datetime": "2026-02-27T14:00:00",
+        "normalized_datetime": "2027-02-27T14:00:00",
         "normalized_date": "27.02",
         "normalized_time": "14:00"
       }
@@ -696,7 +696,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:49:27.563315"
+    "scraped_at": "2027-01-01T14:22:48.060206"
   },
   {
     "film_id": "10144",
@@ -707,7 +707,7 @@
       {
         "datetime": "",
         "display_text": "mån 1/3 kl. 18:00",
-        "normalized_datetime": "2026-03-01T18:00:00",
+        "normalized_datetime": "2027-03-01T18:00:00",
         "normalized_date": "01.03",
         "normalized_time": "18:00"
       }
@@ -715,7 +715,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-31T13:49:40.857317"
+    "scraped_at": "2027-01-01T14:22:59.950980"
   },
   {
     "film_id": "14174",
@@ -726,7 +726,7 @@
       {
         "datetime": "",
         "display_text": "tor 4/3 kl. 18:00",
-        "normalized_datetime": "2026-03-04T18:00:00",
+        "normalized_datetime": "2027-03-04T18:00:00",
         "normalized_date": "04.03",
         "normalized_time": "18:00"
       }
@@ -734,7 +734,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:49:48.493278",
+    "scraped_at": "2027-01-01T14:23:06.458990",
     "tmdb": {
       "id": 72490,
       "title": "Charisma",
@@ -766,7 +766,7 @@
       {
         "datetime": "",
         "display_text": "sön 7/3 kl. 18:00",
-        "normalized_datetime": "2026-03-07T18:00:00",
+        "normalized_datetime": "2027-03-07T18:00:00",
         "normalized_date": "07.03",
         "normalized_time": "18:00"
       }
@@ -774,7 +774,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:50:04.350127",
+    "scraped_at": "2027-01-01T14:23:21.809111",
     "tmdb": {
       "id": 197976,
       "title": "Himala",
@@ -804,7 +804,7 @@
       {
         "datetime": "",
         "display_text": "tor 11/3 kl. 18:00",
-        "normalized_datetime": "2026-03-11T18:00:00",
+        "normalized_datetime": "2027-03-11T18:00:00",
         "normalized_date": "11.03",
         "normalized_time": "18:00"
       }
@@ -812,14 +812,14 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:50:14.019141",
+    "scraped_at": "2027-01-01T14:23:30.623103",
     "tmdb": {
       "id": 30959,
       "title": "Kwaidan",
       "overview": "Taking its title from an archaic Japanese word meaning \"ghost story,\" this anthology adapts four folk tales. A penniless samurai marries for money with tragic results. A man stranded in a blizzard is saved by Yuki the Snow Maiden, but his rescue comes at a cost. Blind musician Hoichi is forced to perform for an audience of ghosts. An author relates the story of a samurai who sees another warrior's reflection in his teacup.",
       "release_date": "1965-01-06",
-      "rating": 7.7,
-      "vote_count": 506,
+      "rating": 7.743,
+      "vote_count": 508,
       "genres": [
         "Horror",
         "Fantasy",
@@ -844,7 +844,7 @@
       {
         "datetime": "",
         "display_text": "mån 15/3 kl. 18:00",
-        "normalized_datetime": "2026-03-15T18:00:00",
+        "normalized_datetime": "2027-03-15T18:00:00",
         "normalized_date": "15.03",
         "normalized_time": "18:00"
       }
@@ -852,14 +852,14 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-31T13:50:32.482981",
+    "scraped_at": "2027-01-01T14:23:47.895163",
     "tmdb": {
       "id": 8393,
       "title": "The Gods Must Be Crazy",
       "overview": "A Coca-Cola bottle dropped from an airplane raises havoc among a normally peaceful tribe of African bushmen who believe it to be a utensil of the gods.",
       "release_date": "1980-09-10",
       "rating": 7.292,
-      "vote_count": 1424,
+      "vote_count": 1425,
       "genres": [
         "Action",
         "Comedy"
@@ -883,7 +883,7 @@
       {
         "datetime": "",
         "display_text": "tis 16/3 kl. 18:00",
-        "normalized_datetime": "2026-03-16T18:00:00",
+        "normalized_datetime": "2027-03-16T18:00:00",
         "normalized_date": "16.03",
         "normalized_time": "18:00"
       }
@@ -891,7 +891,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:50:35.986890"
+    "scraped_at": "2027-01-01T14:23:51.102104"
   },
   {
     "film_id": "10145",
@@ -902,7 +902,7 @@
       {
         "datetime": "",
         "display_text": "mån 22/3 kl. 18:00",
-        "normalized_datetime": "2026-03-22T18:00:00",
+        "normalized_datetime": "2027-03-22T18:00:00",
         "normalized_date": "22.03",
         "normalized_time": "18:00"
       }
@@ -910,7 +910,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-31T13:50:58.366540"
+    "scraped_at": "2027-01-01T14:24:10.711346"
   },
   {
     "film_id": "14178",
@@ -921,7 +921,7 @@
       {
         "datetime": "",
         "display_text": "tis 23/3 kl. 18:00",
-        "normalized_datetime": "2026-03-23T18:00:00",
+        "normalized_datetime": "2027-03-23T18:00:00",
         "normalized_date": "23.03",
         "normalized_time": "18:00"
       }
@@ -929,7 +929,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:51:01.906581"
+    "scraped_at": "2027-01-01T14:24:14.147826"
   },
   {
     "film_id": "12924",
@@ -940,7 +940,7 @@
       {
         "datetime": "",
         "display_text": "tor 25/3 kl. 18:00",
-        "normalized_datetime": "2026-03-25T18:00:00",
+        "normalized_datetime": "2027-03-25T18:00:00",
         "normalized_date": "25.03",
         "normalized_time": "18:00"
       }
@@ -948,14 +948,14 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:51:07.663187",
+    "scraped_at": "2027-01-01T14:24:19.062605",
     "tmdb": {
       "id": 649,
       "title": "Belle de Jour",
       "overview": "Beautiful young housewife Séverine Serizy cannot reconcile her masochistic fantasies with her everyday life alongside dutiful husband Pierre. When her lovestruck friend Henri mentions a secretive high-class brothel run by Madame Anais, Séverine begins to work there during the day under the name Belle de Jour. But when one of her clients grows possessive, she must try to go back to her normal life.",
       "release_date": "1967-05-24",
-      "rating": 7.318,
-      "vote_count": 1081,
+      "rating": 7.317,
+      "vote_count": 1082,
       "genres": [
         "Drama",
         "Romance"
@@ -979,7 +979,7 @@
       {
         "datetime": "",
         "display_text": "sön 28/3 kl. 18:00",
-        "normalized_datetime": "2026-03-28T18:00:00",
+        "normalized_datetime": "2027-03-28T18:00:00",
         "normalized_date": "28.03",
         "normalized_time": "18:00"
       }
@@ -987,7 +987,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:51:25.928843",
+    "scraped_at": "2027-01-01T14:24:33.343219",
     "tmdb": {
       "id": 2010,
       "title": "The Mourning Forest",
@@ -1017,7 +1017,7 @@
       {
         "datetime": "",
         "display_text": "mån 29/3 kl. 18:00",
-        "normalized_datetime": "2026-03-29T18:00:00",
+        "normalized_datetime": "2027-03-29T18:00:00",
         "normalized_date": "29.03",
         "normalized_time": "18:00"
       }
@@ -1025,7 +1025,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-31T13:51:30.104286"
+    "scraped_at": "2027-01-01T14:24:36.724206"
   },
   {
     "film_id": "8670",
@@ -1036,7 +1036,7 @@
       {
         "datetime": "",
         "display_text": "sön 4/4 kl. 18:00",
-        "normalized_datetime": "2026-04-04T18:00:00",
+        "normalized_datetime": "2027-04-04T18:00:00",
         "normalized_date": "04.04",
         "normalized_time": "18:00"
       }
@@ -1044,7 +1044,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:51:53.307259",
+    "scraped_at": "2027-01-01T14:24:55.303315",
     "tmdb": {
       "id": 31026,
       "title": "Distant",
@@ -1074,7 +1074,7 @@
       {
         "datetime": "",
         "display_text": "mån 5/4 kl. 18:00",
-        "normalized_datetime": "2026-04-05T18:00:00",
+        "normalized_datetime": "2027-04-05T18:00:00",
         "normalized_date": "05.04",
         "normalized_time": "18:00"
       }
@@ -1082,7 +1082,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-31T13:51:57.236072",
+    "scraped_at": "2027-01-01T14:24:58.701374",
     "tmdb": {
       "id": 47244,
       "title": "The Captive",
@@ -1113,7 +1113,7 @@
       {
         "datetime": "",
         "display_text": "lör 10/4 kl. 16:30",
-        "normalized_datetime": "2026-04-10T16:30:00",
+        "normalized_datetime": "2027-04-10T16:30:00",
         "normalized_date": "10.04",
         "normalized_time": "16:30"
       }
@@ -1121,7 +1121,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:52:11.110308",
+    "scraped_at": "2027-01-01T14:25:10.466114",
     "tmdb": {
       "id": 129431,
       "title": "Maddened by His Absence",
@@ -1151,7 +1151,7 @@
       {
         "datetime": "",
         "display_text": "tis 13/4 kl. 18:00",
-        "normalized_datetime": "2026-04-13T18:00:00",
+        "normalized_datetime": "2027-04-13T18:00:00",
         "normalized_date": "13.04",
         "normalized_time": "18:00"
       }
@@ -1159,7 +1159,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:52:25.340566"
+    "scraped_at": "2027-01-01T14:25:22.413912"
   },
   {
     "film_id": "10025",
@@ -1170,7 +1170,7 @@
       {
         "datetime": "",
         "display_text": "ons 14/4 kl. 18:00",
-        "normalized_datetime": "2026-04-14T18:00:00",
+        "normalized_datetime": "2027-04-14T18:00:00",
         "normalized_date": "14.04",
         "normalized_time": "18:00"
       }
@@ -1178,7 +1178,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:52:28.897160",
+    "scraped_at": "2027-01-01T14:25:25.658042",
     "tmdb": {
       "id": 74879,
       "title": "Once Upon a Time in Anatolia",
@@ -1209,7 +1209,7 @@
       {
         "datetime": "",
         "display_text": "tor 15/4 kl. 18:00",
-        "normalized_datetime": "2026-04-15T18:00:00",
+        "normalized_datetime": "2027-04-15T18:00:00",
         "normalized_date": "15.04",
         "normalized_time": "18:00"
       }
@@ -1217,7 +1217,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:52:33.079446",
+    "scraped_at": "2027-01-01T14:25:28.734016",
     "tmdb": {
       "id": 1802,
       "title": "La Cérémonie",
@@ -1248,7 +1248,7 @@
       {
         "datetime": "",
         "display_text": "lör 17/4 kl. 14:00",
-        "normalized_datetime": "2026-04-17T14:00:00",
+        "normalized_datetime": "2027-04-17T14:00:00",
         "normalized_date": "17.04",
         "normalized_time": "14:00"
       }
@@ -1256,7 +1256,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:52:38.553220",
+    "scraped_at": "2027-01-01T14:25:33.414966",
     "tmdb": {
       "id": 35075,
       "title": "Leaves from Satan's Book",
@@ -1289,7 +1289,7 @@
       {
         "datetime": "",
         "display_text": "lör 17/4 kl. 17:00",
-        "normalized_datetime": "2026-04-17T17:00:00",
+        "normalized_datetime": "2027-04-17T17:00:00",
         "normalized_date": "17.04",
         "normalized_time": "17:00"
       }
@@ -1297,14 +1297,14 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:52:42.010787",
+    "scraped_at": "2027-01-01T14:25:36.223920",
     "tmdb": {
       "id": 35838,
       "title": "Tristana",
       "overview": "As a young woman, Tristana is orphaned and taken under the guardianship of Don Lope, a respected member of the community, who takes advantage of his innocent charge. When Tristana falls in love with artist Horacio, she must learn to be more assertive in order to achieve independence from her nefarious guardian, or her blossoming relationship with Horacio is doomed.",
       "release_date": "1970-03-29",
-      "rating": 7.2,
-      "vote_count": 294,
+      "rating": 7.192,
+      "vote_count": 295,
       "genres": [
         "Drama"
       ],
@@ -1327,7 +1327,7 @@
       {
         "datetime": "",
         "display_text": "mån 19/4 kl. 18:00",
-        "normalized_datetime": "2026-04-19T18:00:00",
+        "normalized_datetime": "2027-04-19T18:00:00",
         "normalized_date": "19.04",
         "normalized_time": "18:00"
       }
@@ -1335,7 +1335,7 @@
     "cinemas": [
       "Filmhuset - Bio Mauritz"
     ],
-    "scraped_at": "2026-12-31T13:52:53.258031",
+    "scraped_at": "2027-01-01T14:25:46.762101",
     "tmdb": {
       "id": 81302,
       "title": "Dernier maquis",
@@ -1365,7 +1365,7 @@
       {
         "datetime": "",
         "display_text": "tis 20/4 kl. 18:00",
-        "normalized_datetime": "2026-04-20T18:00:00",
+        "normalized_datetime": "2027-04-20T18:00:00",
         "normalized_date": "20.04",
         "normalized_time": "18:00"
       }
@@ -1373,7 +1373,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:52:56.789630"
+    "scraped_at": "2027-01-01T14:25:49.776694"
   },
   {
     "film_id": "10598",
@@ -1384,7 +1384,7 @@
       {
         "datetime": "",
         "display_text": "tor 22/4 kl. 18:00",
-        "normalized_datetime": "2026-04-22T18:00:00",
+        "normalized_datetime": "2027-04-22T18:00:00",
         "normalized_date": "22.04",
         "normalized_time": "18:00"
       }
@@ -1392,7 +1392,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:53:02.426621"
+    "scraped_at": "2027-01-01T14:25:54.817052"
   },
   {
     "film_id": "6038",
@@ -1403,7 +1403,7 @@
       {
         "datetime": "",
         "display_text": "lör 24/4 kl. 14:00",
-        "normalized_datetime": "2026-04-24T14:00:00",
+        "normalized_datetime": "2027-04-24T14:00:00",
         "normalized_date": "24.04",
         "normalized_time": "14:00"
       }
@@ -1411,7 +1411,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:53:08.102776"
+    "scraped_at": "2027-01-01T14:25:59.626497"
   },
   {
     "film_id": "188",
@@ -1422,7 +1422,7 @@
       {
         "datetime": "",
         "display_text": "lör 24/4 kl. 16:30",
-        "normalized_datetime": "2026-04-24T16:30:00",
+        "normalized_datetime": "2027-04-24T16:30:00",
         "normalized_date": "24.04",
         "normalized_time": "16:30"
       }
@@ -1430,7 +1430,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:53:11.540515",
+    "scraped_at": "2027-01-01T14:26:02.838779",
     "tmdb": {
       "id": 1427385,
       "title": "Amphitryon",
@@ -1458,7 +1458,7 @@
       {
         "datetime": "",
         "display_text": "tis 27/4 kl. 18:00",
-        "normalized_datetime": "2026-04-27T18:00:00",
+        "normalized_datetime": "2027-04-27T18:00:00",
         "normalized_date": "27.04",
         "normalized_time": "18:00"
       }
@@ -1466,7 +1466,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:53:25.384241",
+    "scraped_at": "2027-01-01T14:26:14.861515",
     "tmdb": {
       "id": 2282,
       "title": "A Nos Amours",
@@ -1497,7 +1497,7 @@
       {
         "datetime": "",
         "display_text": "lör 1/5 kl. 16:00",
-        "normalized_datetime": "2026-05-01T16:00:00",
+        "normalized_datetime": "2027-05-01T16:00:00",
         "normalized_date": "01.05",
         "normalized_time": "16:00"
       }
@@ -1505,7 +1505,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:53:37.544227",
+    "scraped_at": "2027-01-01T14:26:25.227549",
     "tmdb": {
       "id": 642538,
       "title": "Inu-Oh",
@@ -1539,7 +1539,7 @@
       {
         "datetime": "",
         "display_text": "sön 2/5 kl. 14:00",
-        "normalized_datetime": "2026-05-02T14:00:00",
+        "normalized_datetime": "2027-05-02T14:00:00",
         "normalized_date": "02.05",
         "normalized_time": "14:00"
       }
@@ -1547,7 +1547,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:53:42.904215",
+    "scraped_at": "2027-01-01T14:26:30.061770",
     "tmdb": {
       "id": 71329,
       "title": "Yeelen",
@@ -1578,7 +1578,7 @@
       {
         "datetime": "",
         "display_text": "sön 2/5 kl. 16:30",
-        "normalized_datetime": "2026-05-02T16:30:00",
+        "normalized_datetime": "2027-05-02T16:30:00",
         "normalized_date": "02.05",
         "normalized_time": "16:30"
       }
@@ -1586,7 +1586,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:53:46.599182",
+    "scraped_at": "2027-01-01T14:26:33.189926",
     "tmdb": {
       "id": 473342,
       "title": "Faithfull",
@@ -1616,7 +1616,7 @@
       {
         "datetime": "",
         "display_text": "lör 15/5 kl. 16:00",
-        "normalized_datetime": "2026-05-15T16:00:00",
+        "normalized_datetime": "2027-05-15T16:00:00",
         "normalized_date": "15.05",
         "normalized_time": "16:00"
       }
@@ -1624,7 +1624,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:54:25.756804",
+    "scraped_at": "2027-01-01T14:27:07.900932",
     "tmdb": {
       "id": 198445,
       "title": "Captive of the Desert",
@@ -1654,7 +1654,7 @@
       {
         "datetime": "",
         "display_text": "sön 16/5 kl. 14:00",
-        "normalized_datetime": "2026-05-16T14:00:00",
+        "normalized_datetime": "2027-05-16T14:00:00",
         "normalized_date": "16.05",
         "normalized_time": "14:00"
       }
@@ -1662,7 +1662,7 @@
     "cinemas": [
       "Filmhuset - Bio Victor"
     ],
-    "scraped_at": "2026-12-31T13:54:31.274178",
+    "scraped_at": "2027-01-01T14:27:12.946394",
     "tmdb": {
       "id": 52072,
       "title": "Clouds of May",

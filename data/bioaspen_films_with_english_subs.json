@@ -19,14 +19,14 @@
         "audio_language": "DE",
         "subtitle_language": "EN",
         "normalized_datetime": "2027-02-16T18:00:00",
-        "normalized_date": "16.02.2027",
+        "normalized_date": "16.02",
         "normalized_time": "18:00"
       }
     ],
     "cinemas": [
       "Bio Aspen"
     ],
-    "scraped_at": "2026-12-31T13:45:17.957664+00:00",
+    "scraped_at": "2027-01-01T14:19:16.744369+00:00",
     "source": "bioaspen"
   },
   {
@@ -49,14 +49,14 @@
         "audio_language": "DE",
         "subtitle_language": "EN",
         "normalized_datetime": "2027-03-23T18:00:00",
-        "normalized_date": "23.03.2027",
+        "normalized_date": "23.03",
         "normalized_time": "18:00"
       }
     ],
     "cinemas": [
       "Bio Aspen"
     ],
-    "scraped_at": "2026-12-31T13:45:17.957695+00:00",
+    "scraped_at": "2027-01-01T14:19:16.744403+00:00",
     "source": "bioaspen"
   },
   {
@@ -79,14 +79,14 @@
         "audio_language": "DE",
         "subtitle_language": "EN",
         "normalized_datetime": "2027-04-20T18:00:00",
-        "normalized_date": "20.04.2027",
+        "normalized_date": "20.04",
         "normalized_time": "18:00"
       }
     ],
     "cinemas": [
       "Bio Aspen"
     ],
-    "scraped_at": "2026-12-31T13:45:17.957740+00:00",
+    "scraped_at": "2027-01-01T14:19:16.744449+00:00",
     "source": "bioaspen"
   },
   {
@@ -109,14 +109,14 @@
         "audio_language": "Kinesiska",
         "subtitle_language": "EN",
         "normalized_datetime": "2027-05-02T10:00:00",
-        "normalized_date": "02.05.2027",
+        "normalized_date": "02.05",
         "normalized_time": "10:00"
       }
     ],
     "cinemas": [
       "Bio Aspen"
     ],
-    "scraped_at": "2026-12-31T13:45:17.957754+00:00",
+    "scraped_at": "2027-01-01T14:19:16.744469+00:00",
     "source": "bioaspen"
   }
 ]

@@ -20,7 +20,7 @@
         "audio_language": "Franska",
         "subtitle_language": "EN",
         "normalized_datetime": "2027-01-10T18:30:00",
-        "normalized_date": "10.01.2027",
+        "normalized_date": "10.01",
         "normalized_time": "18:30"
       }
     ],
@@ -28,15 +28,15 @@
       "Reflexen"
     ],
     "data_source": "Reflexen",
-    "scraped_at": "2026-12-31T13:46:08.727869+00:00",
+    "scraped_at": "2027-01-01T14:20:04.480632+00:00",
     "source": "biose",
     "tmdb": {
       "id": 1476614,
       "title": "All of a Sudden",
       "overview": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
       "release_date": "2026-06-19",
-      "rating": 7.904,
-      "vote_count": 125,
+      "rating": 7.917,
+      "vote_count": 127,
       "genres": [
         "Drama"
       ],
@@ -71,7 +71,7 @@
         "audio_language": "Ryska",
         "subtitle_language": "EN",
         "normalized_datetime": "2027-01-19T19:30:00",
-        "normalized_date": "19.01.2027",
+        "normalized_date": "19.01",
         "normalized_time": "19:30"
       }
     ],
@@ -79,15 +79,15 @@
       "Reflexen"
     ],
     "data_source": "Reflexen",
-    "scraped_at": "2026-12-31T13:46:08.727943+00:00",
+    "scraped_at": "2027-01-01T14:20:04.480720+00:00",
     "source": "biose",
     "tmdb": {
       "id": 848700,
       "title": "Minotaur",
       "overview": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
       "release_date": "2026-10-14",
-      "rating": 7.382,
-      "vote_count": 89,
+      "rating": 7.4,
+      "vote_count": 91,
       "genres": [
         "Drama",
         "Crime",
@@ -124,7 +124,7 @@
         "audio_language": "Franska",
         "subtitle_language": "EN",
         "normalized_datetime": "2027-02-28T18:00:00",
-        "normalized_date": "28.02.2027",
+        "normalized_date": "28.02",
         "normalized_time": "18:00"
       },
       {
@@ -137,7 +137,7 @@
         "audio_language": "Franska",
         "subtitle_language": "EN",
         "normalized_datetime": "2027-03-02T13:00:00",
-        "normalized_date": "02.03.2027",
+        "normalized_date": "02.03",
         "normalized_time": "13:00"
       }
     ],
@@ -145,15 +145,15 @@
       "Årsta Folkets Hus"
     ],
     "data_source": "Årsta Folkets Hus",
-    "scraped_at": "2026-12-31T13:46:10.556384+00:00",
+    "scraped_at": "2027-01-01T14:20:06.161275+00:00",
     "source": "biose",
     "tmdb": {
       "id": 1476614,
       "title": "All of a Sudden",
       "overview": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
       "release_date": "2026-06-19",
-      "rating": 7.904,
-      "vote_count": 125,
+      "rating": 7.917,
+      "vote_count": 127,
       "genres": [
         "Drama"
       ],
