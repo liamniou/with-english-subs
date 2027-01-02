@@ -25,7 +25,7 @@
           "date": "2027-01-02",
           "time": "15:30",
           "capacity": 180,
-          "ticketsSold": 66,
+          "ticketsSold": 98,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -98,7 +98,7 @@
           "date": "2027-01-07",
           "time": "20:10",
           "capacity": 180,
-          "ticketsSold": 5,
+          "ticketsSold": 9,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -133,7 +133,7 @@
           "date": "2027-01-09",
           "time": "20:30",
           "capacity": 180,
-          "ticketsSold": 2,
+          "ticketsSold": 6,
           "status": "on_sale",
           "is3D": false,
           "isImax": false,
@@ -152,15 +152,15 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2027-01-01T14:19:29.678528",
+    "scraped_at": "2027-01-02T12:53:22.900813",
     "source": "biorio",
     "tmdb": {
       "id": 1170608,
       "title": "Dune: Part Three",
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "release_date": "2026-12-15",
-      "rating": 7.407,
-      "vote_count": 1119,
+      "rating": 7.398,
+      "vote_count": 1174,
       "genres": [
         "Science Fiction",
         "Drama",
@@ -221,7 +221,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2027-01-01T14:19:42.609961",
+    "scraped_at": "2027-01-02T12:53:37.804280",
     "source": "biorio",
     "tmdb": {
       "id": 34070,
@@ -327,7 +327,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2027-01-01T14:19:46.171198",
+    "scraped_at": "2027-01-02T12:53:42.015889",
     "source": "biorio"
   },
   {
@@ -378,7 +378,7 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2027-01-01T14:19:50.771727",
+    "scraped_at": "2027-01-02T12:53:47.172964",
     "source": "biorio",
     "tmdb": {
       "id": 2767,
@@ -450,15 +450,15 @@
     "cinemas": [
       "Bio Rio Stockholm"
     ],
-    "scraped_at": "2027-01-01T14:19:53.809781",
+    "scraped_at": "2027-01-02T12:53:50.720070",
     "source": "biorio",
     "tmdb": {
       "id": 4977,
       "title": "Paprika",
       "overview": "Dr. Atsuko Chiba is a research psychologist who uses a device called the DC Mini to enter her patients' dreams, wherein she adopts the alter-ego \"Paprika\". When the device is stolen, she must stop rogue elements from merging the dream and waking worlds.",
       "release_date": "2006-10-01",
-      "rating": 7.813,
-      "vote_count": 3160,
+      "rating": 7.812,
+      "vote_count": 3161,
       "genres": [
         "Animation",
         "Science Fiction",

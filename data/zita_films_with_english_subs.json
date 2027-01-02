@@ -8,10 +8,10 @@
     "duration": "",
     "showtimes": [
       {
-        "datetime": "2027-01-03T20:00:00",
-        "display_text": "sön 3 jan 20:00",
+        "datetime": "",
+        "display_text": "i morgon 20:00",
         "time": "20:00",
-        "date": "sön 3 jan",
+        "date": "i morgon",
         "cinema": "(Zita 1)",
         "source_url": "https://zita.se/pages/ajax-screenings.php?id=5920",
         "normalized_datetime": "2027-01-03T20:00:00",
@@ -22,15 +22,15 @@
     "cinemas": [
       "Zita Folkets Bio Stockholm"
     ],
-    "scraped_at": "2027-01-01T14:28:06.995707+00:00",
+    "scraped_at": "2027-01-02T13:04:52.655067+00:00",
     "source": "zita",
     "tmdb": {
       "id": 4946,
       "title": "The Swimming Pool",
       "overview": "Set in a magnificent villa near a sun-drenched St. Tropez, lovers Jean-Paul and Marianne are spending a happy, lazy summer holiday. Their only concern is to gratify their mutual passion - until the day when Marianne invites her former lover and his beautiful teenage daughter to spend a few days with them. From the first moment, a certain uneasiness and tension begin to develop between the four, which soon escalates in a dangerous love-game.",
       "release_date": "1969-01-31",
-      "rating": 7.0,
-      "vote_count": 601,
+      "rating": 6.985,
+      "vote_count": 602,
       "genres": [
         "Drama",
         "Thriller"

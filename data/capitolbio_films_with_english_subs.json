@@ -27,7 +27,7 @@
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2027-01-01T14:20:13.438817+00:00",
+    "scraped_at": "2027-01-02T12:54:12.950051+00:00",
     "source": "capitolbio"
   },
   {
@@ -58,7 +58,7 @@
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2027-01-01T14:20:13.438859+00:00",
+    "scraped_at": "2027-01-02T12:54:12.950096+00:00",
     "source": "capitolbio"
   },
   {
@@ -89,7 +89,7 @@
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2027-01-01T14:20:13.438876+00:00",
+    "scraped_at": "2027-01-02T12:54:12.950113+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 316029,
@@ -97,7 +97,7 @@
       "overview": "The story of American showman P.T. Barnum, founder of the circus that became the famous traveling Ringling Bros. and Barnum & Bailey Circus.",
       "release_date": "2017-12-20",
       "rating": 7.843,
-      "vote_count": 10438,
+      "vote_count": 10440,
       "genres": [
         "Drama"
       ],
@@ -139,15 +139,15 @@
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2027-01-01T14:20:13.438902+00:00",
+    "scraped_at": "2027-01-02T12:54:12.950132+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 5143,
       "title": "Hannah and Her Sisters",
       "overview": "Between two Thanksgivings, Hannah's husband falls in love with her sister Lee, while her hypochondriac ex-husband rekindles his relationship with her sister Holly.",
       "release_date": "1986-02-07",
-      "rating": 7.449,
-      "vote_count": 1247,
+      "rating": 7.448,
+      "vote_count": 1248,
       "genres": [
         "Comedy",
         "Drama"
@@ -190,15 +190,15 @@
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2027-01-01T14:20:13.438918+00:00",
+    "scraped_at": "2027-01-02T12:54:12.950147+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 303,
       "title": "Notorious",
       "overview": "In order to help bring Nazis to justice, U.S. government agent T.R. Devlin recruits Alicia Huberman, the American daughter of a convicted German war criminal, as a spy. As they begin to fall for one another, Alicia is instructed to win the affections of Alexander Sebastian, a Nazi hiding out in Brazil. When Sebastian becomes serious about his relationship with Alicia, the stakes get higher, and Devlin must watch her slip further undercover.",
       "release_date": "1946-08-21",
-      "rating": 7.712,
-      "vote_count": 1860,
+      "rating": 7.7,
+      "vote_count": 1863,
       "genres": [
         "Drama",
         "Romance",
@@ -242,15 +242,15 @@
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2027-01-01T14:20:13.438933+00:00",
+    "scraped_at": "2027-01-02T12:54:12.950161+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 1507696,
       "title": "Apocalypse Z: New World",
       "overview": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
       "release_date": "2026-10-09",
-      "rating": 6.129,
-      "vote_count": 311,
+      "rating": 6.121,
+      "vote_count": 313,
       "genres": [
         "Action",
         "Thriller",
@@ -294,7 +294,7 @@
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2027-01-01T14:20:13.438947+00:00",
+    "scraped_at": "2027-01-02T12:54:12.950174+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 10654,
@@ -346,7 +346,7 @@
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2027-01-01T14:20:13.438964+00:00",
+    "scraped_at": "2027-01-02T12:54:12.950191+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 796,
@@ -354,7 +354,7 @@
       "overview": "Slaking a thirst for dangerous games, Kathryn challenges her stepbrother, Sebastian, to deflower their headmaster's daughter before the summer ends. If he succeeds, the prize is the chance to bed Kathryn. But if he loses, Kathryn will claim his most prized possession.",
       "release_date": "1999-03-05",
       "rating": 6.867,
-      "vote_count": 3861,
+      "vote_count": 3865,
       "genres": [
         "Drama",
         "Romance"
@@ -397,7 +397,7 @@
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2027-01-01T14:20:13.438984+00:00",
+    "scraped_at": "2027-01-02T12:54:12.950210+00:00",
     "source": "capitolbio"
   },
   {
@@ -428,15 +428,15 @@
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2027-01-01T14:20:13.438999+00:00",
+    "scraped_at": "2027-01-02T12:54:12.950224+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 1052,
       "title": "Blow-Up",
       "overview": "A successful mod photographer in London whose world is bounded by fashion, pop music, marijuana, and easy sex, feels his life is boring and despairing. But in the course of a single day he unknowingly captures a death on film.",
       "release_date": "1966-12-18",
-      "rating": 7.3,
-      "vote_count": 1468,
+      "rating": 7.282,
+      "vote_count": 1469,
       "genres": [
         "Drama",
         "Mystery",
@@ -480,15 +480,15 @@
     "cinemas": [
       "Capitol"
     ],
-    "scraped_at": "2027-01-01T14:20:13.439013+00:00",
+    "scraped_at": "2027-01-02T12:54:12.950237+00:00",
     "source": "capitolbio",
     "tmdb": {
       "id": 2039,
       "title": "Moonstruck",
       "overview": "37-year-old Italian-American widow Loretta Castorini believes she is unlucky in love, and so accepts a marriage proposal from her boyfriend Johnny, even though she doesn't love him. When she meets his estranged younger brother Ronny, an emotional and passionate man, she finds herself drawn to him. She tries to resist, but Ronny, who blames his brother for the loss of his hand, has no scruples about aggressively pursuing her while Johnny is out of the country. As Loretta falls for Ronny, she learns that she's not the only one in her family with a secret romance.",
       "release_date": "1987-12-16",
-      "rating": 6.83,
-      "vote_count": 1193,
+      "rating": 6.8,
+      "vote_count": 1195,
       "genres": [
         "Comedy",
         "Drama",
